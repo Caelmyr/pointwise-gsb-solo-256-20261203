@@ -1,0 +1,52 @@
+Library at /workspace/work/quenchmap-data: 10 captures, 16 saved before
+capture run-11   id=cap-49673045c30416555d11ea7ca4b8 added=False sha=49673045c3041655
+capture run-12   id=cap-3bb3881fc39dfb4045b25dc6c83e added=False sha=3bb3881fc39dfb40
+capture plate-21 id=cap-4b862c5836278a6b25d23e124f29 added=False sha=4b862c5836278a6b
+capture plate-61 id=cap-ee0cf994b32af80c1d8fd160e4d1 added=False sha=ee0cf994b32af80c
+capture hold-21  id=cap-2cf7c8b8356db3fb864cbc62d0b9 added=False sha=2cf7c8b8356db3fb
+capture hold-22  id=cap-e32b260140ddad43f6d88e319a1c added=False sha=e32b260140ddad43
+capture hold-23  id=cap-039dc342294cdf03967e40c784f8 added=False sha=039dc342294cdf03
+capture hold-61  id=cap-cd051bea0c8799e85e743d8f398b added=False sha=cd051bea0c8799e8
+capture hold-62  id=cap-707b4b85e259b006417903d63749 added=False sha=707b4b85e259b006
+capture hold-63  id=cap-ee6d3c3b5022f1b876bc5207f715 added=False sha=ee6d3c3b5022f1b8
+  reused calibration/run-11 -> run-d35a51746ff33dfba3faa2e1b53b stage=saved
+  reused calibration/run-12 -> run-49d3797d5f8ad7cc36d6bacfb36b stage=saved
+  reused calibration/plate-21 -> run-8fb7de974ce95a8bb537a7d21f88 stage=saved
+  reused calibration/plate-61 -> run-642af8cf3bdccf70070f0fbf068c stage=saved
+  reused pressure/run-11 -> run-290f4a234632fb6b2b42e551bbe8 stage=saved
+  reused pressure/run-12 -> run-ad62d6e92654ba1459d00d1c1a19 stage=saved
+  reused pressure/plate-21 -> run-f03404e840abe60ad865f3f8456d stage=saved
+  reused pressure/plate-61 -> run-7ebb6e9b9ce10718e1d6bb119275 stage=saved
+  reused transient/run-11 -> run-eb2200b9bfe1f8c08da468d028cd stage=saved
+  reused transient/run-11 -> run-dfaf450b717bd0687e43c0539bf6 stage=saved
+  reused transient/run-12 -> run-ca3da5553d9768eeeb33915b9cfd stage=saved
+  reused transient/run-12 -> run-182bd4400068a34e3710fddaecd4 stage=saved
+  reused transient/plate-21 -> run-50d1c5f13a181305be9735e9f4b3 stage=saved
+  reused transient/plate-21 -> run-9bdb7921c92a1be92831aecdcccd stage=saved
+  reused transient/plate-61 -> run-485ba5b8301ad5eea114380d237c stage=saved
+  reused transient/plate-61 -> run-7216d8c96947a681d664e9d38f52 stage=saved
+receipt hold-21.zip  verdict=界内   drop=0.37580101550476286
+receipt hold-22.zip  verdict=退回   drop=5.125801015504777
+receipt hold-23.zip  verdict=缺证   drop=None
+receipt hold-61.zip  verdict=界内   drop=0.33576037957401184
+receipt hold-62.zip  verdict=退回   drop=5.085760379574012
+receipt hold-63.zip  verdict=缺证   drop=None
+master saved run-85842cef008a98149907dd1d19fa
+DONE. library now has 10 captures and 17 saved findings
+  SAVED run-85842cef008a98149907dd1d19fa cascade-film-audit | Save finding · 两段级联换膜对读 + plate-21 左用 + hold-21 收件
+  SAVED run-485ba5b8301ad5eea114380d237c transient | 单段膜时滞 transient plate-61 · left 隔段 ROI
+  SAVED run-7216d8c96947a681d664e9d38f52 transient | 单段膜时滞 transient plate-61 · right 隔段 ROI
+  SAVED run-50d1c5f13a181305be9735e9f4b3 transient | 单段膜时滞 transient plate-21 · left 隔段 ROI
+  SAVED run-9bdb7921c92a1be92831aecdcccd transient | 单段膜时滞 transient plate-21 · right 隔段 ROI
+  SAVED run-182bd4400068a34e3710fddaecd4 transient | 单段膜时滞 transient run-12 · right 隔段 ROI
+  SAVED run-ca3da5553d9768eeeb33915b9cfd transient | 单段膜时滞 transient run-12 · left 隔段 ROI
+  SAVED run-dfaf450b717bd0687e43c0539bf6 transient | 单段膜时滞 transient run-11 · right 隔段 ROI
+  SAVED run-7ebb6e9b9ce10718e1d6bb119275 pressure | 普通绝对压力 step-12 plate-61 (装机原件)
+  SAVED run-eb2200b9bfe1f8c08da468d028cd transient | 单段膜时滞 transient run-11 · left 隔段 ROI
+  SAVED run-f03404e840abe60ad865f3f8456d pressure | 普通绝对压力 step-12 plate-21 (装机原件)
+  SAVED run-290f4a234632fb6b2b42e551bbe8 pressure | 普通绝对压力 step-12 run-11 (T/O2 实场)
+  SAVED run-642af8cf3bdccf70070f0fbf068c calibration | 普通校准 plate-61 (d=1.35 装机原件)
+  SAVED run-ad62d6e92654ba1459d00d1c1a19 pressure | 普通绝对压力 step-12 run-12 (T/O2 实场)
+  SAVED run-49d3797d5f8ad7cc36d6bacfb36b calibration | 普通校准 run-12 (lifetime; train 22/42/65/87 + witness 52)
+  SAVED run-8fb7de974ce95a8bb537a7d21f88 calibration | 普通校准 plate-21 (d=0.80 装机原件)
+  SAVED run-d35a51746ff33dfba3faa2e1b53b calibration | 普通校准 run-11 (lifetime; train 22/42/65/87 + witness 52)

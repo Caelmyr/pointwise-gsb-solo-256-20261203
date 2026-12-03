@@ -1,0 +1,429 @@
+====================================================================================================
+hold-21 title= hold-21 visit= hold-21 thickness= 0.8
+states:
+  step-0           time=1.0      label=Independent upstream and camera clock 0 s
+  step-1           time=1.06     label=Independent upstream and camera clock 0.06 s
+  step-2           time=1.1      label=Independent upstream and camera clock 0.1 s
+  step-3           time=1.1400000000000001 label=Independent upstream and camera clock 0.14 s
+  step-4           time=1.19     label=Independent upstream and camera clock 0.19 s
+  step-5           time=1.26     label=Independent upstream and camera clock 0.26 s
+  step-6           time=1.34     label=Independent upstream and camera clock 0.34 s
+  step-7           time=1.47     label=Independent upstream and camera clock 0.47 s
+  step-8           time=1.62     label=Independent upstream and camera clock 0.62 s
+  step-9           time=1.83     label=Independent upstream and camera clock 0.83 s
+  step-10          time=2.08     label=Independent upstream and camera clock 1.08 s
+  step-11          time=2.5      label=Independent upstream and camera clock 1.5 s
+  step-12          time=3.05     label=Independent upstream and camera clock 2.05 s
+  latch            time=4.0      label=Independent isolated receiver clock latch
+  check            time=4.6      label=Independent isolated receiver clock check
+  train-1          time=8.0      label=Gauge 22 kPa · 19 C
+  train-2          time=10.0     label=Gauge 22 kPa · 24 C
+  train-3          time=12.0     label=Gauge 22 kPa · 31 C
+  train-4          time=14.0     label=Gauge 42 kPa · 19 C
+  train-5          time=16.0     label=Gauge 42 kPa · 24 C
+  train-6          time=18.0     label=Gauge 42 kPa · 31 C
+  train-7          time=20.0     label=Gauge 65 kPa · 19 C
+  train-8          time=22.0     label=Gauge 65 kPa · 24 C
+  train-9          time=24.0     label=Gauge 65 kPa · 31 C
+  train-10         time=26.0     label=Gauge 87 kPa · 19 C
+  train-11         time=28.0     label=Gauge 87 kPa · 24 C
+  train-12         time=30.0     label=Gauge 87 kPa · 31 C
+  independent-52   time=33.0     label=Independent gauge 52 kPa · 27 C
+taps:
+  id=tap-1  state=step-0           pixel(row,col)=[3, 31] P=35.9666 sd=0.065 t=1.0011 role=monitor
+  id=tap-1  state=step-1           pixel(row,col)=[3, 31] P=36.0064 sd=0.065 t=1.0611000000000002 role=monitor
+  id=tap-1  state=step-2           pixel(row,col)=[3, 31] P=68.0160 sd=0.065 t=1.1011000000000002 role=monitor
+  id=tap-1  state=step-3           pixel(row,col)=[3, 31] P=67.9420 sd=0.065 t=1.1411000000000002 role=monitor
+  id=tap-1  state=step-4           pixel(row,col)=[3, 31] P=68.0133 sd=0.065 t=1.1911 role=monitor
+  id=tap-1  state=step-5           pixel(row,col)=[3, 31] P=68.0236 sd=0.065 t=1.2611 role=monitor
+  id=tap-1  state=step-6           pixel(row,col)=[3, 31] P=68.0102 sd=0.065 t=1.3411000000000002 role=monitor
+  id=tap-1  state=step-7           pixel(row,col)=[3, 31] P=67.9644 sd=0.065 t=1.4711 role=monitor
+  id=tap-1  state=step-8           pixel(row,col)=[3, 31] P=67.9911 sd=0.065 t=1.6211000000000002 role=monitor
+  id=tap-1  state=step-9           pixel(row,col)=[3, 31] P=68.0278 sd=0.065 t=1.8311000000000002 role=monitor
+  id=tap-1  state=step-10          pixel(row,col)=[3, 31] P=68.0002 sd=0.065 t=2.0811 role=monitor
+  id=tap-1  state=step-11          pixel(row,col)=[3, 31] P=68.0197 sd=0.065 t=2.5011 role=monitor
+  id=tap-1  state=step-12          pixel(row,col)=[3, 31] P=68.0090 sd=0.065 t=3.0511 role=monitor
+  id=tap-1  state=latch            pixel(row,col)=[3, 31] P=68.0347 sd=0.065 t=4.0011 role=monitor
+  id=tap-2  state=latch            pixel(row,col)=[54, 28] P=68.0081 sd=0.065 t=4.0011 role=monitor
+  id=tap-1  state=check            pixel(row,col)=[3, 31] P=68.0154 sd=0.065 t=4.6011 role=monitor
+  id=tap-2  state=check            pixel(row,col)=[54, 28] P=67.6323 sd=0.065 t=4.6011 role=monitor
+  id=tap-1  state=train-1          pixel(row,col)=[30, 22] P=21.9731 sd=0.065 t=8.0011 role=training
+  id=tap-1  state=train-2          pixel(row,col)=[30, 22] P=21.9904 sd=0.065 t=10.0011 role=training
+  id=tap-1  state=train-3          pixel(row,col)=[30, 22] P=21.9493 sd=0.065 t=12.0011 role=training
+  id=tap-1  state=train-4          pixel(row,col)=[30, 22] P=42.0172 sd=0.065 t=14.0011 role=training
+  id=tap-1  state=train-5          pixel(row,col)=[30, 22] P=42.0447 sd=0.065 t=16.0011 role=training
+  id=tap-1  state=train-6          pixel(row,col)=[30, 22] P=41.9769 sd=0.065 t=18.0011 role=training
+  id=tap-1  state=train-7          pixel(row,col)=[30, 22] P=64.9435 sd=0.065 t=20.0011 role=training
+  id=tap-1  state=train-8          pixel(row,col)=[30, 22] P=65.0134 sd=0.065 t=22.0011 role=training
+  id=tap-1  state=train-9          pixel(row,col)=[30, 22] P=65.0181 sd=0.065 t=24.0011 role=training
+  id=tap-1  state=train-10         pixel(row,col)=[30, 22] P=87.0088 sd=0.065 t=26.0011 role=training
+  id=tap-1  state=train-11         pixel(row,col)=[30, 22] P=87.0375 sd=0.065 t=28.0011 role=training
+  id=tap-1  state=train-12         pixel(row,col)=[30, 22] P=86.9693 sd=0.065 t=30.0011 role=training
+  id=tap-1  state=independent-52   pixel(row,col)=[30, 22] P=52.0222 sd=0.065 t=33.0011 role=witness
+gate states: ['check', 'independent-52', 'latch', 'step-0', 'step-1', 'step-10', 'step-11', 'step-12', 'step-2', 'step-3', 'step-4', 'step-5', 'step-6', 'step-7', 'step-8', 'step-9', 'train-1', 'train-10', 'train-11', 'train-12', 'train-2', 'train-3', 'train-4', 'train-5', 'train-6', 'train-7', 'train-8', 'train-9']
+  array gates        shape=(196, 42, 60) dtype=uint16
+  array dark         shape=(7, 42, 60) dtype=uint16
+  array flat         shape=(7, 42, 60) dtype=uint16
+  array red          shape=(28, 42, 60) dtype=uint16
+  array reference    shape=(28, 42, 60) dtype=uint16
+  array temperature  shape=(28, 42, 60) dtype=float64
+  array oxygen       shape=(28, 42, 60) dtype=float64
+====================================================================================================
+hold-22 title= hold-22 visit= hold-22 thickness= 0.8
+states:
+  step-0           time=1.0      label=Independent upstream and camera clock 0 s
+  step-1           time=1.06     label=Independent upstream and camera clock 0.06 s
+  step-2           time=1.1      label=Independent upstream and camera clock 0.1 s
+  step-3           time=1.1400000000000001 label=Independent upstream and camera clock 0.14 s
+  step-4           time=1.19     label=Independent upstream and camera clock 0.19 s
+  step-5           time=1.26     label=Independent upstream and camera clock 0.26 s
+  step-6           time=1.34     label=Independent upstream and camera clock 0.34 s
+  step-7           time=1.47     label=Independent upstream and camera clock 0.47 s
+  step-8           time=1.62     label=Independent upstream and camera clock 0.62 s
+  step-9           time=1.83     label=Independent upstream and camera clock 0.83 s
+  step-10          time=2.08     label=Independent upstream and camera clock 1.08 s
+  step-11          time=2.5      label=Independent upstream and camera clock 1.5 s
+  step-12          time=3.05     label=Independent upstream and camera clock 2.05 s
+  latch            time=4.0      label=Independent isolated receiver clock latch
+  check            time=4.6      label=Independent isolated receiver clock check
+  train-1          time=8.0      label=Gauge 22 kPa · 19 C
+  train-2          time=10.0     label=Gauge 22 kPa · 24 C
+  train-3          time=12.0     label=Gauge 22 kPa · 31 C
+  train-4          time=14.0     label=Gauge 42 kPa · 19 C
+  train-5          time=16.0     label=Gauge 42 kPa · 24 C
+  train-6          time=18.0     label=Gauge 42 kPa · 31 C
+  train-7          time=20.0     label=Gauge 65 kPa · 19 C
+  train-8          time=22.0     label=Gauge 65 kPa · 24 C
+  train-9          time=24.0     label=Gauge 65 kPa · 31 C
+  train-10         time=26.0     label=Gauge 87 kPa · 19 C
+  train-11         time=28.0     label=Gauge 87 kPa · 24 C
+  train-12         time=30.0     label=Gauge 87 kPa · 31 C
+  independent-52   time=33.0     label=Independent gauge 52 kPa · 27 C
+taps:
+  id=tap-1  state=step-0           pixel(row,col)=[3, 31] P=35.9666 sd=0.065 t=1.0011 role=monitor
+  id=tap-1  state=step-1           pixel(row,col)=[3, 31] P=36.0064 sd=0.065 t=1.0611000000000002 role=monitor
+  id=tap-1  state=step-2           pixel(row,col)=[3, 31] P=68.0160 sd=0.065 t=1.1011000000000002 role=monitor
+  id=tap-1  state=step-3           pixel(row,col)=[3, 31] P=67.9420 sd=0.065 t=1.1411000000000002 role=monitor
+  id=tap-1  state=step-4           pixel(row,col)=[3, 31] P=68.0133 sd=0.065 t=1.1911 role=monitor
+  id=tap-1  state=step-5           pixel(row,col)=[3, 31] P=68.0236 sd=0.065 t=1.2611 role=monitor
+  id=tap-1  state=step-6           pixel(row,col)=[3, 31] P=68.0102 sd=0.065 t=1.3411000000000002 role=monitor
+  id=tap-1  state=step-7           pixel(row,col)=[3, 31] P=67.9644 sd=0.065 t=1.4711 role=monitor
+  id=tap-1  state=step-8           pixel(row,col)=[3, 31] P=67.9911 sd=0.065 t=1.6211000000000002 role=monitor
+  id=tap-1  state=step-9           pixel(row,col)=[3, 31] P=68.0278 sd=0.065 t=1.8311000000000002 role=monitor
+  id=tap-1  state=step-10          pixel(row,col)=[3, 31] P=68.0002 sd=0.065 t=2.0811 role=monitor
+  id=tap-1  state=step-11          pixel(row,col)=[3, 31] P=68.0197 sd=0.065 t=2.5011 role=monitor
+  id=tap-1  state=step-12          pixel(row,col)=[3, 31] P=68.0090 sd=0.065 t=3.0511 role=monitor
+  id=tap-1  state=latch            pixel(row,col)=[3, 31] P=68.0347 sd=0.065 t=4.0011 role=monitor
+  id=tap-2  state=latch            pixel(row,col)=[54, 28] P=68.0081 sd=0.065 t=4.0011 role=monitor
+  id=tap-1  state=check            pixel(row,col)=[3, 31] P=68.0154 sd=0.065 t=4.6011 role=monitor
+  id=tap-2  state=check            pixel(row,col)=[54, 28] P=62.8823 sd=0.065 t=4.6011 role=monitor
+  id=tap-1  state=train-1          pixel(row,col)=[30, 22] P=21.9731 sd=0.065 t=8.0011 role=training
+  id=tap-1  state=train-2          pixel(row,col)=[30, 22] P=21.9904 sd=0.065 t=10.0011 role=training
+  id=tap-1  state=train-3          pixel(row,col)=[30, 22] P=21.9493 sd=0.065 t=12.0011 role=training
+  id=tap-1  state=train-4          pixel(row,col)=[30, 22] P=42.0172 sd=0.065 t=14.0011 role=training
+  id=tap-1  state=train-5          pixel(row,col)=[30, 22] P=42.0447 sd=0.065 t=16.0011 role=training
+  id=tap-1  state=train-6          pixel(row,col)=[30, 22] P=41.9769 sd=0.065 t=18.0011 role=training
+  id=tap-1  state=train-7          pixel(row,col)=[30, 22] P=64.9435 sd=0.065 t=20.0011 role=training
+  id=tap-1  state=train-8          pixel(row,col)=[30, 22] P=65.0134 sd=0.065 t=22.0011 role=training
+  id=tap-1  state=train-9          pixel(row,col)=[30, 22] P=65.0181 sd=0.065 t=24.0011 role=training
+  id=tap-1  state=train-10         pixel(row,col)=[30, 22] P=87.0088 sd=0.065 t=26.0011 role=training
+  id=tap-1  state=train-11         pixel(row,col)=[30, 22] P=87.0375 sd=0.065 t=28.0011 role=training
+  id=tap-1  state=train-12         pixel(row,col)=[30, 22] P=86.9693 sd=0.065 t=30.0011 role=training
+  id=tap-1  state=independent-52   pixel(row,col)=[30, 22] P=52.0222 sd=0.065 t=33.0011 role=witness
+gate states: ['check', 'independent-52', 'latch', 'step-0', 'step-1', 'step-10', 'step-11', 'step-12', 'step-2', 'step-3', 'step-4', 'step-5', 'step-6', 'step-7', 'step-8', 'step-9', 'train-1', 'train-10', 'train-11', 'train-12', 'train-2', 'train-3', 'train-4', 'train-5', 'train-6', 'train-7', 'train-8', 'train-9']
+  array gates        shape=(196, 42, 60) dtype=uint16
+  array dark         shape=(7, 42, 60) dtype=uint16
+  array flat         shape=(7, 42, 60) dtype=uint16
+  array red          shape=(28, 42, 60) dtype=uint16
+  array reference    shape=(28, 42, 60) dtype=uint16
+  array temperature  shape=(28, 42, 60) dtype=float64
+  array oxygen       shape=(28, 42, 60) dtype=float64
+====================================================================================================
+hold-23 title= hold-23 visit= hold-23 thickness= 0.8
+states:
+  step-0           time=1.0      label=Independent upstream and camera clock 0 s
+  step-1           time=1.06     label=Independent upstream and camera clock 0.06 s
+  step-2           time=1.1      label=Independent upstream and camera clock 0.1 s
+  step-3           time=1.1400000000000001 label=Independent upstream and camera clock 0.14 s
+  step-4           time=1.19     label=Independent upstream and camera clock 0.19 s
+  step-5           time=1.26     label=Independent upstream and camera clock 0.26 s
+  step-6           time=1.34     label=Independent upstream and camera clock 0.34 s
+  step-7           time=1.47     label=Independent upstream and camera clock 0.47 s
+  step-8           time=1.62     label=Independent upstream and camera clock 0.62 s
+  step-9           time=1.83     label=Independent upstream and camera clock 0.83 s
+  step-10          time=2.08     label=Independent upstream and camera clock 1.08 s
+  step-11          time=2.5      label=Independent upstream and camera clock 1.5 s
+  step-12          time=3.05     label=Independent upstream and camera clock 2.05 s
+  latch            time=4.0      label=Independent isolated receiver clock latch
+  check            time=4.6      label=Independent isolated receiver clock check
+  train-1          time=8.0      label=Gauge 22 kPa · 19 C
+  train-2          time=10.0     label=Gauge 22 kPa · 24 C
+  train-3          time=12.0     label=Gauge 22 kPa · 31 C
+  train-4          time=14.0     label=Gauge 42 kPa · 19 C
+  train-5          time=16.0     label=Gauge 42 kPa · 24 C
+  train-6          time=18.0     label=Gauge 42 kPa · 31 C
+  train-7          time=20.0     label=Gauge 65 kPa · 19 C
+  train-8          time=22.0     label=Gauge 65 kPa · 24 C
+  train-9          time=24.0     label=Gauge 65 kPa · 31 C
+  train-10         time=26.0     label=Gauge 87 kPa · 19 C
+  train-11         time=28.0     label=Gauge 87 kPa · 24 C
+  train-12         time=30.0     label=Gauge 87 kPa · 31 C
+  independent-52   time=33.0     label=Independent gauge 52 kPa · 27 C
+taps:
+  id=tap-1  state=step-0           pixel(row,col)=[3, 31] P=35.9666 sd=0.065 t=1.0011 role=monitor
+  id=tap-1  state=step-1           pixel(row,col)=[3, 31] P=36.0064 sd=0.065 t=1.0611000000000002 role=monitor
+  id=tap-1  state=step-2           pixel(row,col)=[3, 31] P=68.0160 sd=0.065 t=1.1011000000000002 role=monitor
+  id=tap-1  state=step-3           pixel(row,col)=[3, 31] P=67.9420 sd=0.065 t=1.1411000000000002 role=monitor
+  id=tap-1  state=step-4           pixel(row,col)=[3, 31] P=68.0133 sd=0.065 t=1.1911 role=monitor
+  id=tap-1  state=step-5           pixel(row,col)=[3, 31] P=68.0236 sd=0.065 t=1.2611 role=monitor
+  id=tap-1  state=step-6           pixel(row,col)=[3, 31] P=68.0102 sd=0.065 t=1.3411000000000002 role=monitor
+  id=tap-1  state=step-7           pixel(row,col)=[3, 31] P=67.9644 sd=0.065 t=1.4711 role=monitor
+  id=tap-1  state=step-8           pixel(row,col)=[3, 31] P=67.9911 sd=0.065 t=1.6211000000000002 role=monitor
+  id=tap-1  state=step-9           pixel(row,col)=[3, 31] P=68.0278 sd=0.065 t=1.8311000000000002 role=monitor
+  id=tap-1  state=step-10          pixel(row,col)=[3, 31] P=68.0002 sd=0.065 t=2.0811 role=monitor
+  id=tap-1  state=step-11          pixel(row,col)=[3, 31] P=68.0197 sd=0.065 t=2.5011 role=monitor
+  id=tap-1  state=step-12          pixel(row,col)=[3, 31] P=68.0090 sd=0.065 t=3.0511 role=monitor
+  id=tap-1  state=latch            pixel(row,col)=[3, 31] P=68.0347 sd=0.065 t=4.0011 role=monitor
+  id=tap-2  state=latch            pixel(row,col)=[54, 28] P=68.0081 sd=0.065 t=4.0011 role=monitor
+  id=tap-1  state=check            pixel(row,col)=[3, 31] P=68.0154 sd=0.065 t=4.6011 role=monitor
+  id=tap-1  state=train-1          pixel(row,col)=[30, 22] P=21.9816 sd=0.065 t=8.0011 role=training
+  id=tap-1  state=train-2          pixel(row,col)=[30, 22] P=22.0503 sd=0.065 t=10.0011 role=training
+  id=tap-1  state=train-3          pixel(row,col)=[30, 22] P=22.0090 sd=0.065 t=12.0011 role=training
+  id=tap-1  state=train-4          pixel(row,col)=[30, 22] P=41.9817 sd=0.065 t=14.0011 role=training
+  id=tap-1  state=train-5          pixel(row,col)=[30, 22] P=42.0253 sd=0.065 t=16.0011 role=training
+  id=tap-1  state=train-6          pixel(row,col)=[30, 22] P=41.9824 sd=0.065 t=18.0011 role=training
+  id=tap-1  state=train-7          pixel(row,col)=[30, 22] P=65.0098 sd=0.065 t=20.0011 role=training
+  id=tap-1  state=train-8          pixel(row,col)=[30, 22] P=65.0023 sd=0.065 t=22.0011 role=training
+  id=tap-1  state=train-9          pixel(row,col)=[30, 22] P=65.0011 sd=0.065 t=24.0011 role=training
+  id=tap-1  state=train-10         pixel(row,col)=[30, 22] P=87.0046 sd=0.065 t=26.0011 role=training
+  id=tap-1  state=train-11         pixel(row,col)=[30, 22] P=87.0204 sd=0.065 t=28.0011 role=training
+  id=tap-1  state=train-12         pixel(row,col)=[30, 22] P=86.9542 sd=0.065 t=30.0011 role=training
+  id=tap-1  state=independent-52   pixel(row,col)=[30, 22] P=51.9849 sd=0.065 t=33.0011 role=witness
+gate states: ['check', 'independent-52', 'latch', 'step-0', 'step-1', 'step-10', 'step-11', 'step-12', 'step-2', 'step-3', 'step-4', 'step-5', 'step-6', 'step-7', 'step-8', 'step-9', 'train-1', 'train-10', 'train-11', 'train-12', 'train-2', 'train-3', 'train-4', 'train-5', 'train-6', 'train-7', 'train-8', 'train-9']
+  array gates        shape=(196, 42, 60) dtype=uint16
+  array dark         shape=(7, 42, 60) dtype=uint16
+  array flat         shape=(7, 42, 60) dtype=uint16
+  array red          shape=(28, 42, 60) dtype=uint16
+  array reference    shape=(28, 42, 60) dtype=uint16
+  array temperature  shape=(28, 42, 60) dtype=float64
+  array oxygen       shape=(28, 42, 60) dtype=float64
+====================================================================================================
+hold-61 title= hold-61 visit= hold-61 thickness= 1.35
+states:
+  step-0           time=1.0      label=Independent upstream and camera clock 0 s
+  step-1           time=1.06     label=Independent upstream and camera clock 0.06 s
+  step-2           time=1.1      label=Independent upstream and camera clock 0.1 s
+  step-3           time=1.1400000000000001 label=Independent upstream and camera clock 0.14 s
+  step-4           time=1.19     label=Independent upstream and camera clock 0.19 s
+  step-5           time=1.26     label=Independent upstream and camera clock 0.26 s
+  step-6           time=1.34     label=Independent upstream and camera clock 0.34 s
+  step-7           time=1.47     label=Independent upstream and camera clock 0.47 s
+  step-8           time=1.62     label=Independent upstream and camera clock 0.62 s
+  step-9           time=1.83     label=Independent upstream and camera clock 0.83 s
+  step-10          time=2.08     label=Independent upstream and camera clock 1.08 s
+  step-11          time=2.5      label=Independent upstream and camera clock 1.5 s
+  step-12          time=3.05     label=Independent upstream and camera clock 2.05 s
+  latch            time=4.0      label=Independent isolated receiver clock latch
+  check            time=4.6      label=Independent isolated receiver clock check
+  train-1          time=8.0      label=Gauge 22 kPa · 19 C
+  train-2          time=10.0     label=Gauge 22 kPa · 24 C
+  train-3          time=12.0     label=Gauge 22 kPa · 31 C
+  train-4          time=14.0     label=Gauge 42 kPa · 19 C
+  train-5          time=16.0     label=Gauge 42 kPa · 24 C
+  train-6          time=18.0     label=Gauge 42 kPa · 31 C
+  train-7          time=20.0     label=Gauge 65 kPa · 19 C
+  train-8          time=22.0     label=Gauge 65 kPa · 24 C
+  train-9          time=24.0     label=Gauge 65 kPa · 31 C
+  train-10         time=26.0     label=Gauge 87 kPa · 19 C
+  train-11         time=28.0     label=Gauge 87 kPa · 24 C
+  train-12         time=30.0     label=Gauge 87 kPa · 31 C
+  independent-52   time=33.0     label=Independent gauge 52 kPa · 27 C
+taps:
+  id=tap-1  state=step-0           pixel(row,col)=[3, 31] P=36.0184 sd=0.065 t=1.0011 role=monitor
+  id=tap-1  state=step-1           pixel(row,col)=[3, 31] P=35.9831 sd=0.065 t=1.0611000000000002 role=monitor
+  id=tap-1  state=step-2           pixel(row,col)=[3, 31] P=68.0320 sd=0.065 t=1.1011000000000002 role=monitor
+  id=tap-1  state=step-3           pixel(row,col)=[3, 31] P=68.0007 sd=0.065 t=1.1411000000000002 role=monitor
+  id=tap-1  state=step-4           pixel(row,col)=[3, 31] P=67.9613 sd=0.065 t=1.1911 role=monitor
+  id=tap-1  state=step-5           pixel(row,col)=[3, 31] P=68.0495 sd=0.065 t=1.2611 role=monitor
+  id=tap-1  state=step-6           pixel(row,col)=[3, 31] P=68.0044 sd=0.065 t=1.3411000000000002 role=monitor
+  id=tap-1  state=step-7           pixel(row,col)=[3, 31] P=68.0011 sd=0.065 t=1.4711 role=monitor
+  id=tap-1  state=step-8           pixel(row,col)=[3, 31] P=67.9771 sd=0.065 t=1.6211000000000002 role=monitor
+  id=tap-1  state=step-9           pixel(row,col)=[3, 31] P=67.9938 sd=0.065 t=1.8311000000000002 role=monitor
+  id=tap-1  state=step-10          pixel(row,col)=[3, 31] P=67.9854 sd=0.065 t=2.0811 role=monitor
+  id=tap-1  state=step-11          pixel(row,col)=[3, 31] P=67.9704 sd=0.065 t=2.5011 role=monitor
+  id=tap-1  state=step-12          pixel(row,col)=[3, 31] P=68.0564 sd=0.065 t=3.0511 role=monitor
+  id=tap-1  state=latch            pixel(row,col)=[3, 31] P=68.0374 sd=0.065 t=4.0011 role=monitor
+  id=tap-2  state=latch            pixel(row,col)=[54, 28] P=67.9795 sd=0.065 t=4.0011 role=monitor
+  id=tap-1  state=check            pixel(row,col)=[3, 31] P=67.9788 sd=0.065 t=4.6011 role=monitor
+  id=tap-2  state=check            pixel(row,col)=[54, 28] P=67.6437 sd=0.065 t=4.6011 role=monitor
+  id=tap-1  state=train-1          pixel(row,col)=[30, 22] P=21.9990 sd=0.065 t=8.0011 role=training
+  id=tap-1  state=train-2          pixel(row,col)=[30, 22] P=21.9339 sd=0.065 t=10.0011 role=training
+  id=tap-1  state=train-3          pixel(row,col)=[30, 22] P=21.9532 sd=0.065 t=12.0011 role=training
+  id=tap-1  state=train-4          pixel(row,col)=[30, 22] P=41.9953 sd=0.065 t=14.0011 role=training
+  id=tap-1  state=train-5          pixel(row,col)=[30, 22] P=41.9710 sd=0.065 t=16.0011 role=training
+  id=tap-1  state=train-6          pixel(row,col)=[30, 22] P=41.9933 sd=0.065 t=18.0011 role=training
+  id=tap-1  state=train-7          pixel(row,col)=[30, 22] P=65.0133 sd=0.065 t=20.0011 role=training
+  id=tap-1  state=train-8          pixel(row,col)=[30, 22] P=65.0340 sd=0.065 t=22.0011 role=training
+  id=tap-1  state=train-9          pixel(row,col)=[30, 22] P=65.0135 sd=0.065 t=24.0011 role=training
+  id=tap-1  state=train-10         pixel(row,col)=[30, 22] P=86.9765 sd=0.065 t=26.0011 role=training
+  id=tap-1  state=train-11         pixel(row,col)=[30, 22] P=87.0413 sd=0.065 t=28.0011 role=training
+  id=tap-1  state=train-12         pixel(row,col)=[30, 22] P=86.9766 sd=0.065 t=30.0011 role=training
+  id=tap-1  state=independent-52   pixel(row,col)=[30, 22] P=51.9941 sd=0.065 t=33.0011 role=witness
+gate states: ['check', 'independent-52', 'latch', 'step-0', 'step-1', 'step-10', 'step-11', 'step-12', 'step-2', 'step-3', 'step-4', 'step-5', 'step-6', 'step-7', 'step-8', 'step-9', 'train-1', 'train-10', 'train-11', 'train-12', 'train-2', 'train-3', 'train-4', 'train-5', 'train-6', 'train-7', 'train-8', 'train-9']
+  array gates        shape=(196, 42, 60) dtype=uint16
+  array dark         shape=(7, 42, 60) dtype=uint16
+  array flat         shape=(7, 42, 60) dtype=uint16
+  array red          shape=(28, 42, 60) dtype=uint16
+  array reference    shape=(28, 42, 60) dtype=uint16
+  array temperature  shape=(28, 42, 60) dtype=float64
+  array oxygen       shape=(28, 42, 60) dtype=float64
+====================================================================================================
+hold-62 title= hold-62 visit= hold-62 thickness= 1.35
+states:
+  step-0           time=1.0      label=Independent upstream and camera clock 0 s
+  step-1           time=1.06     label=Independent upstream and camera clock 0.06 s
+  step-2           time=1.1      label=Independent upstream and camera clock 0.1 s
+  step-3           time=1.1400000000000001 label=Independent upstream and camera clock 0.14 s
+  step-4           time=1.19     label=Independent upstream and camera clock 0.19 s
+  step-5           time=1.26     label=Independent upstream and camera clock 0.26 s
+  step-6           time=1.34     label=Independent upstream and camera clock 0.34 s
+  step-7           time=1.47     label=Independent upstream and camera clock 0.47 s
+  step-8           time=1.62     label=Independent upstream and camera clock 0.62 s
+  step-9           time=1.83     label=Independent upstream and camera clock 0.83 s
+  step-10          time=2.08     label=Independent upstream and camera clock 1.08 s
+  step-11          time=2.5      label=Independent upstream and camera clock 1.5 s
+  step-12          time=3.05     label=Independent upstream and camera clock 2.05 s
+  latch            time=4.0      label=Independent isolated receiver clock latch
+  check            time=4.6      label=Independent isolated receiver clock check
+  train-1          time=8.0      label=Gauge 22 kPa · 19 C
+  train-2          time=10.0     label=Gauge 22 kPa · 24 C
+  train-3          time=12.0     label=Gauge 22 kPa · 31 C
+  train-4          time=14.0     label=Gauge 42 kPa · 19 C
+  train-5          time=16.0     label=Gauge 42 kPa · 24 C
+  train-6          time=18.0     label=Gauge 42 kPa · 31 C
+  train-7          time=20.0     label=Gauge 65 kPa · 19 C
+  train-8          time=22.0     label=Gauge 65 kPa · 24 C
+  train-9          time=24.0     label=Gauge 65 kPa · 31 C
+  train-10         time=26.0     label=Gauge 87 kPa · 19 C
+  train-11         time=28.0     label=Gauge 87 kPa · 24 C
+  train-12         time=30.0     label=Gauge 87 kPa · 31 C
+  independent-52   time=33.0     label=Independent gauge 52 kPa · 27 C
+taps:
+  id=tap-1  state=step-0           pixel(row,col)=[3, 31] P=36.0184 sd=0.065 t=1.0011 role=monitor
+  id=tap-1  state=step-1           pixel(row,col)=[3, 31] P=35.9831 sd=0.065 t=1.0611000000000002 role=monitor
+  id=tap-1  state=step-2           pixel(row,col)=[3, 31] P=68.0320 sd=0.065 t=1.1011000000000002 role=monitor
+  id=tap-1  state=step-3           pixel(row,col)=[3, 31] P=68.0007 sd=0.065 t=1.1411000000000002 role=monitor
+  id=tap-1  state=step-4           pixel(row,col)=[3, 31] P=67.9613 sd=0.065 t=1.1911 role=monitor
+  id=tap-1  state=step-5           pixel(row,col)=[3, 31] P=68.0495 sd=0.065 t=1.2611 role=monitor
+  id=tap-1  state=step-6           pixel(row,col)=[3, 31] P=68.0044 sd=0.065 t=1.3411000000000002 role=monitor
+  id=tap-1  state=step-7           pixel(row,col)=[3, 31] P=68.0011 sd=0.065 t=1.4711 role=monitor
+  id=tap-1  state=step-8           pixel(row,col)=[3, 31] P=67.9771 sd=0.065 t=1.6211000000000002 role=monitor
+  id=tap-1  state=step-9           pixel(row,col)=[3, 31] P=67.9938 sd=0.065 t=1.8311000000000002 role=monitor
+  id=tap-1  state=step-10          pixel(row,col)=[3, 31] P=67.9854 sd=0.065 t=2.0811 role=monitor
+  id=tap-1  state=step-11          pixel(row,col)=[3, 31] P=67.9704 sd=0.065 t=2.5011 role=monitor
+  id=tap-1  state=step-12          pixel(row,col)=[3, 31] P=68.0564 sd=0.065 t=3.0511 role=monitor
+  id=tap-1  state=latch            pixel(row,col)=[3, 31] P=68.0374 sd=0.065 t=4.0011 role=monitor
+  id=tap-2  state=latch            pixel(row,col)=[54, 28] P=67.9795 sd=0.065 t=4.0011 role=monitor
+  id=tap-1  state=check            pixel(row,col)=[3, 31] P=67.9788 sd=0.065 t=4.6011 role=monitor
+  id=tap-2  state=check            pixel(row,col)=[54, 28] P=62.8937 sd=0.065 t=4.6011 role=monitor
+  id=tap-1  state=train-1          pixel(row,col)=[30, 22] P=21.9990 sd=0.065 t=8.0011 role=training
+  id=tap-1  state=train-2          pixel(row,col)=[30, 22] P=21.9339 sd=0.065 t=10.0011 role=training
+  id=tap-1  state=train-3          pixel(row,col)=[30, 22] P=21.9532 sd=0.065 t=12.0011 role=training
+  id=tap-1  state=train-4          pixel(row,col)=[30, 22] P=41.9953 sd=0.065 t=14.0011 role=training
+  id=tap-1  state=train-5          pixel(row,col)=[30, 22] P=41.9710 sd=0.065 t=16.0011 role=training
+  id=tap-1  state=train-6          pixel(row,col)=[30, 22] P=41.9933 sd=0.065 t=18.0011 role=training
+  id=tap-1  state=train-7          pixel(row,col)=[30, 22] P=65.0133 sd=0.065 t=20.0011 role=training
+  id=tap-1  state=train-8          pixel(row,col)=[30, 22] P=65.0340 sd=0.065 t=22.0011 role=training
+  id=tap-1  state=train-9          pixel(row,col)=[30, 22] P=65.0135 sd=0.065 t=24.0011 role=training
+  id=tap-1  state=train-10         pixel(row,col)=[30, 22] P=86.9765 sd=0.065 t=26.0011 role=training
+  id=tap-1  state=train-11         pixel(row,col)=[30, 22] P=87.0413 sd=0.065 t=28.0011 role=training
+  id=tap-1  state=train-12         pixel(row,col)=[30, 22] P=86.9766 sd=0.065 t=30.0011 role=training
+  id=tap-1  state=independent-52   pixel(row,col)=[30, 22] P=51.9941 sd=0.065 t=33.0011 role=witness
+gate states: ['check', 'independent-52', 'latch', 'step-0', 'step-1', 'step-10', 'step-11', 'step-12', 'step-2', 'step-3', 'step-4', 'step-5', 'step-6', 'step-7', 'step-8', 'step-9', 'train-1', 'train-10', 'train-11', 'train-12', 'train-2', 'train-3', 'train-4', 'train-5', 'train-6', 'train-7', 'train-8', 'train-9']
+  array gates        shape=(196, 42, 60) dtype=uint16
+  array dark         shape=(7, 42, 60) dtype=uint16
+  array flat         shape=(7, 42, 60) dtype=uint16
+  array red          shape=(28, 42, 60) dtype=uint16
+  array reference    shape=(28, 42, 60) dtype=uint16
+  array temperature  shape=(28, 42, 60) dtype=float64
+  array oxygen       shape=(28, 42, 60) dtype=float64
+====================================================================================================
+hold-63 title= hold-63 visit= hold-63 thickness= 1.35
+states:
+  step-0           time=1.0      label=Independent upstream and camera clock 0 s
+  step-1           time=1.06     label=Independent upstream and camera clock 0.06 s
+  step-2           time=1.1      label=Independent upstream and camera clock 0.1 s
+  step-3           time=1.1400000000000001 label=Independent upstream and camera clock 0.14 s
+  step-4           time=1.19     label=Independent upstream and camera clock 0.19 s
+  step-5           time=1.26     label=Independent upstream and camera clock 0.26 s
+  step-6           time=1.34     label=Independent upstream and camera clock 0.34 s
+  step-7           time=1.47     label=Independent upstream and camera clock 0.47 s
+  step-8           time=1.62     label=Independent upstream and camera clock 0.62 s
+  step-9           time=1.83     label=Independent upstream and camera clock 0.83 s
+  step-10          time=2.08     label=Independent upstream and camera clock 1.08 s
+  step-11          time=2.5      label=Independent upstream and camera clock 1.5 s
+  step-12          time=3.05     label=Independent upstream and camera clock 2.05 s
+  latch            time=4.0      label=Independent isolated receiver clock latch
+  check            time=4.6      label=Independent isolated receiver clock check
+  train-1          time=8.0      label=Gauge 22 kPa · 19 C
+  train-2          time=10.0     label=Gauge 22 kPa · 24 C
+  train-3          time=12.0     label=Gauge 22 kPa · 31 C
+  train-4          time=14.0     label=Gauge 42 kPa · 19 C
+  train-5          time=16.0     label=Gauge 42 kPa · 24 C
+  train-6          time=18.0     label=Gauge 42 kPa · 31 C
+  train-7          time=20.0     label=Gauge 65 kPa · 19 C
+  train-8          time=22.0     label=Gauge 65 kPa · 24 C
+  train-9          time=24.0     label=Gauge 65 kPa · 31 C
+  train-10         time=26.0     label=Gauge 87 kPa · 19 C
+  train-11         time=28.0     label=Gauge 87 kPa · 24 C
+  train-12         time=30.0     label=Gauge 87 kPa · 31 C
+  independent-52   time=33.0     label=Independent gauge 52 kPa · 27 C
+taps:
+  id=tap-1  state=step-0           pixel(row,col)=[3, 31] P=36.0184 sd=0.065 t=1.0011 role=monitor
+  id=tap-1  state=step-1           pixel(row,col)=[3, 31] P=35.9831 sd=0.065 t=1.0611000000000002 role=monitor
+  id=tap-1  state=step-2           pixel(row,col)=[3, 31] P=68.0320 sd=0.065 t=1.1011000000000002 role=monitor
+  id=tap-1  state=step-3           pixel(row,col)=[3, 31] P=68.0007 sd=0.065 t=1.1411000000000002 role=monitor
+  id=tap-1  state=step-4           pixel(row,col)=[3, 31] P=67.9613 sd=0.065 t=1.1911 role=monitor
+  id=tap-1  state=step-5           pixel(row,col)=[3, 31] P=68.0495 sd=0.065 t=1.2611 role=monitor
+  id=tap-1  state=step-6           pixel(row,col)=[3, 31] P=68.0044 sd=0.065 t=1.3411000000000002 role=monitor
+  id=tap-1  state=step-7           pixel(row,col)=[3, 31] P=68.0011 sd=0.065 t=1.4711 role=monitor
+  id=tap-1  state=step-8           pixel(row,col)=[3, 31] P=67.9771 sd=0.065 t=1.6211000000000002 role=monitor
+  id=tap-1  state=step-9           pixel(row,col)=[3, 31] P=67.9938 sd=0.065 t=1.8311000000000002 role=monitor
+  id=tap-1  state=step-10          pixel(row,col)=[3, 31] P=67.9854 sd=0.065 t=2.0811 role=monitor
+  id=tap-1  state=step-11          pixel(row,col)=[3, 31] P=67.9704 sd=0.065 t=2.5011 role=monitor
+  id=tap-1  state=step-12          pixel(row,col)=[3, 31] P=68.0564 sd=0.065 t=3.0511 role=monitor
+  id=tap-1  state=latch            pixel(row,col)=[3, 31] P=68.0374 sd=0.065 t=4.0011 role=monitor
+  id=tap-2  state=latch            pixel(row,col)=[54, 28] P=67.9795 sd=0.065 t=4.0011 role=monitor
+  id=tap-1  state=check            pixel(row,col)=[3, 31] P=67.9788 sd=0.065 t=4.6011 role=monitor
+  id=tap-1  state=train-1          pixel(row,col)=[30, 22] P=21.9905 sd=0.065 t=8.0011 role=training
+  id=tap-1  state=train-2          pixel(row,col)=[30, 22] P=21.9889 sd=0.065 t=10.0011 role=training
+  id=tap-1  state=train-3          pixel(row,col)=[30, 22] P=22.0809 sd=0.065 t=12.0011 role=training
+  id=tap-1  state=train-4          pixel(row,col)=[30, 22] P=42.0014 sd=0.065 t=14.0011 role=training
+  id=tap-1  state=train-5          pixel(row,col)=[30, 22] P=42.0621 sd=0.065 t=16.0011 role=training
+  id=tap-1  state=train-6          pixel(row,col)=[30, 22] P=42.0247 sd=0.065 t=18.0011 role=training
+  id=tap-1  state=train-7          pixel(row,col)=[30, 22] P=64.9774 sd=0.065 t=20.0011 role=training
+  id=tap-1  state=train-8          pixel(row,col)=[30, 22] P=64.9532 sd=0.065 t=22.0011 role=training
+  id=tap-1  state=train-9          pixel(row,col)=[30, 22] P=64.9796 sd=0.065 t=24.0011 role=training
+  id=tap-1  state=train-10         pixel(row,col)=[30, 22] P=87.0633 sd=0.065 t=26.0011 role=training
+  id=tap-1  state=train-11         pixel(row,col)=[30, 22] P=87.0309 sd=0.065 t=28.0011 role=training
+  id=tap-1  state=train-12         pixel(row,col)=[30, 22] P=87.0019 sd=0.065 t=30.0011 role=training
+  id=tap-1  state=independent-52   pixel(row,col)=[30, 22] P=51.9746 sd=0.065 t=33.0011 role=witness
+gate states: ['check', 'independent-52', 'latch', 'step-0', 'step-1', 'step-10', 'step-11', 'step-12', 'step-2', 'step-3', 'step-4', 'step-5', 'step-6', 'step-7', 'step-8', 'step-9', 'train-1', 'train-10', 'train-11', 'train-12', 'train-2', 'train-3', 'train-4', 'train-5', 'train-6', 'train-7', 'train-8', 'train-9']
+  array gates        shape=(196, 42, 60) dtype=uint16
+  array dark         shape=(7, 42, 60) dtype=uint16
+  array flat         shape=(7, 42, 60) dtype=uint16
+  array red          shape=(28, 42, 60) dtype=uint16
+  array reference    shape=(28, 42, 60) dtype=uint16
+  array temperature  shape=(28, 42, 60) dtype=float64
+  array oxygen       shape=(28, 42, 60) dtype=float64
+====================================================================================================
+DIFF hold-21 vs hold-22 observation.json:
+json identical: False len 33151 33151
+  differing key: pressure_taps
+   A: [{"absolute_kpa": 35.966625401143055, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-0", "time_s": 1.0011}, {"absolute_kpa": 36.006350528813314, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-1", "time_s": 1.0611000000000002}, {"absolute_kpa": 68.01599381635555, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-2", "time_s": 1.1011000000000002}, {"absolute_kpa": 67.94203516806424, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-3", "time_s": 1.1411000000000002}, {"absolute_kpa": 68.01329078327907, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-4", "time_s": 1.1911}, {"absolute_kpa": 68.02363710763257, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-5", "time_s": 1.2611}, {"absolute_kpa": 68.01017814418819, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-6", "time_s": 1.3411000000000002}, {"absolute_kpa": 67.96442989097513, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-7", "time_s": 1.4711}, {"absolute_kpa": 67.9910884839601, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-8", "time_s": 1.6211000000000002}, {"absolute_kpa": 68.02777714442178, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-9", "time_s": 1.831100000000000
+   B: [{"absolute_kpa": 35.966625401143055, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-0", "time_s": 1.0011}, {"absolute_kpa": 36.006350528813314, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-1", "time_s": 1.0611000000000002}, {"absolute_kpa": 68.01599381635555, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-2", "time_s": 1.1011000000000002}, {"absolute_kpa": 67.94203516806424, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-3", "time_s": 1.1411000000000002}, {"absolute_kpa": 68.01329078327907, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-4", "time_s": 1.1911}, {"absolute_kpa": 68.02363710763257, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-5", "time_s": 1.2611}, {"absolute_kpa": 68.01017814418819, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-6", "time_s": 1.3411000000000002}, {"absolute_kpa": 67.96442989097513, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-7", "time_s": 1.4711}, {"absolute_kpa": 67.9910884839601, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-8", "time_s": 1.6211000000000002}, {"absolute_kpa": 68.02777714442178, "id": "tap-1", "pixel": [3, 31], "role": "monitor", "sd_kpa": 0.065, "state": "step-9", "time_s": 1.831100000000000
+  differing key: title
+   A: hold-21  B: hold-22
+  differing key: visit
+   A: hold-21  B: hold-22
+DIFF hold-61 vs hold-62 observation.json identical: False

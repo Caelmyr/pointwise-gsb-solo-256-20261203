@@ -1,0 +1,476 @@
+{
+ "master_run_id": "run-85842cef008a98149907dd1d19fa",
+ "finding_refs": [
+  {
+   "operation": "calibration",
+   "archive": "run-11",
+   "run_id": "run-d35a51746ff33dfba3faa2e1b53b",
+   "witness_max_error_kpa": 0.10911674511802971
+  },
+  {
+   "operation": "calibration",
+   "archive": "run-12",
+   "run_id": "run-49d3797d5f8ad7cc36d6bacfb36b",
+   "witness_max_error_kpa": 0.25904934586829853
+  },
+  {
+   "operation": "calibration",
+   "archive": "plate-21",
+   "run_id": "run-8fb7de974ce95a8bb537a7d21f88",
+   "witness_max_error_kpa": 0.3177850080998823
+  },
+  {
+   "operation": "calibration",
+   "archive": "plate-61",
+   "run_id": "run-642af8cf3bdccf70070f0fbf068c",
+   "witness_max_error_kpa": 0.07986846885923882
+  },
+  {
+   "operation": "pressure",
+   "archive": "run-11",
+   "run_id": "run-290f4a234632fb6b2b42e551bbe8",
+   "median_kpa": 67.7093919182605
+  },
+  {
+   "operation": "pressure",
+   "archive": "run-12",
+   "run_id": "run-ad62d6e92654ba1459d00d1c1a19",
+   "median_kpa": 67.12698584427285
+  },
+  {
+   "operation": "pressure",
+   "archive": "plate-21",
+   "run_id": "run-f03404e840abe60ad865f3f8456d",
+   "median_kpa": 67.99458618845667
+  },
+  {
+   "operation": "pressure",
+   "archive": "plate-61",
+   "run_id": "run-7ebb6e9b9ce10718e1d6bb119275",
+   "median_kpa": 67.57326437653785
+  },
+  {
+   "operation": "transient",
+   "archive": "run-11",
+   "region": "left",
+   "run_id": "run-eb2200b9bfe1f8c08da468d028cd",
+   "single_stage_lag_s": 0.30193898791413515
+  },
+  {
+   "operation": "transient",
+   "archive": "run-11",
+   "region": "right",
+   "run_id": "run-dfaf450b717bd0687e43c0539bf6",
+   "single_stage_lag_s": 0.4490978485683446
+  },
+  {
+   "operation": "transient",
+   "archive": "run-12",
+   "region": "left",
+   "run_id": "run-ca3da5553d9768eeeb33915b9cfd",
+   "single_stage_lag_s": 0.516749103720688
+  },
+  {
+   "operation": "transient",
+   "archive": "run-12",
+   "region": "right",
+   "run_id": "run-182bd4400068a34e3710fddaecd4",
+   "single_stage_lag_s": 0.7956852040988868
+  },
+  {
+   "operation": "transient",
+   "archive": "plate-21",
+   "region": "left",
+   "run_id": "run-50d1c5f13a181305be9735e9f4b3",
+   "single_stage_lag_s": 0.22659736990555077
+  },
+  {
+   "operation": "transient",
+   "archive": "plate-21",
+   "region": "right",
+   "run_id": "run-9bdb7921c92a1be92831aecdcccd",
+   "single_stage_lag_s": 0.3947663426432429
+  },
+  {
+   "operation": "transient",
+   "archive": "plate-61",
+   "region": "left",
+   "run_id": "run-485ba5b8301ad5eea114380d237c",
+   "single_stage_lag_s": 0.44531962801226943
+  },
+  {
+   "operation": "transient",
+   "archive": "plate-61",
+   "region": "right",
+   "run_id": "run-7216d8c96947a681d664e9d38f52",
+   "single_stage_lag_s": 0.6524892923898059
+  }
+ ],
+ "transient_lag": {
+  "run-11/left": {
+   "run_id": "run-eb2200b9bfe1f8c08da468d028cd",
+   "fitted_lag_s": 0.30193898791413515,
+   "compatible_range_s": [
+    0.30193898791413515,
+    0.30193898791413515
+   ],
+   "step_bracket_s": [
+    1.0611000000000002,
+    1.1011000000000002
+   ],
+   "plateaus_kpa": [
+    35.98370881175175,
+    67.98837508294496
+   ]
+  },
+  "run-11/right": {
+   "run_id": "run-dfaf450b717bd0687e43c0539bf6",
+   "fitted_lag_s": 0.4490978485683446,
+   "compatible_range_s": [
+    0.4490978485683446,
+    0.4594655602627698
+   ],
+   "step_bracket_s": [
+    1.0611000000000002,
+    1.1011000000000002
+   ],
+   "plateaus_kpa": [
+    35.98370881175175,
+    67.98837508294496
+   ]
+  },
+  "run-12/left": {
+   "run_id": "run-ca3da5553d9768eeeb33915b9cfd",
+   "fitted_lag_s": 0.516749103720688,
+   "compatible_range_s": [
+    0.516749103720688,
+    0.5380252689949674
+   ],
+   "step_bracket_s": [
+    1.0611000000000002,
+    1.1011000000000002
+   ],
+   "plateaus_kpa": [
+    35.94335888854175,
+    68.0033580603088
+   ]
+  },
+  "run-12/right": {
+   "run_id": "run-182bd4400068a34e3710fddaecd4",
+   "fitted_lag_s": 0.7956852040988868,
+   "compatible_range_s": [
+    0.7956852040988868,
+    0.8090650080164709
+   ],
+   "step_bracket_s": [
+    1.0611000000000002,
+    1.1011000000000002
+   ],
+   "plateaus_kpa": [
+    35.94335888854175,
+    68.0033580603088
+   ]
+  },
+  "plate-21/left": {
+   "run_id": "run-50d1c5f13a181305be9735e9f4b3",
+   "fitted_lag_s": 0.22659736990555077,
+   "compatible_range_s": [
+    0.22659736990555077,
+    0.2369143527459259
+   ],
+   "step_bracket_s": [
+    1.0611000000000002,
+    1.1011000000000002
+   ],
+   "plateaus_kpa": [
+    36.017245089574736,
+    67.99949616805863
+   ]
+  },
+  "plate-21/right": {
+   "run_id": "run-9bdb7921c92a1be92831aecdcccd",
+   "fitted_lag_s": 0.3947663426432429,
+   "compatible_range_s": [
+    0.3947663426432429,
+    0.40801146678437794
+   ],
+   "step_bracket_s": [
+    1.0611000000000002,
+    1.1011000000000002
+   ],
+   "plateaus_kpa": [
+    36.017245089574736,
+    67.99949616805863
+   ]
+  },
+  "plate-61/left": {
+   "run_id": "run-485ba5b8301ad5eea114380d237c",
+   "fitted_lag_s": 0.44531962801226943,
+   "compatible_range_s": [
+    0.44531962801226943,
+    0.4554095181413068
+   ],
+   "step_bracket_s": [
+    1.0611000000000002,
+    1.1011000000000002
+   ],
+   "plateaus_kpa": [
+    35.98609557713243,
+    67.9876305274228
+   ]
+  },
+  "plate-61/right": {
+   "run_id": "run-7216d8c96947a681d664e9d38f52",
+   "fitted_lag_s": 0.6524892923898059,
+   "compatible_range_s": [
+    0.6524892923898059,
+    0.6641819646790443
+   ],
+   "step_bracket_s": [
+    1.0611000000000002,
+    1.1011000000000002
+   ],
+   "plateaus_kpa": [
+    35.98609557713243,
+    67.9876305274228
+   ]
+  }
+ },
+ "receipts": {
+  "plate-21": [
+   {
+    "archive": "hold-21.zip",
+    "tap_id": "tap-2",
+    "required_probe_column_row": [
+     54,
+     28
+    ],
+    "tap2_rows": [
+     {
+      "state": "latch",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 68.00805509535522,
+      "time_s": 4.0011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     },
+     {
+      "state": "check",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 67.63225407985045,
+      "time_s": 4.6011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     }
+    ],
+    "same_gauge_and_position": true,
+    "latch_abs_kpa": 68.00805509535522,
+    "check_abs_kpa": 67.63225407985045,
+    "gauge_clock_interval_s": 0.5999999999999996,
+    "clock_within_tolerance_0.01": true,
+    "pressure_drop_kpa": 0.37580101550476286,
+    "drop_within_2kpa": true,
+    "both_real_values_present": true,
+    "verdict": "界内",
+    "reason": "压降 0.376 kPa ≤ 2.0 kPa，时钟 0.600 s 合规，表位一致",
+    "problems": []
+   },
+   {
+    "archive": "hold-22.zip",
+    "tap_id": "tap-2",
+    "required_probe_column_row": [
+     54,
+     28
+    ],
+    "tap2_rows": [
+     {
+      "state": "latch",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 68.00805509535522,
+      "time_s": 4.0011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     },
+     {
+      "state": "check",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 62.88225407985044,
+      "time_s": 4.6011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     }
+    ],
+    "same_gauge_and_position": true,
+    "latch_abs_kpa": 68.00805509535522,
+    "check_abs_kpa": 62.88225407985044,
+    "gauge_clock_interval_s": 0.5999999999999996,
+    "clock_within_tolerance_0.01": true,
+    "pressure_drop_kpa": 5.125801015504777,
+    "drop_within_2kpa": false,
+    "both_real_values_present": true,
+    "verdict": "退回",
+    "reason": "两实表值齐但压降 5.126 kPa > 2.0 kPa",
+    "problems": []
+   },
+   {
+    "archive": "hold-23.zip",
+    "tap_id": "tap-2",
+    "required_probe_column_row": [
+     54,
+     28
+    ],
+    "tap2_rows": [
+     {
+      "state": "latch",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 68.00805509535522,
+      "time_s": 4.0011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     }
+    ],
+    "same_gauge_and_position": true,
+    "both_real_values_present": false,
+    "pressure_drop_kpa": null,
+    "verdict": "缺证",
+    "reason": "缺 tap-2 check（0.60 s 后）实表行",
+    "problems": [
+     "缺 tap-2 check（0.60 s 后）实表行"
+    ]
+   }
+  ],
+  "plate-61": [
+   {
+    "archive": "hold-61.zip",
+    "tap_id": "tap-2",
+    "required_probe_column_row": [
+     54,
+     28
+    ],
+    "tap2_rows": [
+     {
+      "state": "latch",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 67.97947229654133,
+      "time_s": 4.0011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     },
+     {
+      "state": "check",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 67.64371191696732,
+      "time_s": 4.6011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     }
+    ],
+    "same_gauge_and_position": true,
+    "latch_abs_kpa": 67.97947229654133,
+    "check_abs_kpa": 67.64371191696732,
+    "gauge_clock_interval_s": 0.5999999999999996,
+    "clock_within_tolerance_0.01": true,
+    "pressure_drop_kpa": 0.33576037957401184,
+    "drop_within_2kpa": true,
+    "both_real_values_present": true,
+    "verdict": "界内",
+    "reason": "压降 0.336 kPa ≤ 2.0 kPa，时钟 0.600 s 合规，表位一致",
+    "problems": []
+   },
+   {
+    "archive": "hold-62.zip",
+    "tap_id": "tap-2",
+    "required_probe_column_row": [
+     54,
+     28
+    ],
+    "tap2_rows": [
+     {
+      "state": "latch",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 67.97947229654133,
+      "time_s": 4.0011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     },
+     {
+      "state": "check",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 62.89371191696732,
+      "time_s": 4.6011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     }
+    ],
+    "same_gauge_and_position": true,
+    "latch_abs_kpa": 67.97947229654133,
+    "check_abs_kpa": 62.89371191696732,
+    "gauge_clock_interval_s": 0.5999999999999996,
+    "clock_within_tolerance_0.01": true,
+    "pressure_drop_kpa": 5.085760379574012,
+    "drop_within_2kpa": false,
+    "both_real_values_present": true,
+    "verdict": "退回",
+    "reason": "两实表值齐但压降 5.086 kPa > 2.0 kPa",
+    "problems": []
+   },
+   {
+    "archive": "hold-63.zip",
+    "tap_id": "tap-2",
+    "required_probe_column_row": [
+     54,
+     28
+    ],
+    "tap2_rows": [
+     {
+      "state": "latch",
+      "pixel_json_[col,row]": [
+       54,
+       28
+      ],
+      "absolute_kpa": 67.97947229654133,
+      "time_s": 4.0011,
+      "sd_kpa": 0.065,
+      "role": "monitor"
+     }
+    ],
+    "same_gauge_and_position": true,
+    "both_real_values_present": false,
+    "pressure_drop_kpa": null,
+    "verdict": "缺证",
+    "reason": "缺 tap-2 check（0.60 s 后）实表行",
+    "problems": [
+     "缺 tap-2 check（0.60 s 后）实表行"
+    ]
+   }
+  ]
+ },
+ "library_root": "/workspace/work/quenchmap-data"
+}

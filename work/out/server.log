@@ -1,0 +1,53 @@
+QuenchMap serving on http://127.0.0.1:20659  data= /workspace/work/quenchmap-data
+ * Serving Flask app 'quenchmap.web'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:20659
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [03/Dec/2026 01:35:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:35:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:35:21] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:35:29] "GET /api/results/run-85842cef008a98149907dd1d19fa HTTP/1.1" 200 -
+[2026-12-03 01:35:29,979] ERROR in app: Exception on /api/results/run-85842cef008a98149907dd1d19fa/evidence.zip [GET]
+Traceback (most recent call last):
+  File "/opt/pointwise-env/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pointwise-env/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pointwise-env/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pointwise-env/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quenchmap/web.py", line 350, in result_evidence
+    content=exchange.package(meta,result,blob,originals)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/quenchmap/exchange.py", line 39, in package
+    "acquisition_provenance":result.summary["acquisition_provenance"],
+                             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'acquisition_provenance'
+127.0.0.1 - - [03/Dec/2026 01:35:29] "[35m[1mGET /api/results/run-85842cef008a98149907dd1d19fa/evidence.zip HTTP/1.1[0m" 500 -
+127.0.0.1 - - [03/Dec/2026 01:35:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:35:30] "GET /api/results/run-85842cef008a98149907dd1d19fa/image/coating-time HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:36:47] "GET /api/results/run-85842cef008a98149907dd1d19fa/evidence.zip HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:37:06] "POST /api/results/run-50d1c5f13a181305be9735e9f4b3/reproduce HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:37:17] "GET /api/results/run-8fb7de974ce95a8bb537a7d21f88/evidence.zip HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:37:17] "POST /api/exchange/inspect HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:39:35] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:42:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:42:08] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:42:08] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:42:08] "GET /api/captures/cap-2cf7c8b8356db3fb864cbc62d0b9/gauges.csv HTTP/1.1" 200 -
+QuenchMap serving on http://127.0.0.1:20659  data= /workspace/work/quenchmap-data
+ * Serving Flask app 'quenchmap.web'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:20659
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [03/Dec/2026 01:49:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:49:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:49:48] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 01:49:48] "GET /api/results/run-85842cef008a98149907dd1d19fa HTTP/1.1" 200 -

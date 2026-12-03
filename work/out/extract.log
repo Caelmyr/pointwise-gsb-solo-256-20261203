@@ -1,0 +1,161 @@
+[run-11] parsed title=run-11 shape=(42, 60) zip_sha=49673045c3041655 thickness=
+[run-11] calibration coeffs=[0.015009, 0.000364, 0.001525, 2e-05] max_train_resid=0.00012 witness=[{"state": "independent-52", "tap_pressure_kpa": 51.956982277988224, "predicted_pressure_kpa": 51.847865532870195, "error_kpa": 0.10911674511802971, "temperature_c": 27.00141785888916, "oxygen_fraction": 0.20981645025495443}]
+  step-0   t=1.0    L med=35.565 (n=64) R med=36.137 (n=64)
+  step-1   t=1.06   L med=35.861 (n=64) R med=36.185 (n=64)
+  step-2   t=1.1    L med=35.967 (n=64) R med=35.872 (n=64)
+  step-3   t=1.1400000000000001 L med=37.140 (n=64) R med=36.664 (n=64)
+  step-4   t=1.19   L med=40.710 (n=64) R med=38.496 (n=64)
+  step-5   t=1.26   L med=47.152 (n=64) R med=42.674 (n=64)
+  step-6   t=1.34   L med=53.218 (n=64) R med=47.281 (n=64)
+  step-7   t=1.47   L med=60.558 (n=64) R med=53.612 (n=64)
+  step-8   t=1.62   L med=64.543 (n=64) R med=59.982 (n=64)
+  step-9   t=1.83   L med=66.669 (n=64) R med=64.152 (n=64)
+  step-10  t=2.08   L med=67.601 (n=64) R med=66.510 (n=64)
+  step-11  t=2.5    L med=67.585 (n=64) R med=67.223 (n=64)
+  step-12  t=3.05   L med=67.597 (n=64) R med=67.428 (n=64)
+[run-11] brightness: left=1546.1600451769032 right=1136.302516351403
+[run-12] parsed title=run-12 shape=(42, 60) zip_sha=3bb3881fc39dfb40 thickness=
+[run-12] calibration coeffs=[0.014981, 0.000376, 0.001521, 2e-05] max_train_resid=0.00006 witness=[{"state": "independent-52", "tap_pressure_kpa": 52.02859369833264, "predicted_pressure_kpa": 51.769544352464344, "error_kpa": 0.25904934586829853, "temperature_c": 26.987383160058492, "oxygen_fraction": 0.20986105339719935}]
+  step-0   t=1.0    L med=36.328 (n=64) R med=36.216 (n=64)
+  step-1   t=1.06   L med=36.060 (n=64) R med=36.111 (n=64)
+  step-2   t=1.1    L med=35.975 (n=64) R med=36.130 (n=64)
+  step-3   t=1.1400000000000001 L med=36.606 (n=64) R med=36.623 (n=64)
+  step-4   t=1.19   L med=38.933 (n=64) R med=37.241 (n=64)
+  step-5   t=1.26   L med=41.857 (n=64) R med=39.411 (n=64)
+  step-6   t=1.34   L med=45.760 (n=64) R med=42.412 (n=64)
+  step-7   t=1.47   L med=51.979 (n=64) R med=46.759 (n=64)
+  step-8   t=1.62   L med=57.293 (n=64) R med=51.406 (n=64)
+  step-9   t=1.83   L med=61.924 (n=64) R med=56.182 (n=64)
+  step-10  t=2.08   L med=64.833 (n=64) R med=60.277 (n=64)
+  step-11  t=2.5    L med=67.041 (n=64) R med=64.684 (n=64)
+  step-12  t=3.05   L med=67.444 (n=64) R med=66.339 (n=64)
+[run-12] brightness: left=1540.4860027052277 right=1405.8432617126282
+[plate-21] parsed title=plate-21 shape=(42, 60) zip_sha=4b862c5836278a6b thickness=
+[plate-21] calibration coeffs=[0.014987, 0.000379, 0.001522, 1.9e-05] max_train_resid=0.00013 witness=[{"state": "independent-52", "tap_pressure_kpa": 51.95566296305979, "predicted_pressure_kpa": 52.27344797115967, "error_kpa": 0.3177850080998823, "temperature_c": 26.991734268086073, "oxygen_fraction": 0.20986457623973087}]
+  step-0   t=1.0    L med=36.171 (n=64) R med=35.833 (n=64)
+  step-1   t=1.06   L med=36.201 (n=64) R med=36.291 (n=64)
+  step-2   t=1.1    L med=36.062 (n=64) R med=36.354 (n=64)
+  step-3   t=1.1400000000000001 L med=37.780 (n=64) R med=36.784 (n=64)
+  step-4   t=1.19   L med=43.280 (n=64) R med=40.090 (n=64)
+  step-5   t=1.26   L med=50.801 (n=64) R med=45.272 (n=64)
+  step-6   t=1.34   L med=58.206 (n=64) R med=50.850 (n=64)
+  step-7   t=1.47   L med=63.768 (n=64) R med=58.531 (n=64)
+  step-8   t=1.62   L med=66.829 (n=64) R med=63.838 (n=64)
+  step-9   t=1.83   L med=68.175 (n=64) R med=66.108 (n=64)
+  step-10  t=2.08   L med=68.181 (n=64) R med=67.323 (n=64)
+  step-11  t=2.5    L med=67.899 (n=64) R med=68.530 (n=64)
+  step-12  t=3.05   L med=67.756 (n=64) R med=68.147 (n=64)
+[plate-21] brightness: left=1541.3609359766988 right=698.0893407154801
+[plate-61] parsed title=plate-61 shape=(42, 60) zip_sha=ee0cf994b32af80c thickness=
+[plate-61] calibration coeffs=[0.01493, 0.000359, 0.001525, 2.1e-05] max_train_resid=0.00014 witness=[{"state": "independent-52", "tap_pressure_kpa": 52.01724283894187, "predicted_pressure_kpa": 52.09711130780111, "error_kpa": 0.07986846885923882, "temperature_c": 26.994345585722563, "oxygen_fraction": 0.21005224173228235}]
+  step-0   t=1.0    L med=36.212 (n=64) R med=36.257 (n=64)
+  step-1   t=1.06   L med=35.769 (n=64) R med=35.932 (n=64)
+  step-2   t=1.1    L med=35.951 (n=64) R med=35.925 (n=64)
+  step-3   t=1.1400000000000001 L med=36.423 (n=64) R med=36.588 (n=64)
+  step-4   t=1.19   L med=39.248 (n=64) R med=37.621 (n=64)
+  step-5   t=1.26   L med=43.066 (n=64) R med=40.128 (n=64)
+  step-6   t=1.34   L med=47.980 (n=64) R med=43.152 (n=64)
+  step-7   t=1.47   L med=54.175 (n=64) R med=48.223 (n=64)
+  step-8   t=1.62   L med=59.112 (n=64) R med=53.743 (n=64)
+  step-9   t=1.83   L med=63.409 (n=64) R med=58.892 (n=64)
+  step-10  t=2.08   L med=66.054 (n=64) R med=62.634 (n=64)
+  step-11  t=2.5    L med=67.767 (n=64) R med=65.678 (n=64)
+  step-12  t=3.05   L med=67.909 (n=64) R med=67.459 (n=64)
+[plate-61] brightness: left=1543.3227728595216 right=1402.4556589063695
+[hold-21] parsed title=hold-21 shape=(42, 60) zip_sha=2cf7c8b8356db3fb thickness=
+[hold-21] calibration coeffs=[0.014989, 0.00038, 0.001524, 1.9e-05] max_train_resid=0.00011 witness=[{"state": "independent-52", "tap_pressure_kpa": 52.02223470075267, "predicted_pressure_kpa": 51.83169887151695, "error_kpa": 0.19053582923572066, "temperature_c": 26.98779582932452, "oxygen_fraction": 0.20992783017707045}]
+  step-0   t=1.0    L med=35.907 (n=64) R med=36.118 (n=64)
+  step-1   t=1.06   L med=36.058 (n=64) R med=35.406 (n=64)
+  step-2   t=1.1    L med=35.807 (n=64) R med=35.677 (n=64)
+  step-3   t=1.1400000000000001 L med=37.978 (n=64) R med=36.412 (n=64)
+  step-4   t=1.19   L med=42.920 (n=64) R med=39.279 (n=64)
+  step-5   t=1.26   L med=50.855 (n=64) R med=44.938 (n=64)
+  step-6   t=1.34   L med=57.653 (n=64) R med=51.142 (n=64)
+  step-7   t=1.47   L med=63.975 (n=64) R med=58.303 (n=64)
+  step-8   t=1.62   L med=66.779 (n=64) R med=63.362 (n=64)
+  step-9   t=1.83   L med=67.711 (n=64) R med=66.186 (n=64)
+  step-10  t=2.08   L med=67.638 (n=64) R med=67.699 (n=64)
+  step-11  t=2.5    L med=67.925 (n=64) R med=67.094 (n=64)
+  step-12  t=3.05   L med=68.125 (n=64) R med=68.197 (n=64)
+[hold-21] brightness: left=1530.2250599336303 right=700.5913699837126
+[hold-22] parsed title=hold-22 shape=(42, 60) zip_sha=e32b260140ddad43 thickness=
+[hold-22] calibration coeffs=[0.014989, 0.00038, 0.001524, 1.9e-05] max_train_resid=0.00011 witness=[{"state": "independent-52", "tap_pressure_kpa": 52.02223470075267, "predicted_pressure_kpa": 51.83169887151695, "error_kpa": 0.19053582923572066, "temperature_c": 26.98779582932452, "oxygen_fraction": 0.20992783017707045}]
+  step-0   t=1.0    L med=35.907 (n=64) R med=36.118 (n=64)
+  step-1   t=1.06   L med=36.058 (n=64) R med=35.406 (n=64)
+  step-2   t=1.1    L med=35.807 (n=64) R med=35.677 (n=64)
+  step-3   t=1.1400000000000001 L med=37.978 (n=64) R med=36.412 (n=64)
+  step-4   t=1.19   L med=42.920 (n=64) R med=39.279 (n=64)
+  step-5   t=1.26   L med=50.855 (n=64) R med=44.938 (n=64)
+  step-6   t=1.34   L med=57.653 (n=64) R med=51.142 (n=64)
+  step-7   t=1.47   L med=63.975 (n=64) R med=58.303 (n=64)
+  step-8   t=1.62   L med=66.779 (n=64) R med=63.362 (n=64)
+  step-9   t=1.83   L med=67.711 (n=64) R med=66.186 (n=64)
+  step-10  t=2.08   L med=67.638 (n=64) R med=67.699 (n=64)
+  step-11  t=2.5    L med=67.925 (n=64) R med=67.094 (n=64)
+  step-12  t=3.05   L med=68.125 (n=64) R med=68.197 (n=64)
+[hold-22] brightness: left=1530.2250599336303 right=700.5913699837126
+[hold-23] parsed title=hold-23 shape=(42, 60) zip_sha=039dc342294cdf03 thickness=
+[hold-23] calibration coeffs=[0.015079, 0.000382, 0.001516, 1.9e-05] max_train_resid=0.00014 witness=[{"state": "independent-52", "tap_pressure_kpa": 51.98485065385624, "predicted_pressure_kpa": 51.8376622598835, "error_kpa": 0.14718839397274053, "temperature_c": 26.989085067765625, "oxygen_fraction": 0.21008348269953778}]
+  step-0   t=1.0    L med=35.765 (n=64) R med=35.928 (n=64)
+  step-1   t=1.06   L med=35.932 (n=64) R med=35.336 (n=64)
+  step-2   t=1.1    L med=35.732 (n=64) R med=35.546 (n=64)
+  step-3   t=1.1400000000000001 L med=37.947 (n=64) R med=36.285 (n=64)
+  step-4   t=1.19   L med=42.852 (n=64) R med=39.202 (n=64)
+  step-5   t=1.26   L med=50.749 (n=64) R med=44.889 (n=64)
+  step-6   t=1.34   L med=57.655 (n=64) R med=51.222 (n=64)
+  step-7   t=1.47   L med=64.074 (n=64) R med=58.349 (n=64)
+  step-8   t=1.62   L med=66.845 (n=64) R med=63.368 (n=64)
+  step-9   t=1.83   L med=67.808 (n=64) R med=66.156 (n=64)
+  step-10  t=2.08   L med=67.784 (n=64) R med=67.715 (n=64)
+  step-11  t=2.5    L med=68.064 (n=64) R med=67.278 (n=64)
+  step-12  t=3.05   L med=68.141 (n=64) R med=68.128 (n=64)
+[hold-23] brightness: left=1529.0844036327985 right=700.5298766916687
+[hold-61] parsed title=hold-61 shape=(42, 60) zip_sha=cd051bea0c8799e8 thickness=
+[hold-61] calibration coeffs=[0.015058, 0.000368, 0.001514, 2e-05] max_train_resid=0.00013 witness=[{"state": "independent-52", "tap_pressure_kpa": 51.994058400318636, "predicted_pressure_kpa": 51.56695716842839, "error_kpa": 0.42710123189024785, "temperature_c": 27.020018170068557, "oxygen_fraction": 0.20989009789658636}]
+  step-0   t=1.0    L med=36.454 (n=64) R med=35.980 (n=64)
+  step-1   t=1.06   L med=35.612 (n=64) R med=35.651 (n=64)
+  step-2   t=1.1    L med=36.109 (n=64) R med=36.211 (n=64)
+  step-3   t=1.1400000000000001 L med=36.751 (n=64) R med=36.393 (n=64)
+  step-4   t=1.19   L med=38.874 (n=64) R med=37.664 (n=64)
+  step-5   t=1.26   L med=43.053 (n=64) R med=40.066 (n=64)
+  step-6   t=1.34   L med=47.688 (n=64) R med=43.190 (n=64)
+  step-7   t=1.47   L med=54.404 (n=64) R med=48.185 (n=64)
+  step-8   t=1.62   L med=59.368 (n=64) R med=53.524 (n=64)
+  step-9   t=1.83   L med=63.579 (n=64) R med=58.766 (n=64)
+  step-10  t=2.08   L med=65.774 (n=64) R med=62.446 (n=64)
+  step-11  t=2.5    L med=67.528 (n=64) R med=65.753 (n=64)
+  step-12  t=3.05   L med=68.006 (n=64) R med=67.309 (n=64)
+[hold-61] brightness: left=1537.2709963147145 right=1404.3088432526915
+[hold-62] parsed title=hold-62 shape=(42, 60) zip_sha=707b4b85e259b006 thickness=
+[hold-62] calibration coeffs=[0.015058, 0.000368, 0.001514, 2e-05] max_train_resid=0.00013 witness=[{"state": "independent-52", "tap_pressure_kpa": 51.994058400318636, "predicted_pressure_kpa": 51.56695716842839, "error_kpa": 0.42710123189024785, "temperature_c": 27.020018170068557, "oxygen_fraction": 0.20989009789658636}]
+  step-0   t=1.0    L med=36.454 (n=64) R med=35.980 (n=64)
+  step-1   t=1.06   L med=35.612 (n=64) R med=35.651 (n=64)
+  step-2   t=1.1    L med=36.109 (n=64) R med=36.211 (n=64)
+  step-3   t=1.1400000000000001 L med=36.751 (n=64) R med=36.393 (n=64)
+  step-4   t=1.19   L med=38.874 (n=64) R med=37.664 (n=64)
+  step-5   t=1.26   L med=43.053 (n=64) R med=40.066 (n=64)
+  step-6   t=1.34   L med=47.688 (n=64) R med=43.190 (n=64)
+  step-7   t=1.47   L med=54.404 (n=64) R med=48.185 (n=64)
+  step-8   t=1.62   L med=59.368 (n=64) R med=53.524 (n=64)
+  step-9   t=1.83   L med=63.579 (n=64) R med=58.766 (n=64)
+  step-10  t=2.08   L med=65.774 (n=64) R med=62.446 (n=64)
+  step-11  t=2.5    L med=67.528 (n=64) R med=65.753 (n=64)
+  step-12  t=3.05   L med=68.006 (n=64) R med=67.309 (n=64)
+[hold-62] brightness: left=1537.2709963147145 right=1404.3088432526915
+[hold-63] parsed title=hold-63 shape=(42, 60) zip_sha=ee6d3c3b5022f1b8 thickness=
+[hold-63] calibration coeffs=[0.014943, 0.000368, 0.001523, 2e-05] max_train_resid=0.00017 witness=[{"state": "independent-52", "tap_pressure_kpa": 51.97464081144202, "predicted_pressure_kpa": 51.87872728523341, "error_kpa": 0.09591352620861215, "temperature_c": 27.012855791347423, "oxygen_fraction": 0.20984966213626327}]
+  step-0   t=1.0    L med=36.563 (n=64) R med=36.169 (n=64)
+  step-1   t=1.06   L med=35.768 (n=64) R med=35.839 (n=64)
+  step-2   t=1.1    L med=36.285 (n=64) R med=36.364 (n=64)
+  step-3   t=1.1400000000000001 L med=36.849 (n=64) R med=36.552 (n=64)
+  step-4   t=1.19   L med=38.973 (n=64) R med=37.833 (n=64)
+  step-5   t=1.26   L med=43.165 (n=64) R med=40.157 (n=64)
+  step-6   t=1.34   L med=47.772 (n=64) R med=43.270 (n=64)
+  step-7   t=1.47   L med=54.395 (n=64) R med=48.257 (n=64)
+  step-8   t=1.62   L med=59.406 (n=64) R med=53.576 (n=64)
+  step-9   t=1.83   L med=63.615 (n=64) R med=58.805 (n=64)
+  step-10  t=2.08   L med=65.829 (n=64) R med=62.350 (n=64)
+  step-11  t=2.5    L med=67.435 (n=64) R med=65.728 (n=64)
+  step-12  t=3.05   L med=67.946 (n=64) R med=67.300 (n=64)
+[hold-63] brightness: left=1538.3330020718622 right=1404.3500547260755
+WROTE /workspace/work/out/traces.json

@@ -1,0 +1,5682 @@
+{
+ "run-11": {
+  "name": "run-11",
+  "zip_path": "/workspace/data/cascade-film-inputs/run-11.zip",
+  "zip_sha256": "49673045c30416555d11ea7ca4b839bd463ec2e55a4a44bf176056eef61d8557",
+  "capture_id": "cap-49673045c30416555d11ea7ca4b8",
+  "title": "run-11",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 1.0,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.015009352708604233,
+    0.000364218994271876,
+    0.0015246828084178956,
+    1.9967967611403288e-05
+   ],
+   "coefficient_covariance": [
+    [
+     6.154900250444394e-09,
+     -8.455286879781204e-11,
+     -4.968944677914569e-10,
+     8.642519556498648e-12
+    ],
+    [
+     -8.455286879782014e-11,
+     2.647061419387498e-10,
+     8.700844375420046e-12,
+     -2.1364369329469883e-11
+    ],
+    [
+     -4.968944677914573e-10,
+     8.700844375419067e-12,
+     4.8664723805155173e-11,
+     -9.845621892262593e-13
+    ],
+    [
+     8.6425195564991e-12,
+     -2.136436932946992e-11,
+     -9.845621892263228e-13,
+     2.080558188507094e-12
+    ]
+   ],
+   "max_training_optical_residual": 0.00012202161675297502,
+   "condition": 4.9702960433754715,
+   "physical_domain": [
+    18.97441188246611,
+    31.02665031187082,
+    4.621246857366236,
+    18.270708009807045
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 51.956982277988224,
+     "predicted_pressure_kpa": 51.847865532870195,
+     "error_kpa": 0.10911674511802971,
+     "temperature_c": 27.00141785888916,
+     "oxygen_fraction": 0.20981645025495443
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.56452306895046,
+     "mean_kpa": 35.63792892238138,
+     "sd_kpa_median": 1.1894207952281743,
+     "median_response_rate_per_us": 0.026600825465616977,
+     "median_temperature_c": 24.461508824184854,
+     "median_oxygen_fraction": 0.2099733009512181
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.13664215686742,
+     "mean_kpa": 36.12164715858265,
+     "sd_kpa_median": 1.3795533699962599,
+     "median_response_rate_per_us": 0.026585030460228736,
+     "median_temperature_c": 24.078879647414986,
+     "median_oxygen_fraction": 0.20998064841036818
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.860907731940166,
+     "mean_kpa": 35.92443902578726,
+     "sd_kpa_median": 1.1858639157658624,
+     "median_response_rate_per_us": 0.026712748069372544,
+     "median_temperature_c": 24.413726957086098,
+     "median_oxygen_fraction": 0.21004297084660584
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.18482075301395,
+     "mean_kpa": 36.060440947867576,
+     "sd_kpa_median": 1.3802493610231827,
+     "median_response_rate_per_us": 0.026608652314406553,
+     "median_temperature_c": 24.069582233769513,
+     "median_oxygen_fraction": 0.2099495772753603
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.96710174232981,
+     "mean_kpa": 35.93916539325741,
+     "sd_kpa_median": 1.183209248285122,
+     "median_response_rate_per_us": 0.026769427194496764,
+     "median_temperature_c": 24.4659810514986,
+     "median_oxygen_fraction": 0.21000651893937328
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.871966969923896,
+     "mean_kpa": 35.666093811001105,
+     "sd_kpa_median": 1.3789632984383637,
+     "median_response_rate_per_us": 0.026430147477294032,
+     "median_temperature_c": 24.03191444175103,
+     "median_oxygen_fraction": 0.21017543145812823
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 37.14000060416579,
+     "mean_kpa": 36.98842541687222,
+     "sd_kpa_median": 1.2059559487160558,
+     "median_response_rate_per_us": 0.027145924385297462,
+     "median_temperature_c": 24.449476247696303,
+     "median_oxygen_fraction": 0.2098449034545306
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.66378625545442,
+     "mean_kpa": 36.44215875943114,
+     "sd_kpa_median": 1.3857892753527081,
+     "median_response_rate_per_us": 0.02678096588815486,
+     "median_temperature_c": 24.079123072131505,
+     "median_oxygen_fraction": 0.21004955124291322
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 40.710153138836894,
+     "mean_kpa": 40.86984913791087,
+     "sd_kpa_median": 1.2274164148182998,
+     "median_response_rate_per_us": 0.028351716420718508,
+     "median_temperature_c": 24.452160522862094,
+     "median_oxygen_fraction": 0.2099967647015007
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 38.49557119446452,
+     "mean_kpa": 38.705193065096466,
+     "sd_kpa_median": 1.4025117568150813,
+     "median_response_rate_per_us": 0.027354270439735724,
+     "median_temperature_c": 24.046733738909616,
+     "median_oxygen_fraction": 0.20998186794267043
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 47.15177940131359,
+     "mean_kpa": 47.17179357510899,
+     "sd_kpa_median": 1.2630617953153296,
+     "median_response_rate_per_us": 0.03038530620686774,
+     "median_temperature_c": 24.445236533277164,
+     "median_oxygen_fraction": 0.21010964295830828
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 42.67360792474707,
+     "mean_kpa": 42.65049531677078,
+     "sd_kpa_median": 1.4417413585554033,
+     "median_response_rate_per_us": 0.028645018338017948,
+     "median_temperature_c": 24.03963165109402,
+     "median_oxygen_fraction": 0.20999890736764681
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 53.218313015215344,
+     "mean_kpa": 53.31764358571196,
+     "sd_kpa_median": 1.3095713905009783,
+     "median_response_rate_per_us": 0.032311983232397076,
+     "median_temperature_c": 24.43481508067832,
+     "median_oxygen_fraction": 0.2100381388675474
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 47.281046066172365,
+     "mean_kpa": 47.034538590168594,
+     "sd_kpa_median": 1.4771787689983786,
+     "median_response_rate_per_us": 0.03017044987235305,
+     "median_temperature_c": 24.075781465562574,
+     "median_oxygen_fraction": 0.21008981954713907
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 60.55801153085608,
+     "mean_kpa": 60.58090275659862,
+     "sd_kpa_median": 1.377620880912613,
+     "median_response_rate_per_us": 0.03467685632578506,
+     "median_temperature_c": 24.435906981815258,
+     "median_oxygen_fraction": 0.21006938147721166
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 53.61215433450589,
+     "mean_kpa": 53.841494685530854,
+     "sd_kpa_median": 1.5452468452218708,
+     "median_response_rate_per_us": 0.032200829219779945,
+     "median_temperature_c": 24.06435456267058,
+     "median_oxygen_fraction": 0.20995442507060263
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 64.54343238350157,
+     "mean_kpa": 64.50665544771626,
+     "sd_kpa_median": 1.4193508301481153,
+     "median_response_rate_per_us": 0.03600250284801352,
+     "median_temperature_c": 24.46503774448437,
+     "median_oxygen_fraction": 0.21001589702017154
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 59.98228654303483,
+     "mean_kpa": 59.85159850675957,
+     "sd_kpa_median": 1.6005112752416246,
+     "median_response_rate_per_us": 0.03421891242876983,
+     "median_temperature_c": 24.072737988070052,
+     "median_oxygen_fraction": 0.20997119814482557
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 66.6690049647968,
+     "mean_kpa": 66.80525895243107,
+     "sd_kpa_median": 1.4261468380906215,
+     "median_response_rate_per_us": 0.03666653661558134,
+     "median_temperature_c": 24.434912879024157,
+     "median_oxygen_fraction": 0.21004552400074017
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 64.1524643375997,
+     "mean_kpa": 64.09584786614846,
+     "sd_kpa_median": 1.6295275587464708,
+     "median_response_rate_per_us": 0.035591630121091136,
+     "median_temperature_c": 24.038553670876283,
+     "median_oxygen_fraction": 0.21001149508716815
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.60116116645256,
+     "mean_kpa": 67.525671765398,
+     "sd_kpa_median": 1.43726999783867,
+     "median_response_rate_per_us": 0.03694412840749431,
+     "median_temperature_c": 24.469383586992194,
+     "median_oxygen_fraction": 0.20982343345279325
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 66.5095117109166,
+     "mean_kpa": 66.50434370496141,
+     "sd_kpa_median": 1.6578859713674594,
+     "median_response_rate_per_us": 0.03636904821957651,
+     "median_temperature_c": 24.051921428485823,
+     "median_oxygen_fraction": 0.2098991156201217
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.58483331909429,
+     "mean_kpa": 67.5800327372887,
+     "sd_kpa_median": 1.4341936655265375,
+     "median_response_rate_per_us": 0.03695872037784962,
+     "median_temperature_c": 24.44450616967697,
+     "median_oxygen_fraction": 0.20999113932264785
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.22323353180886,
+     "mean_kpa": 67.350338893443,
+     "sd_kpa_median": 1.6922808816779855,
+     "median_response_rate_per_us": 0.03665106025530724,
+     "median_temperature_c": 24.04535532450521,
+     "median_oxygen_fraction": 0.20992816657868202
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.59689571072127,
+     "mean_kpa": 67.7158265134012,
+     "sd_kpa_median": 1.4481177237221217,
+     "median_response_rate_per_us": 0.03698075539930481,
+     "median_temperature_c": 24.476057172085973,
+     "median_oxygen_fraction": 0.21003692320764314
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.42801484315999,
+     "mean_kpa": 67.50404569097464,
+     "sd_kpa_median": 1.692840725365505,
+     "median_response_rate_per_us": 0.036633431424948806,
+     "median_temperature_c": 24.057898673958825,
+     "median_oxygen_fraction": 0.20997394835355904
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 35.98370881175175,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 35.98147915862558,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 68.00234449161877,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 67.98427961796573,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 67.9499814985189,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 68.0424702345151,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 68.03382256054796,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 68.05351088940135,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 67.97350116208611,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 67.99943999572233,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 67.9748179709811,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 67.98837508294496,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 67.95386528958547,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1546.1600451769032,
+     "mean": 1542.6843512167966,
+     "p10": 1480.2463137613508,
+     "p90": 1606.2866601574628
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1532.244604770311,
+     "mean": 1528.8001920558454,
+     "p10": 1466.9240969374987,
+     "p90": 1591.8300802160459
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1538.5,
+     "mean": 1526.015625,
+     "p10": 1435.1,
+     "p90": 1606.8
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1546.1600451769032
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1136.302516351403,
+     "mean": 1138.476451656906,
+     "p10": 1091.146178590151,
+     "p90": 1191.130827386923
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1126.0757937042404,
+     "mean": 1128.2301635919937,
+     "p10": 1081.32586298284,
+     "p90": 1180.4106499404409
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1103.0,
+     "mean": 1112.65625,
+     "p10": 1058.5,
+     "p90": 1170.7
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1136.302516351403
+    }
+   }
+  }
+ },
+ "run-12": {
+  "name": "run-12",
+  "zip_path": "/workspace/data/cascade-film-inputs/run-12.zip",
+  "zip_sha256": "3bb3881fc39dfb4045b25dc6c83ea7a8367a883cddf841785118f2642f546623",
+  "capture_id": "cap-3bb3881fc39dfb4045b25dc6c83e",
+  "title": "run-12",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 1.5,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.014980684201491453,
+    0.0003759935029604375,
+    0.0015214780021545742,
+    1.976946334116978e-05
+   ],
+   "coefficient_covariance": [
+    [
+     5.5492971879797995e-09,
+     -1.473195986404018e-10,
+     -4.4322211527663443e-10,
+     1.1330861846194243e-11
+    ],
+    [
+     -1.473195986403544e-10,
+     2.2406289741716363e-10,
+     1.1310749684050689e-11,
+     -1.8091618330647057e-11
+    ],
+    [
+     -4.4322211527663443e-10,
+     1.1310749684053768e-11,
+     4.386480528547306e-11,
+     -9.768541311098642e-13
+    ],
+    [
+     1.133086184619035e-11,
+     -1.8091618330647015e-11,
+     -9.7685413110961e-13,
+     1.8374513170563176e-12
+    ]
+   ],
+   "max_training_optical_residual": 6.099707195407478e-05,
+   "condition": 4.724663593650016,
+   "physical_domain": [
+    19.002030622943586,
+    31.008978602313196,
+    4.607945270609925,
+    18.276820591981814
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 52.02859369833264,
+     "predicted_pressure_kpa": 51.769544352464344,
+     "error_kpa": 0.25904934586829853,
+     "temperature_c": 26.987383160058492,
+     "oxygen_fraction": 0.20986105339719935
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.328204418196016,
+     "mean_kpa": 36.378397275971125,
+     "sd_kpa_median": 1.194324637186849,
+     "median_response_rate_per_us": 0.026813874084254744,
+     "median_temperature_c": 24.443751889230462,
+     "median_oxygen_fraction": 0.2099772654972715
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.216498885676025,
+     "mean_kpa": 36.24217241812296,
+     "sd_kpa_median": 1.2682029844123965,
+     "median_response_rate_per_us": 0.02659782861877094,
+     "median_temperature_c": 24.054820853587906,
+     "median_oxygen_fraction": 0.21012575412414947
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.060377476515285,
+     "mean_kpa": 36.07431009377024,
+     "sd_kpa_median": 1.1731402272130453,
+     "median_response_rate_per_us": 0.026765394951423035,
+     "median_temperature_c": 24.440475077048404,
+     "median_oxygen_fraction": 0.20994097277111895
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.11101426751249,
+     "mean_kpa": 36.03123763508944,
+     "sd_kpa_median": 1.2558484900583782,
+     "median_response_rate_per_us": 0.026542762551787103,
+     "median_temperature_c": 24.052084555304354,
+     "median_oxygen_fraction": 0.21001676981826226
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.974584044647685,
+     "mean_kpa": 35.86812490165937,
+     "sd_kpa_median": 1.1858653382395183,
+     "median_response_rate_per_us": 0.026681413471212556,
+     "median_temperature_c": 24.458017337590995,
+     "median_oxygen_fraction": 0.2100187398680305
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.12973906609134,
+     "mean_kpa": 36.107998770893076,
+     "sd_kpa_median": 1.2634979051447406,
+     "median_response_rate_per_us": 0.02649583440108654,
+     "median_temperature_c": 24.059352421058303,
+     "median_oxygen_fraction": 0.21019523342619087
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.60572846838657,
+     "mean_kpa": 36.55362061567412,
+     "sd_kpa_median": 1.1977589534317534,
+     "median_response_rate_per_us": 0.026905865767141178,
+     "median_temperature_c": 24.46962031008406,
+     "median_oxygen_fraction": 0.2100507498111049
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.62333790243122,
+     "mean_kpa": 36.48712545598583,
+     "sd_kpa_median": 1.262743918796069,
+     "median_response_rate_per_us": 0.026712893644055477,
+     "median_temperature_c": 24.058412204427988,
+     "median_oxygen_fraction": 0.2100635545233528
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 38.932894727974,
+     "mean_kpa": 38.8245055125803,
+     "sd_kpa_median": 1.2129743719032562,
+     "median_response_rate_per_us": 0.02770016208027033,
+     "median_temperature_c": 24.461473291522715,
+     "median_oxygen_fraction": 0.21006805435225054
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 37.241239635164604,
+     "mean_kpa": 37.20121424335978,
+     "sd_kpa_median": 1.2754116560706255,
+     "median_response_rate_per_us": 0.02692416885418123,
+     "median_temperature_c": 24.06415255853258,
+     "median_oxygen_fraction": 0.21004627853393845
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 41.85717152877465,
+     "mean_kpa": 41.8438526515621,
+     "sd_kpa_median": 1.2262422215295443,
+     "median_response_rate_per_us": 0.028662464679480745,
+     "median_temperature_c": 24.4513122381952,
+     "median_oxygen_fraction": 0.2099143889083223
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 39.411228361347895,
+     "mean_kpa": 39.32368098617429,
+     "sd_kpa_median": 1.2929532341831527,
+     "median_response_rate_per_us": 0.027608050032486633,
+     "median_temperature_c": 24.026337123743147,
+     "median_oxygen_fraction": 0.20989329904153908
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 45.759501894597534,
+     "mean_kpa": 46.04943537254432,
+     "sd_kpa_median": 1.2642826870126798,
+     "median_response_rate_per_us": 0.029852775059126785,
+     "median_temperature_c": 24.446966432948535,
+     "median_oxygen_fraction": 0.21006994322755213
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 42.41237334240975,
+     "mean_kpa": 42.25361727765605,
+     "sd_kpa_median": 1.3102033480247401,
+     "median_response_rate_per_us": 0.028510829089401155,
+     "median_temperature_c": 24.057954534760686,
+     "median_oxygen_fraction": 0.21006661929211462
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 51.97857070152526,
+     "mean_kpa": 51.92783494418758,
+     "sd_kpa_median": 1.317186648754192,
+     "median_response_rate_per_us": 0.03182552919756573,
+     "median_temperature_c": 24.437603056522278,
+     "median_oxygen_fraction": 0.20998753504803083
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 46.759484337683844,
+     "mean_kpa": 46.796507826477864,
+     "sd_kpa_median": 1.3643654715372437,
+     "median_response_rate_per_us": 0.029977966921413392,
+     "median_temperature_c": 24.071688572364266,
+     "median_oxygen_fraction": 0.2100427722282578
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 57.293366861033824,
+     "mean_kpa": 57.074870090849714,
+     "sd_kpa_median": 1.3571269132852604,
+     "median_response_rate_per_us": 0.03350822652426659,
+     "median_temperature_c": 24.42184654981792,
+     "median_oxygen_fraction": 0.20994624510729748
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 51.40602099748555,
+     "mean_kpa": 51.44905779559369,
+     "sd_kpa_median": 1.3858366738456895,
+     "median_response_rate_per_us": 0.03146319226610041,
+     "median_temperature_c": 24.063829065045283,
+     "median_oxygen_fraction": 0.20997137837173852
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 61.92351083450157,
+     "mean_kpa": 61.73937737054414,
+     "sd_kpa_median": 1.393650558444019,
+     "median_response_rate_per_us": 0.03498042662071009,
+     "median_temperature_c": 24.4394771550349,
+     "median_oxygen_fraction": 0.2099531694793086
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 56.18242916327118,
+     "mean_kpa": 56.342039641329116,
+     "sd_kpa_median": 1.4282241616545328,
+     "median_response_rate_per_us": 0.032956420198817796,
+     "median_temperature_c": 24.054576315493804,
+     "median_oxygen_fraction": 0.21007194768814996
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 64.8327227790978,
+     "mean_kpa": 64.89648912787224,
+     "sd_kpa_median": 1.4404932356296594,
+     "median_response_rate_per_us": 0.036030043924794426,
+     "median_temperature_c": 24.449875331346817,
+     "median_oxygen_fraction": 0.2100521708632601
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 60.27729253966217,
+     "mean_kpa": 60.19633626085733,
+     "sd_kpa_median": 1.4641058867813648,
+     "median_response_rate_per_us": 0.03424321148162468,
+     "median_temperature_c": 24.040822990481104,
+     "median_oxygen_fraction": 0.20999010533050477
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.04108500603004,
+     "mean_kpa": 67.22715644382166,
+     "sd_kpa_median": 1.4877283629245044,
+     "median_response_rate_per_us": 0.03672774228829433,
+     "median_temperature_c": 24.459691599032993,
+     "median_oxygen_fraction": 0.21007516598060116
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 64.6843906236075,
+     "mean_kpa": 64.49665056758286,
+     "sd_kpa_median": 1.4979077898462143,
+     "median_response_rate_per_us": 0.03569499632387214,
+     "median_temperature_c": 24.03903865392496,
+     "median_oxygen_fraction": 0.20994681173370222
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.44423428158413,
+     "mean_kpa": 67.75914587671524,
+     "sd_kpa_median": 1.4497667264301044,
+     "median_response_rate_per_us": 0.03686436757850563,
+     "median_temperature_c": 24.455685716456596,
+     "median_oxygen_fraction": 0.21006273307697315
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 66.33908346485151,
+     "mean_kpa": 66.3205729578072,
+     "sd_kpa_median": 1.5217134293433356,
+     "median_response_rate_per_us": 0.03620238804458131,
+     "median_temperature_c": 24.054411969544006,
+     "median_oxygen_fraction": 0.2099554496764183
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 35.94335888854175,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 35.993125651887674,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 68.01036909209454,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 67.97345986504018,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 67.9969395176779,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 67.98334792540183,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 68.0033580603088,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 68.01006739001278,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 68.03355967029843,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 68.00432281700932,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 67.98784183042085,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 67.98257194881552,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 68.00876078023853,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1540.4860027052277,
+     "mean": 1534.4282009117999,
+     "p10": 1472.752494670612,
+     "p90": 1589.512496326901
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1526.6216286808808,
+     "mean": 1520.6183471035938,
+     "p10": 1459.4977222185762,
+     "p90": 1575.2068838599594
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1515.5,
+     "mean": 1516.453125,
+     "p10": 1437.3,
+     "p90": 1601.8
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1540.4860027052277
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1405.8432617126282,
+     "mean": 1410.1550029678183,
+     "p10": 1358.6062954409301,
+     "p90": 1466.3694896394725
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1393.1906723572145,
+     "mean": 1397.463607941108,
+     "p10": 1346.3788387819616,
+     "p90": 1453.1721642327173
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1378.5,
+     "mean": 1380.65625,
+     "p10": 1326.3,
+     "p90": 1450.7
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1405.8432617126282
+    }
+   }
+  }
+ },
+ "plate-21": {
+  "name": "plate-21",
+  "zip_path": "/workspace/data/cascade-film-inputs/plate-21.zip",
+  "zip_sha256": "4b862c5836278a6b25d23e124f2967d61a57e4262e40d30faf6b8edcb4cd8fc7",
+  "capture_id": "cap-4b862c5836278a6b25d23e124f29",
+  "title": "plate-21",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 0.8,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.014986662309932015,
+    0.00037858929268766667,
+    0.0015218512728740515,
+    1.9421618805121116e-05
+   ],
+   "coefficient_covariance": [
+    [
+     5.842435189461787e-09,
+     -2.558121509085331e-10,
+     -4.753058338699982e-10,
+     1.8190159304350507e-11
+    ],
+    [
+     -2.558121509085362e-10,
+     2.422362511430048e-10,
+     1.7825280347658923e-11,
+     -2.0153541995002794e-11
+    ],
+    [
+     -4.753058338699979e-10,
+     1.7825280347658093e-11,
+     4.719174843700423e-11,
+     -1.1765334671945382e-12
+    ],
+    [
+     1.8190159304350723e-11,
+     -2.0153541995002807e-11,
+     -1.1765334671946038e-12,
+     2.050496933023966e-12
+    ]
+   ],
+   "max_training_optical_residual": 0.00012615310842138683,
+   "condition": 4.99657236564839,
+   "physical_domain": [
+    18.98912301919736,
+    31.027705994338284,
+    4.605254415192553,
+    18.265392418460515
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 51.95566296305979,
+     "predicted_pressure_kpa": 52.27344797115967,
+     "error_kpa": 0.3177850080998823,
+     "temperature_c": 26.991734268086073,
+     "oxygen_fraction": 0.20986457623973087
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.17116444138339,
+     "mean_kpa": 36.129109905184684,
+     "sd_kpa_median": 1.1928258189511183,
+     "median_response_rate_per_us": 0.026774812213110035,
+     "median_temperature_c": 24.42815435500659,
+     "median_oxygen_fraction": 0.2100342961170376
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.833236036568394,
+     "mean_kpa": 35.82938784070843,
+     "sd_kpa_median": 1.771854001097377,
+     "median_response_rate_per_us": 0.026433957531446985,
+     "median_temperature_c": 24.05940433472609,
+     "median_oxygen_fraction": 0.21003064522921766
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.20146208840775,
+     "mean_kpa": 36.11695356417845,
+     "sd_kpa_median": 1.1743472671221165,
+     "median_response_rate_per_us": 0.026792196698564863,
+     "median_temperature_c": 24.44136841251113,
+     "median_oxygen_fraction": 0.20992316645232134
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.291255574750636,
+     "mean_kpa": 36.13203972908383,
+     "sd_kpa_median": 1.7679210476595202,
+     "median_response_rate_per_us": 0.02664924187911344,
+     "median_temperature_c": 24.0630617028971,
+     "median_oxygen_fraction": 0.2098690253207684
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.061618512404934,
+     "mean_kpa": 36.06019023036094,
+     "sd_kpa_median": 1.1786142885720712,
+     "median_response_rate_per_us": 0.026731512272784433,
+     "median_temperature_c": 24.43204623977644,
+     "median_oxygen_fraction": 0.2100455546058769
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.353702507596566,
+     "mean_kpa": 36.253884071580885,
+     "sd_kpa_median": 1.7914046092057165,
+     "median_response_rate_per_us": 0.026635575828077247,
+     "median_temperature_c": 24.076087053478375,
+     "median_oxygen_fraction": 0.20991012122066183
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 37.77970883768341,
+     "mean_kpa": 37.85419963409359,
+     "sd_kpa_median": 1.2052722852190243,
+     "median_response_rate_per_us": 0.027276935537726678,
+     "median_temperature_c": 24.442172420744434,
+     "median_oxygen_fraction": 0.21002644977620236
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.78438031381559,
+     "mean_kpa": 36.84732910657209,
+     "sd_kpa_median": 1.7846317015195616,
+     "median_response_rate_per_us": 0.026805442752880687,
+     "median_temperature_c": 24.054702206508296,
+     "median_oxygen_fraction": 0.21006805135496642
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 43.28006807340118,
+     "mean_kpa": 43.29525409974651,
+     "sd_kpa_median": 1.2465720449339344,
+     "median_response_rate_per_us": 0.029011381388969675,
+     "median_temperature_c": 24.43183330494739,
+     "median_oxygen_fraction": 0.21000160556377745
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 40.08988223974997,
+     "mean_kpa": 39.633413241138896,
+     "sd_kpa_median": 1.8109920237990784,
+     "median_response_rate_per_us": 0.027798887595287758,
+     "median_temperature_c": 24.053921812743685,
+     "median_oxygen_fraction": 0.20997296089998335
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 50.801231196267636,
+     "mean_kpa": 50.74368727502536,
+     "sd_kpa_median": 1.2998277507989509,
+     "median_response_rate_per_us": 0.03148138968940278,
+     "median_temperature_c": 24.46505834065882,
+     "median_oxygen_fraction": 0.21011260934277606
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 45.27245575563761,
+     "mean_kpa": 45.48545806935072,
+     "sd_kpa_median": 1.8569088483606118,
+     "median_response_rate_per_us": 0.02951112574985458,
+     "median_temperature_c": 24.07174902566792,
+     "median_oxygen_fraction": 0.2100062611649539
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 58.205655077536136,
+     "mean_kpa": 58.166844759168455,
+     "sd_kpa_median": 1.3834928876458372,
+     "median_response_rate_per_us": 0.0338208723826969,
+     "median_temperature_c": 24.4316787158601,
+     "median_oxygen_fraction": 0.20998907971366326
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 50.84972857939774,
+     "mean_kpa": 50.876249634574506,
+     "sd_kpa_median": 1.9125782596677956,
+     "median_response_rate_per_us": 0.03131683267996357,
+     "median_temperature_c": 24.074129921670846,
+     "median_oxygen_fraction": 0.21006623667326704
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 63.767801814408735,
+     "mean_kpa": 63.96551286790978,
+     "sd_kpa_median": 1.4252298052378904,
+     "median_response_rate_per_us": 0.03563984454404289,
+     "median_temperature_c": 24.46318832677256,
+     "median_oxygen_fraction": 0.21010899397694088
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 58.530776552145944,
+     "mean_kpa": 58.67649288194124,
+     "sd_kpa_median": 2.0503993019692492,
+     "median_response_rate_per_us": 0.03372949389840637,
+     "median_temperature_c": 24.05334387723653,
+     "median_oxygen_fraction": 0.21012337494365096
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 66.82883606541053,
+     "mean_kpa": 66.94165845267852,
+     "sd_kpa_median": 1.5341408024230843,
+     "median_response_rate_per_us": 0.03662323072782388,
+     "median_temperature_c": 24.46683048216702,
+     "median_oxygen_fraction": 0.2100000098612569
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 63.8376924810491,
+     "mean_kpa": 63.97379453546663,
+     "sd_kpa_median": 2.1018728924326275,
+     "median_response_rate_per_us": 0.03546470437823969,
+     "median_temperature_c": 24.0789953152596,
+     "median_oxygen_fraction": 0.20999063999798295
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 68.17546972741195,
+     "mean_kpa": 68.03139006816556,
+     "sd_kpa_median": 1.4483295033284835,
+     "median_response_rate_per_us": 0.03707688324860904,
+     "median_temperature_c": 24.41538397002283,
+     "median_oxygen_fraction": 0.209918266003242
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 66.10765421773915,
+     "mean_kpa": 65.94585333683028,
+     "sd_kpa_median": 2.107701658600664,
+     "median_response_rate_per_us": 0.03614641391048512,
+     "median_temperature_c": 24.04838122539043,
+     "median_oxygen_fraction": 0.2099521525748721
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 68.18122217428103,
+     "mean_kpa": 68.06021076236537,
+     "sd_kpa_median": 1.4513427623741504,
+     "median_response_rate_per_us": 0.03706321465612729,
+     "median_temperature_c": 24.430303623575746,
+     "median_oxygen_fraction": 0.21006703204523364
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.3225811186645,
+     "mean_kpa": 67.46030219418482,
+     "sd_kpa_median": 2.153469529822564,
+     "median_response_rate_per_us": 0.03658692848909645,
+     "median_temperature_c": 24.06450256851778,
+     "median_oxygen_fraction": 0.2100498468400766
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.89878748296285,
+     "mean_kpa": 67.99136970000103,
+     "sd_kpa_median": 1.4489379495789914,
+     "median_response_rate_per_us": 0.03696983934143582,
+     "median_temperature_c": 24.447624038895537,
+     "median_oxygen_fraction": 0.20999633941392631
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 68.53034044393422,
+     "mean_kpa": 68.20920018481806,
+     "sd_kpa_median": 2.1657714794637704,
+     "median_response_rate_per_us": 0.036929546664821566,
+     "median_temperature_c": 24.052860609558522,
+     "median_oxygen_fraction": 0.21003146786951632
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.7558677398126,
+     "mean_kpa": 68.00273408096399,
+     "sd_kpa_median": 1.4588833097714864,
+     "median_response_rate_per_us": 0.036967809543567036,
+     "median_temperature_c": 24.453363269158658,
+     "median_oxygen_fraction": 0.20993739816648055
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 68.14686296381561,
+     "mean_kpa": 67.98069562025884,
+     "sd_kpa_median": 2.1836447758462363,
+     "median_response_rate_per_us": 0.03680541008031547,
+     "median_temperature_c": 24.039572523957943,
+     "median_oxygen_fraction": 0.20989074124455512
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 36.017245089574736,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 35.9525171567628,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 67.9953080642728,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 67.98606965564413,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 68.03960814768425,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 67.98103116113208,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 67.99949616805863,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 67.99676954638005,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 68.00307165297794,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 67.99779256675359,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 68.00868173591698,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 68.00432884881927,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 68.00205151956109,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1541.3609359766988,
+     "mean": 1539.6910839370146,
+     "p10": 1480.9142435833564,
+     "p90": 1594.447224056157
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1527.4886875529085,
+     "mean": 1525.8338641815812,
+     "p10": 1467.5860153911062,
+     "p90": 1580.0971990396515
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1523.5,
+     "mean": 1521.109375,
+     "p10": 1423.8,
+     "p90": 1596.7
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1541.3609359766988
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 698.0893407154801,
+     "mean": 700.9038737788301,
+     "p10": 662.6622383417646,
+     "p90": 745.11616071763
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 691.8065366490409,
+     "mean": 694.5957389148207,
+     "p10": 656.6982781966886,
+     "p90": 738.4101152711714
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 682.5,
+     "mean": 685.125,
+     "p10": 633.4,
+     "p90": 737.7
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 698.0893407154803
+    }
+   }
+  }
+ },
+ "plate-61": {
+  "name": "plate-61",
+  "zip_path": "/workspace/data/cascade-film-inputs/plate-61.zip",
+  "zip_sha256": "ee0cf994b32af80c1d8fd160e4d197bf2bbe3b382e69b1e2804667c3e84a36b6",
+  "capture_id": "cap-ee0cf994b32af80c1d8fd160e4d1",
+  "title": "plate-61",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 1.35,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.014930281473803195,
+    0.0003588386622859869,
+    0.0015248893879880926,
+    2.0548021237856668e-05
+   ],
+   "coefficient_covariance": [
+    [
+     5.137580758898966e-09,
+     -1.0634901274860592e-10,
+     -4.0204550976223606e-10,
+     7.920959689839912e-12
+    ],
+    [
+     -1.0634901274848848e-10,
+     2.1234581527487474e-10,
+     7.935207799578136e-12,
+     -1.652645070527562e-11
+    ],
+    [
+     -4.0204550976223637e-10,
+     7.935207799586655e-12,
+     3.90454172746938e-11,
+     -6.720217757350807e-13
+    ],
+    [
+     7.92095968983038e-12,
+     -1.652645070527559e-11,
+     -6.720217757343855e-13,
+     1.5935938057152025e-12
+    ]
+   ],
+   "max_training_optical_residual": 0.00013913665235270462,
+   "condition": 4.676071739035235,
+   "physical_domain": [
+    18.997645537107264,
+    31.01958820741605,
+    4.614941287046893,
+    18.278960466650506
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 52.01724283894187,
+     "predicted_pressure_kpa": 52.09711130780111,
+     "error_kpa": 0.07986846885923882,
+     "temperature_c": 26.994345585722563,
+     "oxygen_fraction": 0.21005224173228235
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.212327328117965,
+     "mean_kpa": 36.13728153754387,
+     "sd_kpa_median": 1.188271522120355,
+     "median_response_rate_per_us": 0.026736037565887275,
+     "median_temperature_c": 24.439050675258038,
+     "median_oxygen_fraction": 0.20997603414547722
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.25725192777303,
+     "mean_kpa": 36.243343997906,
+     "sd_kpa_median": 1.26214297384473,
+     "median_response_rate_per_us": 0.026559925662951036,
+     "median_temperature_c": 24.07744222729173,
+     "median_oxygen_fraction": 0.2100024762633685
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.76947713042736,
+     "mean_kpa": 36.022901586096296,
+     "sd_kpa_median": 1.1810436216985685,
+     "median_response_rate_per_us": 0.026624057607501295,
+     "median_temperature_c": 24.478913209296234,
+     "median_oxygen_fraction": 0.21001733366808056
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.93229187962338,
+     "mean_kpa": 35.89988413225526,
+     "sd_kpa_median": 1.2519741120176677,
+     "median_response_rate_per_us": 0.02648327550762783,
+     "median_temperature_c": 24.06121729013975,
+     "median_oxygen_fraction": 0.21001692878420605
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.95114399305483,
+     "mean_kpa": 36.1033503588621,
+     "sd_kpa_median": 1.179720243939553,
+     "median_response_rate_per_us": 0.026697495039208034,
+     "median_temperature_c": 24.436880729448482,
+     "median_oxygen_fraction": 0.20999568468837315
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.92462146229278,
+     "mean_kpa": 36.06222693668826,
+     "sd_kpa_median": 1.2643988405682753,
+     "median_response_rate_per_us": 0.02644215246593577,
+     "median_temperature_c": 24.066484779589288,
+     "median_oxygen_fraction": 0.20993505718568067
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.423193956677345,
+     "mean_kpa": 36.5695861821611,
+     "sd_kpa_median": 1.186592126105567,
+     "median_response_rate_per_us": 0.02682112441203173,
+     "median_temperature_c": 24.45026432343557,
+     "median_oxygen_fraction": 0.21002974106243907
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.58838434234582,
+     "mean_kpa": 36.58673308890772,
+     "sd_kpa_median": 1.2564127061906798,
+     "median_response_rate_per_us": 0.02668101215417599,
+     "median_temperature_c": 24.03392106674888,
+     "median_oxygen_fraction": 0.2101504021857847
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 39.247558771092265,
+     "mean_kpa": 39.19650062715085,
+     "sd_kpa_median": 1.2048952426304662,
+     "median_response_rate_per_us": 0.027710008978668217,
+     "median_temperature_c": 24.461363996446508,
+     "median_oxygen_fraction": 0.2099561883385053
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 37.620619304105915,
+     "mean_kpa": 37.61911260466264,
+     "sd_kpa_median": 1.2647563965288513,
+     "median_response_rate_per_us": 0.027027381357435043,
+     "median_temperature_c": 24.037808609431202,
+     "median_oxygen_fraction": 0.20999185024133438
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 43.065823615193175,
+     "mean_kpa": 43.12603963300353,
+     "sd_kpa_median": 1.2342652349964904,
+     "median_response_rate_per_us": 0.028941283060313315,
+     "median_temperature_c": 24.440403684057685,
+     "median_oxygen_fraction": 0.20997090408730776
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 40.12848764901729,
+     "mean_kpa": 40.20905149713151,
+     "sd_kpa_median": 1.2812707228788227,
+     "median_response_rate_per_us": 0.02783705917772389,
+     "median_temperature_c": 24.02753898902384,
+     "median_oxygen_fraction": 0.21001774170975632
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 47.97979563491234,
+     "mean_kpa": 48.004334473796945,
+     "sd_kpa_median": 1.2757554858175775,
+     "median_response_rate_per_us": 0.030552934410806865,
+     "median_temperature_c": 24.451421188996548,
+     "median_oxygen_fraction": 0.21002234522240232
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 43.15249419445387,
+     "mean_kpa": 43.12644826958706,
+     "sd_kpa_median": 1.306372191920162,
+     "median_response_rate_per_us": 0.02873698687327396,
+     "median_temperature_c": 24.058901708008126,
+     "median_oxygen_fraction": 0.21004735405046437
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 54.17549176865275,
+     "mean_kpa": 54.279709436280044,
+     "sd_kpa_median": 1.322139716552456,
+     "median_response_rate_per_us": 0.03257097180193939,
+     "median_temperature_c": 24.455313559610524,
+     "median_oxygen_fraction": 0.21003274993806598
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 48.222800094375174,
+     "mean_kpa": 48.19405555770595,
+     "sd_kpa_median": 1.3498375044397315,
+     "median_response_rate_per_us": 0.030421513018531403,
+     "median_temperature_c": 24.090881087843496,
+     "median_oxygen_fraction": 0.21004157351162273
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 59.111938479775176,
+     "mean_kpa": 59.12592223956876,
+     "sd_kpa_median": 1.3600463710607076,
+     "median_response_rate_per_us": 0.03412613352534,
+     "median_temperature_c": 24.450738639608453,
+     "median_oxygen_fraction": 0.21010822982062463
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 53.74320508538672,
+     "mean_kpa": 53.89377571403277,
+     "sd_kpa_median": 1.4109936414066686,
+     "median_response_rate_per_us": 0.03223613777429585,
+     "median_temperature_c": 24.06494534473378,
+     "median_oxygen_fraction": 0.21011150479146587
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 63.409439665078935,
+     "mean_kpa": 63.44608110336388,
+     "sd_kpa_median": 1.3933888776795074,
+     "median_response_rate_per_us": 0.035542546012125725,
+     "median_temperature_c": 24.42711232622328,
+     "median_oxygen_fraction": 0.2100322835349495
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 58.89188182452655,
+     "mean_kpa": 58.87930755427279,
+     "sd_kpa_median": 1.445190139028469,
+     "median_response_rate_per_us": 0.033824478058865154,
+     "median_temperature_c": 24.05857159993915,
+     "median_oxygen_fraction": 0.21001565382394138
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 66.05412466532124,
+     "mean_kpa": 66.14131107542798,
+     "sd_kpa_median": 1.4263699661902938,
+     "median_response_rate_per_us": 0.03634168786355367,
+     "median_temperature_c": 24.408769719445655,
+     "median_oxygen_fraction": 0.20993588499418467
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 62.633633261253735,
+     "mean_kpa": 62.785097245386154,
+     "sd_kpa_median": 1.4725836362639444,
+     "median_response_rate_per_us": 0.035023810121214784,
+     "median_temperature_c": 24.08225783849791,
+     "median_oxygen_fraction": 0.20987592030375435
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.76687731643014,
+     "mean_kpa": 67.72876127419703,
+     "sd_kpa_median": 1.4314756819943348,
+     "median_response_rate_per_us": 0.036898167821462255,
+     "median_temperature_c": 24.47124939589788,
+     "median_oxygen_fraction": 0.2098561568317189
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 65.67766830848078,
+     "mean_kpa": 65.68555834256108,
+     "sd_kpa_median": 1.5056409713136882,
+     "median_response_rate_per_us": 0.035945402936185186,
+     "median_temperature_c": 24.04563563360039,
+     "median_oxygen_fraction": 0.2099771097992773
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.90920323799986,
+     "mean_kpa": 67.95326087706883,
+     "sd_kpa_median": 1.4492518976564175,
+     "median_response_rate_per_us": 0.03694826354853167,
+     "median_temperature_c": 24.428637917714344,
+     "median_oxygen_fraction": 0.21008199736655775
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.45864610034126,
+     "mean_kpa": 67.36779256828062,
+     "sd_kpa_median": 1.5457387060530263,
+     "median_response_rate_per_us": 0.036519620186404145,
+     "median_temperature_c": 24.040121569470415,
+     "median_oxygen_fraction": 0.21006937434709383
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 35.98609557713243,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 36.04512413192831,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 67.98095330852621,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 67.9876305274228,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 67.98332591431549,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 68.01083294570135,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 68.00365241977607,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 67.94805875688331,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 67.9803659754106,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 67.97981470965273,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 68.0115294304073,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 68.05326220255502,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 68.01817367737776,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1543.3227728595216,
+     "mean": 1537.0637048260937,
+     "p10": 1466.146750742328,
+     "p90": 1599.7513804159207
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1529.432867903786,
+     "mean": 1523.2301314826586,
+     "p10": 1452.951429985647,
+     "p90": 1585.3536179921773
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1522.0,
+     "mean": 1516.125,
+     "p10": 1418.6,
+     "p90": 1599.7
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1543.3227728595216
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1402.4556589063695,
+     "mean": 1405.4862313169092,
+     "p10": 1337.63386321191,
+     "p90": 1480.1833484029885
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1389.8335579762124,
+     "mean": 1392.8368552350569,
+     "p10": 1325.595158443003,
+     "p90": 1466.8616982673616
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1377.5,
+     "mean": 1375.921875,
+     "p10": 1290.9,
+     "p90": 1460.1000000000001
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1402.4556589063695
+    }
+   }
+  }
+ },
+ "hold-21": {
+  "name": "hold-21",
+  "zip_path": "/workspace/data/cascade-film-inputs/hold-21.zip",
+  "zip_sha256": "2cf7c8b8356db3fb864cbc62d0b9528c9e06865d34b189b65fce40ae7aaa51aa",
+  "capture_id": "cap-2cf7c8b8356db3fb864cbc62d0b9",
+  "title": "hold-21",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 0.8,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.014989452018870605,
+    0.00038036811654394763,
+    0.0015240543564325334,
+    1.86804710504539e-05
+   ],
+   "coefficient_covariance": [
+    [
+     5.184910480963306e-09,
+     -8.694353423042447e-11,
+     -4.132357100029971e-10,
+     7.166735070849104e-12
+    ],
+    [
+     -8.694353423045566e-11,
+     2.0734284313837072e-10,
+     7.158641151910184e-12,
+     -1.655574299904478e-11
+    ],
+    [
+     -4.1323571000299623e-10,
+     7.158641151907093e-12,
+     4.074453623388365e-11,
+     -6.50296798378976e-13
+    ],
+    [
+     7.166735070851326e-12,
+     -1.655574299904485e-11,
+     -6.502967983792014e-13,
+     1.635871290303765e-12
+    ]
+   ],
+   "max_training_optical_residual": 0.00010606311080744307,
+   "condition": 4.6310106547041325,
+   "physical_domain": [
+    18.97745452309104,
+    31.029379267731365,
+    4.610988127289812,
+    18.271468688307674
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 52.02223470075267,
+     "predicted_pressure_kpa": 51.83169887151695,
+     "error_kpa": 0.19053582923572066,
+     "temperature_c": 26.98779582932452,
+     "oxygen_fraction": 0.20992783017707045
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.90674894533743,
+     "mean_kpa": 36.09074191659572,
+     "sd_kpa_median": 1.2041564697666702,
+     "median_response_rate_per_us": 0.02674764040110655,
+     "median_temperature_c": 24.44625193335019,
+     "median_oxygen_fraction": 0.21010688993066343
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.11802278139059,
+     "mean_kpa": 36.107823887436766,
+     "sd_kpa_median": 1.786623711657782,
+     "median_response_rate_per_us": 0.026563914174346375,
+     "median_temperature_c": 24.060440364063084,
+     "median_oxygen_fraction": 0.21005986349045985
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.05806592455494,
+     "mean_kpa": 35.930325808312986,
+     "sd_kpa_median": 1.179764843710628,
+     "median_response_rate_per_us": 0.02674935415560868,
+     "median_temperature_c": 24.438603738602993,
+     "median_oxygen_fraction": 0.2098580856525275
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.40604375653268,
+     "mean_kpa": 35.450568708327424,
+     "sd_kpa_median": 1.7460568990293677,
+     "median_response_rate_per_us": 0.026358081653304423,
+     "median_temperature_c": 24.057905659434237,
+     "median_oxygen_fraction": 0.21004770207576146
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.80742977853685,
+     "mean_kpa": 35.93931066516228,
+     "sd_kpa_median": 1.1737211543100963,
+     "median_response_rate_per_us": 0.02665252614521784,
+     "median_temperature_c": 24.45216363867768,
+     "median_oxygen_fraction": 0.20996862550330037
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.677441912414636,
+     "mean_kpa": 35.78777750410754,
+     "sd_kpa_median": 1.765458218469056,
+     "median_response_rate_per_us": 0.02647797630296015,
+     "median_temperature_c": 24.059537270281076,
+     "median_oxygen_fraction": 0.2100172522414136
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 37.978431844487304,
+     "mean_kpa": 37.97044295147482,
+     "sd_kpa_median": 1.2039411036116836,
+     "median_response_rate_per_us": 0.02737126744276233,
+     "median_temperature_c": 24.412545256143602,
+     "median_oxygen_fraction": 0.210032373264266
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.41249609862851,
+     "mean_kpa": 36.73592826508999,
+     "sd_kpa_median": 1.7863297202458024,
+     "median_response_rate_per_us": 0.026723941756778676,
+     "median_temperature_c": 24.06840627116726,
+     "median_oxygen_fraction": 0.21000907506602204
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 42.92011487637379,
+     "mean_kpa": 43.08290476405753,
+     "sd_kpa_median": 1.2575242567587175,
+     "median_response_rate_per_us": 0.029011039565887017,
+     "median_temperature_c": 24.43220288142212,
+     "median_oxygen_fraction": 0.20999917889626818
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 39.2794033111008,
+     "mean_kpa": 39.71076672734246,
+     "sd_kpa_median": 1.7999098713514443,
+     "median_response_rate_per_us": 0.02764438016714975,
+     "median_temperature_c": 24.043787805270153,
+     "median_oxygen_fraction": 0.20993735689367177
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 50.85532838152345,
+     "mean_kpa": 50.951837248662414,
+     "sd_kpa_median": 1.291330555078881,
+     "median_response_rate_per_us": 0.031542542100676266,
+     "median_temperature_c": 24.44256246663631,
+     "median_oxygen_fraction": 0.21002320999956128
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 44.93830947528454,
+     "mean_kpa": 45.20210804799413,
+     "sd_kpa_median": 1.84703231151647,
+     "median_response_rate_per_us": 0.029457560212370726,
+     "median_temperature_c": 24.052193987107394,
+     "median_oxygen_fraction": 0.2100092328530252
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 57.65273900940728,
+     "mean_kpa": 57.69356543851964,
+     "sd_kpa_median": 1.3531868532597562,
+     "median_response_rate_per_us": 0.03374212775015503,
+     "median_temperature_c": 24.461432303558404,
+     "median_oxygen_fraction": 0.21015454391754815
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 51.14167683419227,
+     "mean_kpa": 51.32436116796174,
+     "sd_kpa_median": 1.9370390356996476,
+     "median_response_rate_per_us": 0.031435312619206,
+     "median_temperature_c": 24.05962509192434,
+     "median_oxygen_fraction": 0.21002819308139947
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 63.9745562883876,
+     "mean_kpa": 64.15703595233336,
+     "sd_kpa_median": 1.4086524810198822,
+     "median_response_rate_per_us": 0.03574870735619226,
+     "median_temperature_c": 24.4089518972242,
+     "median_oxygen_fraction": 0.21004204720896363
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 58.30328440854237,
+     "mean_kpa": 58.47331258461515,
+     "sd_kpa_median": 2.020531043549928,
+     "median_response_rate_per_us": 0.03378826837669889,
+     "median_temperature_c": 24.045158731486445,
+     "median_oxygen_fraction": 0.20999601803756235
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 66.7789461903258,
+     "mean_kpa": 66.85727230692163,
+     "sd_kpa_median": 1.44044937515326,
+     "median_response_rate_per_us": 0.03662282014127764,
+     "median_temperature_c": 24.43505492543671,
+     "median_oxygen_fraction": 0.20997899486002003
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 63.36192375981845,
+     "mean_kpa": 63.4822242460246,
+     "sd_kpa_median": 2.080843069149615,
+     "median_response_rate_per_us": 0.035243623973024586,
+     "median_temperature_c": 24.053243780844532,
+     "median_oxygen_fraction": 0.20997856420369265
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.71108760667275,
+     "mean_kpa": 67.69301145309643,
+     "sd_kpa_median": 1.4431542556036083,
+     "median_response_rate_per_us": 0.0369516616109509,
+     "median_temperature_c": 24.421475301135125,
+     "median_oxygen_fraction": 0.20995284417064797
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 66.1864701138359,
+     "mean_kpa": 66.43303397084426,
+     "sd_kpa_median": 2.1102074819457766,
+     "median_response_rate_per_us": 0.036180459944936516,
+     "median_temperature_c": 24.076163945379122,
+     "median_oxygen_fraction": 0.20991654485983324
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.63771145182255,
+     "mean_kpa": 67.95911000772222,
+     "sd_kpa_median": 1.4307426577095597,
+     "median_response_rate_per_us": 0.03697707653300714,
+     "median_temperature_c": 24.45512610049891,
+     "median_oxygen_fraction": 0.20996457174130345
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.69907165876324,
+     "mean_kpa": 67.40039476749126,
+     "sd_kpa_median": 2.1533666583835096,
+     "median_response_rate_per_us": 0.036616598497622,
+     "median_temperature_c": 24.010650882454293,
+     "median_oxygen_fraction": 0.20984755803235333
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.92501298143415,
+     "mean_kpa": 68.10513986739267,
+     "sd_kpa_median": 1.4431129523113713,
+     "median_response_rate_per_us": 0.037000031301972075,
+     "median_temperature_c": 24.44056506655221,
+     "median_oxygen_fraction": 0.20990946584321446
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.09371431953905,
+     "mean_kpa": 67.47835109578446,
+     "sd_kpa_median": 2.1342506579634852,
+     "median_response_rate_per_us": 0.03656703986701829,
+     "median_temperature_c": 24.078275399094103,
+     "median_oxygen_fraction": 0.2099766085163971
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 68.1248495106784,
+     "mean_kpa": 68.05740728845842,
+     "sd_kpa_median": 1.459579248107445,
+     "median_response_rate_per_us": 0.03706505593300183,
+     "median_temperature_c": 24.42412786218343,
+     "median_oxygen_fraction": 0.2098375239960217
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 68.19702461541743,
+     "mean_kpa": 68.0120219093219,
+     "sd_kpa_median": 2.1267490596432506,
+     "median_response_rate_per_us": 0.03684424191709939,
+     "median_temperature_c": 24.080727038283126,
+     "median_oxygen_fraction": 0.20999310806891258
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 35.966625401143055,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 36.006350528813314,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 68.01599381635555,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 67.94203516806424,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 68.01329078327907,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 68.02363710763257,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 68.01017814418819,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 67.96442989097513,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 67.9910884839601,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 68.02777714442178,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 68.00015165777253,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 68.01972137975868,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 68.00898924904084,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1530.2250599336303,
+     "mean": 1528.879898876248,
+     "p10": 1466.005734618398,
+     "p90": 1580.340973589246
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1516.4530343942279,
+     "mean": 1515.1199797863617,
+     "p10": 1452.8116830068325,
+     "p90": 1566.1179048269428
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1519.5,
+     "mean": 1510.828125,
+     "p10": 1424.3,
+     "p90": 1583.4
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1530.2250599336303
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 700.5913699837126,
+     "mean": 698.8958282288999,
+     "p10": 662.3385507745375,
+     "p90": 727.4854613301649
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 694.2860476538593,
+     "mean": 692.6057657748397,
+     "p10": 656.3775038175667,
+     "p90": 720.9380921781934
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 687.0,
+     "mean": 685.96875,
+     "p10": 641.7,
+     "p90": 722.4
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 700.5913699837128
+    }
+   }
+  }
+ },
+ "hold-22": {
+  "name": "hold-22",
+  "zip_path": "/workspace/data/cascade-film-inputs/hold-22.zip",
+  "zip_sha256": "e32b260140ddad43f6d88e319a1c871ef8b11db30a3b969241a3110ead793983",
+  "capture_id": "cap-e32b260140ddad43f6d88e319a1c",
+  "title": "hold-22",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 0.8,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.014989452018870605,
+    0.00038036811654394763,
+    0.0015240543564325334,
+    1.86804710504539e-05
+   ],
+   "coefficient_covariance": [
+    [
+     5.184910480963306e-09,
+     -8.694353423042447e-11,
+     -4.132357100029971e-10,
+     7.166735070849104e-12
+    ],
+    [
+     -8.694353423045566e-11,
+     2.0734284313837072e-10,
+     7.158641151910184e-12,
+     -1.655574299904478e-11
+    ],
+    [
+     -4.1323571000299623e-10,
+     7.158641151907093e-12,
+     4.074453623388365e-11,
+     -6.50296798378976e-13
+    ],
+    [
+     7.166735070851326e-12,
+     -1.655574299904485e-11,
+     -6.502967983792014e-13,
+     1.635871290303765e-12
+    ]
+   ],
+   "max_training_optical_residual": 0.00010606311080744307,
+   "condition": 4.6310106547041325,
+   "physical_domain": [
+    18.97745452309104,
+    31.029379267731365,
+    4.610988127289812,
+    18.271468688307674
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 52.02223470075267,
+     "predicted_pressure_kpa": 51.83169887151695,
+     "error_kpa": 0.19053582923572066,
+     "temperature_c": 26.98779582932452,
+     "oxygen_fraction": 0.20992783017707045
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.90674894533743,
+     "mean_kpa": 36.09074191659572,
+     "sd_kpa_median": 1.2041564697666702,
+     "median_response_rate_per_us": 0.02674764040110655,
+     "median_temperature_c": 24.44625193335019,
+     "median_oxygen_fraction": 0.21010688993066343
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.11802278139059,
+     "mean_kpa": 36.107823887436766,
+     "sd_kpa_median": 1.786623711657782,
+     "median_response_rate_per_us": 0.026563914174346375,
+     "median_temperature_c": 24.060440364063084,
+     "median_oxygen_fraction": 0.21005986349045985
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.05806592455494,
+     "mean_kpa": 35.930325808312986,
+     "sd_kpa_median": 1.179764843710628,
+     "median_response_rate_per_us": 0.02674935415560868,
+     "median_temperature_c": 24.438603738602993,
+     "median_oxygen_fraction": 0.2098580856525275
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.40604375653268,
+     "mean_kpa": 35.450568708327424,
+     "sd_kpa_median": 1.7460568990293677,
+     "median_response_rate_per_us": 0.026358081653304423,
+     "median_temperature_c": 24.057905659434237,
+     "median_oxygen_fraction": 0.21004770207576146
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.80742977853685,
+     "mean_kpa": 35.93931066516228,
+     "sd_kpa_median": 1.1737211543100963,
+     "median_response_rate_per_us": 0.02665252614521784,
+     "median_temperature_c": 24.45216363867768,
+     "median_oxygen_fraction": 0.20996862550330037
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.677441912414636,
+     "mean_kpa": 35.78777750410754,
+     "sd_kpa_median": 1.765458218469056,
+     "median_response_rate_per_us": 0.02647797630296015,
+     "median_temperature_c": 24.059537270281076,
+     "median_oxygen_fraction": 0.2100172522414136
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 37.978431844487304,
+     "mean_kpa": 37.97044295147482,
+     "sd_kpa_median": 1.2039411036116836,
+     "median_response_rate_per_us": 0.02737126744276233,
+     "median_temperature_c": 24.412545256143602,
+     "median_oxygen_fraction": 0.210032373264266
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.41249609862851,
+     "mean_kpa": 36.73592826508999,
+     "sd_kpa_median": 1.7863297202458024,
+     "median_response_rate_per_us": 0.026723941756778676,
+     "median_temperature_c": 24.06840627116726,
+     "median_oxygen_fraction": 0.21000907506602204
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 42.92011487637379,
+     "mean_kpa": 43.08290476405753,
+     "sd_kpa_median": 1.2575242567587175,
+     "median_response_rate_per_us": 0.029011039565887017,
+     "median_temperature_c": 24.43220288142212,
+     "median_oxygen_fraction": 0.20999917889626818
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 39.2794033111008,
+     "mean_kpa": 39.71076672734246,
+     "sd_kpa_median": 1.7999098713514443,
+     "median_response_rate_per_us": 0.02764438016714975,
+     "median_temperature_c": 24.043787805270153,
+     "median_oxygen_fraction": 0.20993735689367177
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 50.85532838152345,
+     "mean_kpa": 50.951837248662414,
+     "sd_kpa_median": 1.291330555078881,
+     "median_response_rate_per_us": 0.031542542100676266,
+     "median_temperature_c": 24.44256246663631,
+     "median_oxygen_fraction": 0.21002320999956128
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 44.93830947528454,
+     "mean_kpa": 45.20210804799413,
+     "sd_kpa_median": 1.84703231151647,
+     "median_response_rate_per_us": 0.029457560212370726,
+     "median_temperature_c": 24.052193987107394,
+     "median_oxygen_fraction": 0.2100092328530252
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 57.65273900940728,
+     "mean_kpa": 57.69356543851964,
+     "sd_kpa_median": 1.3531868532597562,
+     "median_response_rate_per_us": 0.03374212775015503,
+     "median_temperature_c": 24.461432303558404,
+     "median_oxygen_fraction": 0.21015454391754815
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 51.14167683419227,
+     "mean_kpa": 51.32436116796174,
+     "sd_kpa_median": 1.9370390356996476,
+     "median_response_rate_per_us": 0.031435312619206,
+     "median_temperature_c": 24.05962509192434,
+     "median_oxygen_fraction": 0.21002819308139947
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 63.9745562883876,
+     "mean_kpa": 64.15703595233336,
+     "sd_kpa_median": 1.4086524810198822,
+     "median_response_rate_per_us": 0.03574870735619226,
+     "median_temperature_c": 24.4089518972242,
+     "median_oxygen_fraction": 0.21004204720896363
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 58.30328440854237,
+     "mean_kpa": 58.47331258461515,
+     "sd_kpa_median": 2.020531043549928,
+     "median_response_rate_per_us": 0.03378826837669889,
+     "median_temperature_c": 24.045158731486445,
+     "median_oxygen_fraction": 0.20999601803756235
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 66.7789461903258,
+     "mean_kpa": 66.85727230692163,
+     "sd_kpa_median": 1.44044937515326,
+     "median_response_rate_per_us": 0.03662282014127764,
+     "median_temperature_c": 24.43505492543671,
+     "median_oxygen_fraction": 0.20997899486002003
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 63.36192375981845,
+     "mean_kpa": 63.4822242460246,
+     "sd_kpa_median": 2.080843069149615,
+     "median_response_rate_per_us": 0.035243623973024586,
+     "median_temperature_c": 24.053243780844532,
+     "median_oxygen_fraction": 0.20997856420369265
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.71108760667275,
+     "mean_kpa": 67.69301145309643,
+     "sd_kpa_median": 1.4431542556036083,
+     "median_response_rate_per_us": 0.0369516616109509,
+     "median_temperature_c": 24.421475301135125,
+     "median_oxygen_fraction": 0.20995284417064797
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 66.1864701138359,
+     "mean_kpa": 66.43303397084426,
+     "sd_kpa_median": 2.1102074819457766,
+     "median_response_rate_per_us": 0.036180459944936516,
+     "median_temperature_c": 24.076163945379122,
+     "median_oxygen_fraction": 0.20991654485983324
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.63771145182255,
+     "mean_kpa": 67.95911000772222,
+     "sd_kpa_median": 1.4307426577095597,
+     "median_response_rate_per_us": 0.03697707653300714,
+     "median_temperature_c": 24.45512610049891,
+     "median_oxygen_fraction": 0.20996457174130345
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.69907165876324,
+     "mean_kpa": 67.40039476749126,
+     "sd_kpa_median": 2.1533666583835096,
+     "median_response_rate_per_us": 0.036616598497622,
+     "median_temperature_c": 24.010650882454293,
+     "median_oxygen_fraction": 0.20984755803235333
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.92501298143415,
+     "mean_kpa": 68.10513986739267,
+     "sd_kpa_median": 1.4431129523113713,
+     "median_response_rate_per_us": 0.037000031301972075,
+     "median_temperature_c": 24.44056506655221,
+     "median_oxygen_fraction": 0.20990946584321446
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.09371431953905,
+     "mean_kpa": 67.47835109578446,
+     "sd_kpa_median": 2.1342506579634852,
+     "median_response_rate_per_us": 0.03656703986701829,
+     "median_temperature_c": 24.078275399094103,
+     "median_oxygen_fraction": 0.2099766085163971
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 68.1248495106784,
+     "mean_kpa": 68.05740728845842,
+     "sd_kpa_median": 1.459579248107445,
+     "median_response_rate_per_us": 0.03706505593300183,
+     "median_temperature_c": 24.42412786218343,
+     "median_oxygen_fraction": 0.2098375239960217
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 68.19702461541743,
+     "mean_kpa": 68.0120219093219,
+     "sd_kpa_median": 2.1267490596432506,
+     "median_response_rate_per_us": 0.03684424191709939,
+     "median_temperature_c": 24.080727038283126,
+     "median_oxygen_fraction": 0.20999310806891258
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 35.966625401143055,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 36.006350528813314,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 68.01599381635555,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 67.94203516806424,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 68.01329078327907,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 68.02363710763257,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 68.01017814418819,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 67.96442989097513,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 67.9910884839601,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 68.02777714442178,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 68.00015165777253,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 68.01972137975868,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 68.00898924904084,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1530.2250599336303,
+     "mean": 1528.879898876248,
+     "p10": 1466.005734618398,
+     "p90": 1580.340973589246
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1516.4530343942279,
+     "mean": 1515.1199797863617,
+     "p10": 1452.8116830068325,
+     "p90": 1566.1179048269428
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1519.5,
+     "mean": 1510.828125,
+     "p10": 1424.3,
+     "p90": 1583.4
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1530.2250599336303
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 700.5913699837126,
+     "mean": 698.8958282288999,
+     "p10": 662.3385507745375,
+     "p90": 727.4854613301649
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 694.2860476538593,
+     "mean": 692.6057657748397,
+     "p10": 656.3775038175667,
+     "p90": 720.9380921781934
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 687.0,
+     "mean": 685.96875,
+     "p10": 641.7,
+     "p90": 722.4
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 700.5913699837128
+    }
+   }
+  }
+ },
+ "hold-23": {
+  "name": "hold-23",
+  "zip_path": "/workspace/data/cascade-film-inputs/hold-23.zip",
+  "zip_sha256": "039dc342294cdf03967e40c784f82719866a8d874f871f6489683db6a50a23b0",
+  "capture_id": "cap-039dc342294cdf03967e40c784f8",
+  "title": "hold-23",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 0.8,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.015079385532629564,
+    0.00038173247934562897,
+    0.0015162374539992645,
+    1.8773476020417126e-05
+   ],
+   "coefficient_covariance": [
+    [
+     5.0373561105565295e-09,
+     -1.0719618591815614e-10,
+     -4.094447556272879e-10,
+     8.919716876325372e-12
+    ],
+    [
+     -1.0719618591815827e-10,
+     2.0701414583872337e-10,
+     8.881738007999138e-12,
+     -1.692333592077451e-11
+    ],
+    [
+     -4.094447556272881e-10,
+     8.881738007998699e-12,
+     4.178732090391549e-11,
+     -8.059874219048223e-13
+    ],
+    [
+     8.919716876325672e-12,
+     -1.6923335920774523e-11,
+     -8.059874219048685e-13,
+     1.7460903666809532e-12
+    ]
+   ],
+   "max_training_optical_residual": 0.00013693456547766297,
+   "condition": 4.52834602263492,
+   "physical_domain": [
+    18.97532771193992,
+    31.0078638390318,
+    4.613691114070024,
+    18.279740712803285
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 51.98485065385624,
+     "predicted_pressure_kpa": 51.8376622598835,
+     "error_kpa": 0.14718839397274053,
+     "temperature_c": 26.989085067765625,
+     "oxygen_fraction": 0.21008348269953778
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.76485705163029,
+     "mean_kpa": 35.990094493226024,
+     "sd_kpa_median": 1.2077302386173585,
+     "median_response_rate_per_us": 0.02671882089816731,
+     "median_temperature_c": 24.44625193335019,
+     "median_oxygen_fraction": 0.21010688993066343
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.9282518933955,
+     "mean_kpa": 36.0023985351525,
+     "sd_kpa_median": 1.7931771402570376,
+     "median_response_rate_per_us": 0.026561525842756256,
+     "median_temperature_c": 24.060440364063084,
+     "median_oxygen_fraction": 0.21005986349045985
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.93243533298567,
+     "mean_kpa": 35.8281544671258,
+     "sd_kpa_median": 1.1853916375476823,
+     "median_response_rate_per_us": 0.02675540868338376,
+     "median_temperature_c": 24.438603738602993,
+     "median_oxygen_fraction": 0.2098580856525275
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.335671918570604,
+     "mean_kpa": 35.34063970010467,
+     "sd_kpa_median": 1.75420555162369,
+     "median_response_rate_per_us": 0.026373298872883463,
+     "median_temperature_c": 24.057905659434237,
+     "median_oxygen_fraction": 0.21004770207576146
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.73182513609672,
+     "mean_kpa": 35.83733131135893,
+     "sd_kpa_median": 1.1824467289203544,
+     "median_response_rate_per_us": 0.026655868664427068,
+     "median_temperature_c": 24.45216363867768,
+     "median_oxygen_fraction": 0.20996862550330037
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.54593571262728,
+     "mean_kpa": 35.67803281807773,
+     "sd_kpa_median": 1.7732787516301258,
+     "median_response_rate_per_us": 0.02645564622257625,
+     "median_temperature_c": 24.059537270281076,
+     "median_oxygen_fraction": 0.2100172522414136
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 37.947268821562176,
+     "mean_kpa": 37.87917439819371,
+     "sd_kpa_median": 1.2108484642491004,
+     "median_response_rate_per_us": 0.027349396818987196,
+     "median_temperature_c": 24.412545256143602,
+     "median_oxygen_fraction": 0.210032373264266
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.28503710131341,
+     "mean_kpa": 36.63406010347933,
+     "sd_kpa_median": 1.7982846659871865,
+     "median_response_rate_per_us": 0.02670248278558278,
+     "median_temperature_c": 24.06840627116726,
+     "median_oxygen_fraction": 0.21000907506602204
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 42.85171241846734,
+     "mean_kpa": 43.016431723759766,
+     "sd_kpa_median": 1.2654175824696519,
+     "median_response_rate_per_us": 0.029008262030840205,
+     "median_temperature_c": 24.43220288142212,
+     "median_oxygen_fraction": 0.20999917889626818
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 39.20204244379165,
+     "mean_kpa": 39.62253850903717,
+     "sd_kpa_median": 1.8089675767129614,
+     "median_response_rate_per_us": 0.027603990249585465,
+     "median_temperature_c": 24.043787805270153,
+     "median_oxygen_fraction": 0.20993735689367177
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 50.74855291971899,
+     "mean_kpa": 50.9258124087053,
+     "sd_kpa_median": 1.2995205348012602,
+     "median_response_rate_per_us": 0.03150384025799031,
+     "median_temperature_c": 24.44256246663631,
+     "median_oxygen_fraction": 0.21002320999956128
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 44.88889417111668,
+     "mean_kpa": 45.14221978249117,
+     "sd_kpa_median": 1.854407036038725,
+     "median_response_rate_per_us": 0.029426316300835847,
+     "median_temperature_c": 24.052193987107394,
+     "median_oxygen_fraction": 0.2100092328530252
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 57.65480973145759,
+     "mean_kpa": 57.70320386797515,
+     "sd_kpa_median": 1.359950615015156,
+     "median_response_rate_per_us": 0.03372655512350965,
+     "median_temperature_c": 24.461432303558404,
+     "median_oxygen_fraction": 0.21015454391754815
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 51.22238163681646,
+     "mean_kpa": 51.291885311542124,
+     "sd_kpa_median": 1.949690230278652,
+     "median_response_rate_per_us": 0.03140356191706399,
+     "median_temperature_c": 24.05962509192434,
+     "median_oxygen_fraction": 0.21002819308139947
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 64.07436509868509,
+     "mean_kpa": 64.19737264778462,
+     "sd_kpa_median": 1.4153825078893243,
+     "median_response_rate_per_us": 0.035736834295754735,
+     "median_temperature_c": 24.4089518972242,
+     "median_oxygen_fraction": 0.21004204720896363
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 58.34932014399239,
+     "mean_kpa": 58.477080079605344,
+     "sd_kpa_median": 2.024937723689256,
+     "median_response_rate_per_us": 0.03374096154117296,
+     "median_temperature_c": 24.045158731486445,
+     "median_oxygen_fraction": 0.20999601803756235
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 66.8450117137175,
+     "mean_kpa": 66.91237024324707,
+     "sd_kpa_median": 1.4482288040545335,
+     "median_response_rate_per_us": 0.036620595855797675,
+     "median_temperature_c": 24.43505492543671,
+     "median_oxygen_fraction": 0.20997899486002003
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 63.36843709613456,
+     "mean_kpa": 63.511585037006725,
+     "sd_kpa_median": 2.0900937088049996,
+     "median_response_rate_per_us": 0.03525495491751526,
+     "median_temperature_c": 24.053243780844532,
+     "median_oxygen_fraction": 0.20997856420369265
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.80831361986912,
+     "mean_kpa": 67.75320857067271,
+     "sd_kpa_median": 1.454060171756539,
+     "median_response_rate_per_us": 0.03694747300320438,
+     "median_temperature_c": 24.421475301135125,
+     "median_oxygen_fraction": 0.20995284417064797
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 66.15570149873037,
+     "mean_kpa": 66.474459859882,
+     "sd_kpa_median": 2.1173246174941465,
+     "median_response_rate_per_us": 0.03619242687292733,
+     "median_temperature_c": 24.076163945379122,
+     "median_oxygen_fraction": 0.20991654485983324
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.78354132731258,
+     "mean_kpa": 68.02003745447789,
+     "sd_kpa_median": 1.4418802291657147,
+     "median_response_rate_per_us": 0.03700037049363343,
+     "median_temperature_c": 24.45512610049891,
+     "median_oxygen_fraction": 0.20996457174130345
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.71471939706603,
+     "mean_kpa": 67.45121917957465,
+     "sd_kpa_median": 2.165445840125587,
+     "median_response_rate_per_us": 0.03656803920470433,
+     "median_temperature_c": 24.010650882454293,
+     "median_oxygen_fraction": 0.20984755803235333
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 68.06370471612851,
+     "mean_kpa": 68.165021251171,
+     "sd_kpa_median": 1.4527443805305567,
+     "median_response_rate_per_us": 0.0370287288491529,
+     "median_temperature_c": 24.44056506655221,
+     "median_oxygen_fraction": 0.20990946584321446
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.27840145188716,
+     "mean_kpa": 67.532190366873,
+     "sd_kpa_median": 2.147858691391864,
+     "median_response_rate_per_us": 0.036584585344236566,
+     "median_temperature_c": 24.078275399094103,
+     "median_oxygen_fraction": 0.2099766085163971
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 68.14054689324811,
+     "mean_kpa": 68.11850280134584,
+     "sd_kpa_median": 1.4659468655866088,
+     "median_response_rate_per_us": 0.03707400476837378,
+     "median_temperature_c": 24.42412786218343,
+     "median_oxygen_fraction": 0.2098375239960217
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 68.1275600813781,
+     "mean_kpa": 68.06176028601742,
+     "sd_kpa_median": 2.150073842919978,
+     "median_response_rate_per_us": 0.036793348620331096,
+     "median_temperature_c": 24.080727038283126,
+     "median_oxygen_fraction": 0.20999310806891258
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 35.966625401143055,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 36.006350528813314,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 68.01599381635555,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 67.94203516806424,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 68.01329078327907,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 68.02363710763257,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 68.01017814418819,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 67.96442989097513,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 67.9910884839601,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 68.02777714442178,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 68.00015165777253,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 68.01972137975868,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 68.00898924904084,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1529.0844036327985,
+     "mean": 1529.540144458307,
+     "p10": 1473.7523294175085,
+     "p90": 1588.9547104246399
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1515.322644000103,
+     "mean": 1515.7742831581822,
+     "p10": 1460.4885584527508,
+     "p90": 1574.654118030818
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1518.5,
+     "mean": 1510.9375,
+     "p10": 1424.2,
+     "p90": 1586.0
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1529.0844036327985
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 700.5298766916687,
+     "mean": 700.2354146667602,
+     "p10": 666.2347169855925,
+     "p90": 727.193533621269
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 694.2251078014438,
+     "mean": 693.9332959347594,
+     "p10": 660.2386045327222,
+     "p90": 720.6487918186775
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 687.5,
+     "mean": 686.140625,
+     "p10": 643.1,
+     "p90": 724.7
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 700.5298766916687
+    }
+   }
+  }
+ },
+ "hold-61": {
+  "name": "hold-61",
+  "zip_path": "/workspace/data/cascade-film-inputs/hold-61.zip",
+  "zip_sha256": "cd051bea0c8799e85e743d8f398be893ca8070536196d07c56dc516e82231006",
+  "capture_id": "cap-cd051bea0c8799e85e743d8f398b",
+  "title": "hold-61",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 1.35,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.015057767587245571,
+    0.0003684845182431574,
+    0.0015137932803845043,
+    1.987444636561551e-05
+   ],
+   "coefficient_covariance": [
+    [
+     5.360722506863795e-09,
+     5.4924070538443216e-11,
+     -4.214437351533065e-10,
+     -3.1324819372221714e-12
+    ],
+    [
+     5.4924070538359936e-11,
+     2.3020689101987606e-10,
+     -2.9764278086803764e-12,
+     -1.838843340746436e-11
+    ],
+    [
+     -4.2144373515330716e-10,
+     -2.976427808686249e-12,
+     4.0969334584071596e-11,
+     1.8109944889391255e-14
+    ],
+    [
+     -3.1324819372158428e-12,
+     -1.838843340746428e-11,
+     1.8109944888948196e-14,
+     1.809587107421871e-12
+    ]
+   ],
+   "max_training_optical_residual": 0.00012703109464531903,
+   "condition": 4.6257444481241174,
+   "physical_domain": [
+    19.000328832030846,
+    31.009112482956233,
+    4.607134556182281,
+    18.274424596599825
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 51.994058400318636,
+     "predicted_pressure_kpa": 51.56695716842839,
+     "error_kpa": 0.42710123189024785,
+     "temperature_c": 27.020018170068557,
+     "oxygen_fraction": 0.20989009789658636
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.45390719150023,
+     "mean_kpa": 36.14254807731612,
+     "sd_kpa_median": 1.1942241733080425,
+     "median_response_rate_per_us": 0.026843254737977232,
+     "median_temperature_c": 24.429354761455272,
+     "median_oxygen_fraction": 0.21000572697926934
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.980101241042476,
+     "mean_kpa": 36.04177299584315,
+     "sd_kpa_median": 1.256725231625798,
+     "median_response_rate_per_us": 0.02651148040998822,
+     "median_temperature_c": 24.023261462529646,
+     "median_oxygen_fraction": 0.20987090078417617
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.61242280601333,
+     "mean_kpa": 35.65229052619203,
+     "sd_kpa_median": 1.206308897085777,
+     "median_response_rate_per_us": 0.02659498845421089,
+     "median_temperature_c": 24.469136166157675,
+     "median_oxygen_fraction": 0.21021316270226809
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.65081109163125,
+     "mean_kpa": 35.72791568167955,
+     "sd_kpa_median": 1.249425218818336,
+     "median_response_rate_per_us": 0.026436464474822292,
+     "median_temperature_c": 24.095285336688526,
+     "median_oxygen_fraction": 0.21005063532949708
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.1092379925798,
+     "mean_kpa": 35.95994537181983,
+     "sd_kpa_median": 1.2017102351773823,
+     "median_response_rate_per_us": 0.026790723263846267,
+     "median_temperature_c": 24.442202856952083,
+     "median_oxygen_fraction": 0.21006549837147037
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.21096594126551,
+     "mean_kpa": 36.02632585497277,
+     "sd_kpa_median": 1.269428176937963,
+     "median_response_rate_per_us": 0.02656911553378891,
+     "median_temperature_c": 24.025656695696313,
+     "median_oxygen_fraction": 0.21018180918688656
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.750762111312184,
+     "mean_kpa": 36.7475874904954,
+     "sd_kpa_median": 1.1950495738009257,
+     "median_response_rate_per_us": 0.027024990963211995,
+     "median_temperature_c": 24.44829114083216,
+     "median_oxygen_fraction": 0.2100631713171822
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.39307353135743,
+     "mean_kpa": 36.31845874643204,
+     "sd_kpa_median": 1.269498521751211,
+     "median_response_rate_per_us": 0.026637360383598492,
+     "median_temperature_c": 24.078493086871763,
+     "median_oxygen_fraction": 0.21009694739382895
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 38.87364900315146,
+     "mean_kpa": 38.79891535476028,
+     "sd_kpa_median": 1.2046401774478943,
+     "median_response_rate_per_us": 0.02767505783064144,
+     "median_temperature_c": 24.4534722628325,
+     "median_oxygen_fraction": 0.21005621309128325
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 37.66434335659601,
+     "mean_kpa": 37.60540173264437,
+     "sd_kpa_median": 1.274580298547667,
+     "median_response_rate_per_us": 0.02705813248381311,
+     "median_temperature_c": 24.069902305372473,
+     "median_oxygen_fraction": 0.20980372748681114
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 43.05300470126783,
+     "mean_kpa": 43.001501630232724,
+     "sd_kpa_median": 1.2453479620071874,
+     "median_response_rate_per_us": 0.028975076239553484,
+     "median_temperature_c": 24.440160684509937,
+     "median_oxygen_fraction": 0.2100030546923563
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 40.065691476408404,
+     "mean_kpa": 40.19399859965519,
+     "sd_kpa_median": 1.2917694633800378,
+     "median_response_rate_per_us": 0.027808997935397546,
+     "median_temperature_c": 24.044385033077997,
+     "median_oxygen_fraction": 0.20995396238415986
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 47.68799227736416,
+     "mean_kpa": 47.55537840932458,
+     "sd_kpa_median": 1.281519267325188,
+     "median_response_rate_per_us": 0.030452295715976796,
+     "median_temperature_c": 24.44588141660729,
+     "median_oxygen_fraction": 0.2099990958842281
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 43.18980542248673,
+     "mean_kpa": 43.20604622477943,
+     "sd_kpa_median": 1.3259807389617215,
+     "median_response_rate_per_us": 0.028823445077610976,
+     "median_temperature_c": 24.091881285065483,
+     "median_oxygen_fraction": 0.21004888152071766
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 54.40390747230177,
+     "mean_kpa": 54.28140910467497,
+     "sd_kpa_median": 1.3395068110761161,
+     "median_response_rate_per_us": 0.0326230664271552,
+     "median_temperature_c": 24.395311003187103,
+     "median_oxygen_fraction": 0.21004643767830827
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 48.18466491346358,
+     "mean_kpa": 48.18367448677698,
+     "sd_kpa_median": 1.3562634580713593,
+     "median_response_rate_per_us": 0.030435515006171015,
+     "median_temperature_c": 24.07348856513689,
+     "median_oxygen_fraction": 0.20990570753244023
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 59.36806411294047,
+     "mean_kpa": 59.45219606641082,
+     "sd_kpa_median": 1.3883121431216097,
+     "median_response_rate_per_us": 0.034200241415661733,
+     "median_temperature_c": 24.455653279331802,
+     "median_oxygen_fraction": 0.2099520981694626
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 53.523808128555785,
+     "mean_kpa": 53.55118379743497,
+     "sd_kpa_median": 1.4054691300114883,
+     "median_response_rate_per_us": 0.032112307716007885,
+     "median_temperature_c": 24.06086858883748,
+     "median_oxygen_fraction": 0.20995144249125894
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 63.57940453731665,
+     "mean_kpa": 63.74552653343185,
+     "sd_kpa_median": 1.4053015449568749,
+     "median_response_rate_per_us": 0.035566876363692476,
+     "median_temperature_c": 24.44595433170433,
+     "median_oxygen_fraction": 0.20990792601564454
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 58.76611253664937,
+     "mean_kpa": 58.885414660588005,
+     "sd_kpa_median": 1.4515033470510041,
+     "median_response_rate_per_us": 0.03379867487359978,
+     "median_temperature_c": 24.054403194951018,
+     "median_oxygen_fraction": 0.20996601089857247
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 65.77399897967334,
+     "mean_kpa": 65.84667995946201,
+     "sd_kpa_median": 1.4378420066621032,
+     "median_response_rate_per_us": 0.036331702652988414,
+     "median_temperature_c": 24.44536975906152,
+     "median_oxygen_fraction": 0.20996613093816352
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 62.44621698936911,
+     "mean_kpa": 62.485739414065534,
+     "sd_kpa_median": 1.4944796470859631,
+     "median_response_rate_per_us": 0.03494153172327186,
+     "median_temperature_c": 24.078115574648635,
+     "median_oxygen_fraction": 0.20998107885022288
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.52837680901084,
+     "mean_kpa": 67.57893153206113,
+     "sd_kpa_median": 1.4678046618079472,
+     "median_response_rate_per_us": 0.03672828796248969,
+     "median_temperature_c": 24.46192080160723,
+     "median_oxygen_fraction": 0.2098718936666602
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 65.7527016864788,
+     "mean_kpa": 65.66843218667668,
+     "sd_kpa_median": 1.521972935909495,
+     "median_response_rate_per_us": 0.036016730261836966,
+     "median_temperature_c": 24.072668484876857,
+     "median_oxygen_fraction": 0.21002585360289663
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 68.00620128232876,
+     "mean_kpa": 68.16122511548926,
+     "sd_kpa_median": 1.4642670776034654,
+     "median_response_rate_per_us": 0.03697351293078334,
+     "median_temperature_c": 24.44142794809735,
+     "median_oxygen_fraction": 0.2099844196140843
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.30921154264175,
+     "mean_kpa": 67.12510308225146,
+     "sd_kpa_median": 1.5420049704445662,
+     "median_response_rate_per_us": 0.036487763636498007,
+     "median_temperature_c": 24.049965758108307,
+     "median_oxygen_fraction": 0.2100805452204796
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 36.018350137540224,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 35.9831363984919,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 68.03196249335626,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 68.00073203242479,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 67.96134575433317,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 68.04945640918008,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 68.00443039167855,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 68.00110471358335,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 67.97706181454294,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 67.99379408430406,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 67.9853893834908,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 67.97035377572367,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 68.0564096403775,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1537.2709963147145,
+     "mean": 1539.5757720917209,
+     "p10": 1464.8589197592382,
+     "p90": 1605.521774646733
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1523.435557347882,
+     "mean": 1525.7195901428954,
+     "p10": 1451.6751894814051,
+     "p90": 1591.0720786749123
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1536.5,
+     "mean": 1521.890625,
+     "p10": 1410.6,
+     "p90": 1599.5
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1537.2709963147145
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1404.3088432526915,
+     "mean": 1409.3590702898841,
+     "p10": 1355.21339559668,
+     "p90": 1473.3134520407684
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1391.6700636634175,
+     "mean": 1396.6748386572751,
+     "p10": 1343.0164750363097,
+     "p90": 1460.0536309724016
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1373.0,
+     "mean": 1380.109375,
+     "p10": 1306.6,
+     "p90": 1478.2
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1404.3088432526918
+    }
+   }
+  }
+ },
+ "hold-62": {
+  "name": "hold-62",
+  "zip_path": "/workspace/data/cascade-film-inputs/hold-62.zip",
+  "zip_sha256": "707b4b85e259b006417903d6374988e60653bd2aa73a70eef1eb9b7e51f6ccee",
+  "capture_id": "cap-707b4b85e259b006417903d63749",
+  "title": "hold-62",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 1.35,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.015057767587245571,
+    0.0003684845182431574,
+    0.0015137932803845043,
+    1.987444636561551e-05
+   ],
+   "coefficient_covariance": [
+    [
+     5.360722506863795e-09,
+     5.4924070538443216e-11,
+     -4.214437351533065e-10,
+     -3.1324819372221714e-12
+    ],
+    [
+     5.4924070538359936e-11,
+     2.3020689101987606e-10,
+     -2.9764278086803764e-12,
+     -1.838843340746436e-11
+    ],
+    [
+     -4.2144373515330716e-10,
+     -2.976427808686249e-12,
+     4.0969334584071596e-11,
+     1.8109944889391255e-14
+    ],
+    [
+     -3.1324819372158428e-12,
+     -1.838843340746428e-11,
+     1.8109944888948196e-14,
+     1.809587107421871e-12
+    ]
+   ],
+   "max_training_optical_residual": 0.00012703109464531903,
+   "condition": 4.6257444481241174,
+   "physical_domain": [
+    19.000328832030846,
+    31.009112482956233,
+    4.607134556182281,
+    18.274424596599825
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 51.994058400318636,
+     "predicted_pressure_kpa": 51.56695716842839,
+     "error_kpa": 0.42710123189024785,
+     "temperature_c": 27.020018170068557,
+     "oxygen_fraction": 0.20989009789658636
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.45390719150023,
+     "mean_kpa": 36.14254807731612,
+     "sd_kpa_median": 1.1942241733080425,
+     "median_response_rate_per_us": 0.026843254737977232,
+     "median_temperature_c": 24.429354761455272,
+     "median_oxygen_fraction": 0.21000572697926934
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.980101241042476,
+     "mean_kpa": 36.04177299584315,
+     "sd_kpa_median": 1.256725231625798,
+     "median_response_rate_per_us": 0.02651148040998822,
+     "median_temperature_c": 24.023261462529646,
+     "median_oxygen_fraction": 0.20987090078417617
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.61242280601333,
+     "mean_kpa": 35.65229052619203,
+     "sd_kpa_median": 1.206308897085777,
+     "median_response_rate_per_us": 0.02659498845421089,
+     "median_temperature_c": 24.469136166157675,
+     "median_oxygen_fraction": 0.21021316270226809
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.65081109163125,
+     "mean_kpa": 35.72791568167955,
+     "sd_kpa_median": 1.249425218818336,
+     "median_response_rate_per_us": 0.026436464474822292,
+     "median_temperature_c": 24.095285336688526,
+     "median_oxygen_fraction": 0.21005063532949708
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.1092379925798,
+     "mean_kpa": 35.95994537181983,
+     "sd_kpa_median": 1.2017102351773823,
+     "median_response_rate_per_us": 0.026790723263846267,
+     "median_temperature_c": 24.442202856952083,
+     "median_oxygen_fraction": 0.21006549837147037
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.21096594126551,
+     "mean_kpa": 36.02632585497277,
+     "sd_kpa_median": 1.269428176937963,
+     "median_response_rate_per_us": 0.02656911553378891,
+     "median_temperature_c": 24.025656695696313,
+     "median_oxygen_fraction": 0.21018180918688656
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.750762111312184,
+     "mean_kpa": 36.7475874904954,
+     "sd_kpa_median": 1.1950495738009257,
+     "median_response_rate_per_us": 0.027024990963211995,
+     "median_temperature_c": 24.44829114083216,
+     "median_oxygen_fraction": 0.2100631713171822
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.39307353135743,
+     "mean_kpa": 36.31845874643204,
+     "sd_kpa_median": 1.269498521751211,
+     "median_response_rate_per_us": 0.026637360383598492,
+     "median_temperature_c": 24.078493086871763,
+     "median_oxygen_fraction": 0.21009694739382895
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 38.87364900315146,
+     "mean_kpa": 38.79891535476028,
+     "sd_kpa_median": 1.2046401774478943,
+     "median_response_rate_per_us": 0.02767505783064144,
+     "median_temperature_c": 24.4534722628325,
+     "median_oxygen_fraction": 0.21005621309128325
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 37.66434335659601,
+     "mean_kpa": 37.60540173264437,
+     "sd_kpa_median": 1.274580298547667,
+     "median_response_rate_per_us": 0.02705813248381311,
+     "median_temperature_c": 24.069902305372473,
+     "median_oxygen_fraction": 0.20980372748681114
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 43.05300470126783,
+     "mean_kpa": 43.001501630232724,
+     "sd_kpa_median": 1.2453479620071874,
+     "median_response_rate_per_us": 0.028975076239553484,
+     "median_temperature_c": 24.440160684509937,
+     "median_oxygen_fraction": 0.2100030546923563
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 40.065691476408404,
+     "mean_kpa": 40.19399859965519,
+     "sd_kpa_median": 1.2917694633800378,
+     "median_response_rate_per_us": 0.027808997935397546,
+     "median_temperature_c": 24.044385033077997,
+     "median_oxygen_fraction": 0.20995396238415986
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 47.68799227736416,
+     "mean_kpa": 47.55537840932458,
+     "sd_kpa_median": 1.281519267325188,
+     "median_response_rate_per_us": 0.030452295715976796,
+     "median_temperature_c": 24.44588141660729,
+     "median_oxygen_fraction": 0.2099990958842281
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 43.18980542248673,
+     "mean_kpa": 43.20604622477943,
+     "sd_kpa_median": 1.3259807389617215,
+     "median_response_rate_per_us": 0.028823445077610976,
+     "median_temperature_c": 24.091881285065483,
+     "median_oxygen_fraction": 0.21004888152071766
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 54.40390747230177,
+     "mean_kpa": 54.28140910467497,
+     "sd_kpa_median": 1.3395068110761161,
+     "median_response_rate_per_us": 0.0326230664271552,
+     "median_temperature_c": 24.395311003187103,
+     "median_oxygen_fraction": 0.21004643767830827
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 48.18466491346358,
+     "mean_kpa": 48.18367448677698,
+     "sd_kpa_median": 1.3562634580713593,
+     "median_response_rate_per_us": 0.030435515006171015,
+     "median_temperature_c": 24.07348856513689,
+     "median_oxygen_fraction": 0.20990570753244023
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 59.36806411294047,
+     "mean_kpa": 59.45219606641082,
+     "sd_kpa_median": 1.3883121431216097,
+     "median_response_rate_per_us": 0.034200241415661733,
+     "median_temperature_c": 24.455653279331802,
+     "median_oxygen_fraction": 0.2099520981694626
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 53.523808128555785,
+     "mean_kpa": 53.55118379743497,
+     "sd_kpa_median": 1.4054691300114883,
+     "median_response_rate_per_us": 0.032112307716007885,
+     "median_temperature_c": 24.06086858883748,
+     "median_oxygen_fraction": 0.20995144249125894
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 63.57940453731665,
+     "mean_kpa": 63.74552653343185,
+     "sd_kpa_median": 1.4053015449568749,
+     "median_response_rate_per_us": 0.035566876363692476,
+     "median_temperature_c": 24.44595433170433,
+     "median_oxygen_fraction": 0.20990792601564454
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 58.76611253664937,
+     "mean_kpa": 58.885414660588005,
+     "sd_kpa_median": 1.4515033470510041,
+     "median_response_rate_per_us": 0.03379867487359978,
+     "median_temperature_c": 24.054403194951018,
+     "median_oxygen_fraction": 0.20996601089857247
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 65.77399897967334,
+     "mean_kpa": 65.84667995946201,
+     "sd_kpa_median": 1.4378420066621032,
+     "median_response_rate_per_us": 0.036331702652988414,
+     "median_temperature_c": 24.44536975906152,
+     "median_oxygen_fraction": 0.20996613093816352
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 62.44621698936911,
+     "mean_kpa": 62.485739414065534,
+     "sd_kpa_median": 1.4944796470859631,
+     "median_response_rate_per_us": 0.03494153172327186,
+     "median_temperature_c": 24.078115574648635,
+     "median_oxygen_fraction": 0.20998107885022288
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.52837680901084,
+     "mean_kpa": 67.57893153206113,
+     "sd_kpa_median": 1.4678046618079472,
+     "median_response_rate_per_us": 0.03672828796248969,
+     "median_temperature_c": 24.46192080160723,
+     "median_oxygen_fraction": 0.2098718936666602
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 65.7527016864788,
+     "mean_kpa": 65.66843218667668,
+     "sd_kpa_median": 1.521972935909495,
+     "median_response_rate_per_us": 0.036016730261836966,
+     "median_temperature_c": 24.072668484876857,
+     "median_oxygen_fraction": 0.21002585360289663
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 68.00620128232876,
+     "mean_kpa": 68.16122511548926,
+     "sd_kpa_median": 1.4642670776034654,
+     "median_response_rate_per_us": 0.03697351293078334,
+     "median_temperature_c": 24.44142794809735,
+     "median_oxygen_fraction": 0.2099844196140843
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.30921154264175,
+     "mean_kpa": 67.12510308225146,
+     "sd_kpa_median": 1.5420049704445662,
+     "median_response_rate_per_us": 0.036487763636498007,
+     "median_temperature_c": 24.049965758108307,
+     "median_oxygen_fraction": 0.2100805452204796
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 36.018350137540224,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 35.9831363984919,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 68.03196249335626,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 68.00073203242479,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 67.96134575433317,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 68.04945640918008,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 68.00443039167855,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 68.00110471358335,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 67.97706181454294,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 67.99379408430406,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 67.9853893834908,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 67.97035377572367,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 68.0564096403775,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1537.2709963147145,
+     "mean": 1539.5757720917209,
+     "p10": 1464.8589197592382,
+     "p90": 1605.521774646733
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1523.435557347882,
+     "mean": 1525.7195901428954,
+     "p10": 1451.6751894814051,
+     "p90": 1591.0720786749123
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1536.5,
+     "mean": 1521.890625,
+     "p10": 1410.6,
+     "p90": 1599.5
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1537.2709963147145
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1404.3088432526915,
+     "mean": 1409.3590702898841,
+     "p10": 1355.21339559668,
+     "p90": 1473.3134520407684
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1391.6700636634175,
+     "mean": 1396.6748386572751,
+     "p10": 1343.0164750363097,
+     "p90": 1460.0536309724016
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1373.0,
+     "mean": 1380.109375,
+     "p10": 1306.6,
+     "p90": 1478.2
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1404.3088432526918
+    }
+   }
+  }
+ },
+ "hold-63": {
+  "name": "hold-63",
+  "zip_path": "/workspace/data/cascade-film-inputs/hold-63.zip",
+  "zip_sha256": "ee6d3c3b5022f1b876bc5207f715cde892778b335685ad1652731ddd8f9865c4",
+  "capture_id": "cap-ee6d3c3b5022f1b876bc5207f715",
+  "title": "hold-63",
+  "shape": [
+   42,
+   60
+  ],
+  "relative_thickness": 1.35,
+  "drive_clock": {
+   "native_clock": "bench-clock-a",
+   "upstream_step_s": 1.1
+  },
+  "calibration": {
+   "method": "lifetime",
+   "coefficients": [
+    0.014943035213126923,
+    0.000367725226192226,
+    0.001522938518703083,
+    2.0004918071365787e-05
+   ],
+   "coefficient_covariance": [
+    [
+     5.406739593844726e-09,
+     -1.516849141282973e-10,
+     -4.431714479468457e-10,
+     1.4033670116389218e-11
+    ],
+    [
+     -1.5168491412822847e-10,
+     2.1930515152682383e-10,
+     1.3992901394326644e-11,
+     -1.7965414225666044e-11
+    ],
+    [
+     -4.4317144794684567e-10,
+     1.399290139433167e-11,
+     4.5211070481164243e-11,
+     -1.4602337662264368e-12
+    ],
+    [
+     1.4033670116383801e-11,
+     -1.796541422566605e-11,
+     -1.460233766226044e-12,
+     1.8418852994914197e-12
+    ]
+   ],
+   "max_training_optical_residual": 0.0001655005439769111,
+   "condition": 4.8241058463311415,
+   "physical_domain": [
+    18.993969349405766,
+    31.00764472690002,
+    4.617854352095166,
+    18.285133913828066
+   ],
+   "held_rows": [
+    {
+     "state": "independent-52",
+     "tap_pressure_kpa": 51.97464081144202,
+     "predicted_pressure_kpa": 51.87872728523341,
+     "error_kpa": 0.09591352620861215,
+     "temperature_c": 27.012855791347423,
+     "oxygen_fraction": 0.20984966213626327
+    }
+   ],
+   "training_rows_count": 12
+  },
+  "step_series": [
+   {
+    "state": "step-0",
+    "state_time_s": 1.0,
+    "temperature_time_s": 1.002,
+    "oxygen_time_s": 1.0015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.562722437939556,
+     "mean_kpa": 36.278525566937375,
+     "sd_kpa_median": 1.1846795686905165,
+     "median_response_rate_per_us": 0.026834655849757326,
+     "median_temperature_c": 24.429354761455272,
+     "median_oxygen_fraction": 0.21000572697926934
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.16927140749371,
+     "mean_kpa": 36.185788190852016,
+     "sd_kpa_median": 1.249797838766015,
+     "median_response_rate_per_us": 0.026511417456988658,
+     "median_temperature_c": 24.023261462529646,
+     "median_oxygen_fraction": 0.20987090078417617
+    }
+   },
+   {
+    "state": "step-1",
+    "state_time_s": 1.06,
+    "temperature_time_s": 1.062,
+    "oxygen_time_s": 1.0615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 35.76823691322765,
+     "mean_kpa": 35.790679999528564,
+     "sd_kpa_median": 1.2011014383085103,
+     "median_response_rate_per_us": 0.02658150056712332,
+     "median_temperature_c": 24.469136166157675,
+     "median_oxygen_fraction": 0.21021316270226809
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 35.839138947716435,
+     "mean_kpa": 35.87436739416158,
+     "sd_kpa_median": 1.2407224864825146,
+     "median_response_rate_per_us": 0.026431734952922944,
+     "median_temperature_c": 24.095285336688526,
+     "median_oxygen_fraction": 0.21005063532949708
+    }
+   },
+   {
+    "state": "step-2",
+    "state_time_s": 1.1,
+    "temperature_time_s": 1.102,
+    "oxygen_time_s": 1.1015000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.285495228387404,
+     "mean_kpa": 36.09728920847531,
+     "sd_kpa_median": 1.1937058480895502,
+     "median_response_rate_per_us": 0.02677550828339636,
+     "median_temperature_c": 24.442202856952083,
+     "median_oxygen_fraction": 0.21006549837147037
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.363766270830745,
+     "mean_kpa": 36.1712168276581,
+     "sd_kpa_median": 1.260142372779042,
+     "median_response_rate_per_us": 0.02655511088587464,
+     "median_temperature_c": 24.025656695696313,
+     "median_oxygen_fraction": 0.21018180918688656
+    }
+   },
+   {
+    "state": "step-3",
+    "state_time_s": 1.1400000000000001,
+    "temperature_time_s": 1.1420000000000001,
+    "oxygen_time_s": 1.1415000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 36.848829333028505,
+     "mean_kpa": 36.880419280244226,
+     "sd_kpa_median": 1.186271173090881,
+     "median_response_rate_per_us": 0.027021787630064062,
+     "median_temperature_c": 24.44829114083216,
+     "median_oxygen_fraction": 0.2100631713171822
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 36.55157596202352,
+     "mean_kpa": 36.46024035635752,
+     "sd_kpa_median": 1.2653115167485083,
+     "median_response_rate_per_us": 0.026651419652982736,
+     "median_temperature_c": 24.078493086871763,
+     "median_oxygen_fraction": 0.21009694739382895
+    }
+   },
+   {
+    "state": "step-4",
+    "state_time_s": 1.19,
+    "temperature_time_s": 1.192,
+    "oxygen_time_s": 1.1915,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 38.97316800413979,
+     "mean_kpa": 38.919208540555815,
+     "sd_kpa_median": 1.1994580536429384,
+     "median_response_rate_per_us": 0.027655487129974423,
+     "median_temperature_c": 24.4534722628325,
+     "median_oxygen_fraction": 0.21005621309128325
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 37.83285873154433,
+     "mean_kpa": 37.74037539982386,
+     "sd_kpa_median": 1.2655249645638866,
+     "median_response_rate_per_us": 0.02704227218683331,
+     "median_temperature_c": 24.069902305372473,
+     "median_oxygen_fraction": 0.20980372748681114
+    }
+   },
+   {
+    "state": "step-5",
+    "state_time_s": 1.26,
+    "temperature_time_s": 1.262,
+    "oxygen_time_s": 1.2615,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 43.16497491347068,
+     "mean_kpa": 43.09570847905809,
+     "sd_kpa_median": 1.2397738992862464,
+     "median_response_rate_per_us": 0.02897589900539315,
+     "median_temperature_c": 24.440160684509937,
+     "median_oxygen_fraction": 0.2100030546923563
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 40.156763597367686,
+     "mean_kpa": 40.31375916617958,
+     "sd_kpa_median": 1.2863956836753596,
+     "median_response_rate_per_us": 0.027799189220208007,
+     "median_temperature_c": 24.044385033077997,
+     "median_oxygen_fraction": 0.20995396238415986
+    }
+   },
+   {
+    "state": "step-6",
+    "state_time_s": 1.34,
+    "temperature_time_s": 1.342,
+    "oxygen_time_s": 1.3415000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 47.772465028037985,
+     "mean_kpa": 47.62171721563419,
+     "sd_kpa_median": 1.2755815870712937,
+     "median_response_rate_per_us": 0.030439244723733373,
+     "median_temperature_c": 24.44588141660729,
+     "median_oxygen_fraction": 0.2099990958842281
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 43.27019138551557,
+     "mean_kpa": 43.308607253712076,
+     "sd_kpa_median": 1.3193683030249783,
+     "median_response_rate_per_us": 0.028837411189580813,
+     "median_temperature_c": 24.091881285065483,
+     "median_oxygen_fraction": 0.21004888152071766
+    }
+   },
+   {
+    "state": "step-7",
+    "state_time_s": 1.47,
+    "temperature_time_s": 1.472,
+    "oxygen_time_s": 1.4715,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 54.39511994566335,
+     "mean_kpa": 54.30599045951996,
+     "sd_kpa_median": 1.33195673964974,
+     "median_response_rate_per_us": 0.0326195334652208,
+     "median_temperature_c": 24.395311003187103,
+     "median_oxygen_fraction": 0.21004643767830827
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 48.257186962455854,
+     "mean_kpa": 48.255170726692825,
+     "sd_kpa_median": 1.3482102970619159,
+     "median_response_rate_per_us": 0.030440140746533693,
+     "median_temperature_c": 24.07348856513689,
+     "median_oxygen_fraction": 0.20990570753244023
+    }
+   },
+   {
+    "state": "step-8",
+    "state_time_s": 1.62,
+    "temperature_time_s": 1.622,
+    "oxygen_time_s": 1.6215000000000002,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 59.40606904962737,
+     "mean_kpa": 59.44513370041376,
+     "sd_kpa_median": 1.3815286039706551,
+     "median_response_rate_per_us": 0.03419737715051317,
+     "median_temperature_c": 24.455653279331802,
+     "median_oxygen_fraction": 0.2099520981694626
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 53.576115325411635,
+     "mean_kpa": 53.59142217933585,
+     "sd_kpa_median": 1.398547513710843,
+     "median_response_rate_per_us": 0.032121261522619626,
+     "median_temperature_c": 24.06086858883748,
+     "median_oxygen_fraction": 0.20995144249125894
+    }
+   },
+   {
+    "state": "step-9",
+    "state_time_s": 1.83,
+    "temperature_time_s": 1.832,
+    "oxygen_time_s": 1.8315000000000001,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 63.614691666009065,
+     "mean_kpa": 63.71285857321136,
+     "sd_kpa_median": 1.398128147566222,
+     "median_response_rate_per_us": 0.03555771145286555,
+     "median_temperature_c": 24.44595433170433,
+     "median_oxygen_fraction": 0.20990792601564454
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 58.8050185168692,
+     "mean_kpa": 58.894592118707706,
+     "sd_kpa_median": 1.4430662337892706,
+     "median_response_rate_per_us": 0.03379692803514242,
+     "median_temperature_c": 24.054403194951018,
+     "median_oxygen_fraction": 0.20996601089857247
+    }
+   },
+   {
+    "state": "step-10",
+    "state_time_s": 2.08,
+    "temperature_time_s": 2.082,
+    "oxygen_time_s": 2.0815,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 65.82896835099447,
+     "mean_kpa": 65.80238141022483,
+     "sd_kpa_median": 1.4345667731460576,
+     "median_response_rate_per_us": 0.036329188992385665,
+     "median_temperature_c": 24.44536975906152,
+     "median_oxygen_fraction": 0.20996613093816352
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 62.34978380979361,
+     "mean_kpa": 62.47270598644249,
+     "sd_kpa_median": 1.4868850848438981,
+     "median_response_rate_per_us": 0.03494885178783798,
+     "median_temperature_c": 24.078115574648635,
+     "median_oxygen_fraction": 0.20998107885022288
+    }
+   },
+   {
+    "state": "step-11",
+    "state_time_s": 2.5,
+    "temperature_time_s": 2.502,
+    "oxygen_time_s": 2.5015,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.43473077131839,
+     "mean_kpa": 67.52142533452275,
+     "sd_kpa_median": 1.454142733371945,
+     "median_response_rate_per_us": 0.03676435513063578,
+     "median_temperature_c": 24.46192080160723,
+     "median_oxygen_fraction": 0.2098718936666602
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 65.72776614822452,
+     "mean_kpa": 65.63605679513756,
+     "sd_kpa_median": 1.5148107624615328,
+     "median_response_rate_per_us": 0.03601965501691353,
+     "median_temperature_c": 24.072668484876857,
+     "median_oxygen_fraction": 0.21002585360289663
+    }
+   },
+   {
+    "state": "step-12",
+    "state_time_s": 3.05,
+    "temperature_time_s": 3.0519999999999996,
+    "oxygen_time_s": 3.0515,
+    "left": {
+     "n_valid": 64,
+     "median_kpa": 67.94574080415173,
+     "mean_kpa": 68.10173486809603,
+     "sd_kpa_median": 1.4553120143945708,
+     "median_response_rate_per_us": 0.03696382333973471,
+     "median_temperature_c": 24.44142794809735,
+     "median_oxygen_fraction": 0.2099844196140843
+    },
+    "right": {
+     "n_valid": 64,
+     "median_kpa": 67.30019953813675,
+     "mean_kpa": 67.08285481648409,
+     "sd_kpa_median": 1.529543161444473,
+     "median_response_rate_per_us": 0.03647328523418446,
+     "median_temperature_c": 24.049965758108307,
+     "median_oxygen_fraction": 0.2100805452204796
+    }
+   }
+  ],
+  "upstream_tap1_step": [
+   {
+    "state": "step-0",
+    "time_s": 1.0011,
+    "pressure_kpa": 36.018350137540224,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-1",
+    "time_s": 1.0611000000000002,
+    "pressure_kpa": 35.9831363984919,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-2",
+    "time_s": 1.1011000000000002,
+    "pressure_kpa": 68.03196249335626,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-3",
+    "time_s": 1.1411000000000002,
+    "pressure_kpa": 68.00073203242479,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-4",
+    "time_s": 1.1911,
+    "pressure_kpa": 67.96134575433317,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-5",
+    "time_s": 1.2611,
+    "pressure_kpa": 68.04945640918008,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-6",
+    "time_s": 1.3411000000000002,
+    "pressure_kpa": 68.00443039167855,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-7",
+    "time_s": 1.4711,
+    "pressure_kpa": 68.00110471358335,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-8",
+    "time_s": 1.6211000000000002,
+    "pressure_kpa": 67.97706181454294,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-9",
+    "time_s": 1.8311000000000002,
+    "pressure_kpa": 67.99379408430406,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-10",
+    "time_s": 2.0811,
+    "pressure_kpa": 67.9853893834908,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-11",
+    "time_s": 2.5011,
+    "pressure_kpa": 67.97035377572367,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   },
+   {
+    "state": "step-12",
+    "time_s": 3.0511,
+    "pressure_kpa": 68.0564096403775,
+    "pixel_col_row": [
+     3,
+     31
+    ]
+   }
+  ],
+  "brightness_step12_42us": {
+   "found": true,
+   "gate_counter": 28089,
+   "gate_index": 89,
+   "start_us": 42.0,
+   "stop_us": 46.0,
+   "width_us": 4.0,
+   "dose": 0.991,
+   "gate_original_support_pixels_total": 2518,
+   "camera_valid_pixels_total": 2518,
+   "left": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1538.3330020718622,
+     "mean": 1538.3789811150345,
+     "p10": 1474.132804918294,
+     "p90": 1603.6534103789804
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1524.4880050532156,
+     "mean": 1524.5335702849993,
+     "p10": 1460.8656096740292,
+     "p90": 1589.2205296855695
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1537.5,
+     "mean": 1522.078125,
+     "p10": 1411.0,
+     "p90": 1600.4
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1538.3330020718622
+    }
+   },
+   "right": {
+    "dose_norm": {
+     "n_valid": 64,
+     "median": 1404.3500547260755,
+     "mean": 1408.907848967247,
+     "p10": 1355.3957826475753,
+     "p90": 1471.3559815333658
+    },
+    "flat_dark_only": {
+     "n_valid": 64,
+     "median": 1391.7109042335408,
+     "mean": 1396.2276783265418,
+     "p10": 1343.197220603747,
+     "p90": 1458.1137776995654
+    },
+    "dark_sub_only": {
+     "n_valid": 64,
+     "median": 1372.0,
+     "mean": 1380.03125,
+     "p10": 1307.5,
+     "p90": 1478.3
+    },
+    "gate_mask_dose_norm_median": {
+     "n": 64,
+     "median": 1404.3500547260755
+    }
+   }
+  }
+ }
+}

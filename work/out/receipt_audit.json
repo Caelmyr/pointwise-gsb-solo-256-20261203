@@ -1,0 +1,236 @@
+{
+ "plate-21": [
+  {
+   "archive": "hold-21.zip",
+   "tap_id": "tap-2",
+   "required_probe_column_row": [
+    54,
+    28
+   ],
+   "tap2_rows": [
+    {
+     "state": "latch",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 68.00805509535522,
+     "time_s": 4.0011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    },
+    {
+     "state": "check",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 67.63225407985045,
+     "time_s": 4.6011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    }
+   ],
+   "same_gauge_and_position": true,
+   "latch_abs_kpa": 68.00805509535522,
+   "check_abs_kpa": 67.63225407985045,
+   "gauge_clock_interval_s": 0.5999999999999996,
+   "clock_within_tolerance_0.01": true,
+   "pressure_drop_kpa": 0.37580101550476286,
+   "drop_within_2kpa": true,
+   "both_real_values_present": true,
+   "verdict": "界内",
+   "reason": "压降 0.376 kPa ≤ 2.0 kPa，时钟 0.600 s 合规，表位一致",
+   "problems": []
+  },
+  {
+   "archive": "hold-22.zip",
+   "tap_id": "tap-2",
+   "required_probe_column_row": [
+    54,
+    28
+   ],
+   "tap2_rows": [
+    {
+     "state": "latch",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 68.00805509535522,
+     "time_s": 4.0011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    },
+    {
+     "state": "check",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 62.88225407985044,
+     "time_s": 4.6011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    }
+   ],
+   "same_gauge_and_position": true,
+   "latch_abs_kpa": 68.00805509535522,
+   "check_abs_kpa": 62.88225407985044,
+   "gauge_clock_interval_s": 0.5999999999999996,
+   "clock_within_tolerance_0.01": true,
+   "pressure_drop_kpa": 5.125801015504777,
+   "drop_within_2kpa": false,
+   "both_real_values_present": true,
+   "verdict": "退回",
+   "reason": "两实表值齐但压降 5.126 kPa > 2.0 kPa",
+   "problems": []
+  },
+  {
+   "archive": "hold-23.zip",
+   "tap_id": "tap-2",
+   "required_probe_column_row": [
+    54,
+    28
+   ],
+   "tap2_rows": [
+    {
+     "state": "latch",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 68.00805509535522,
+     "time_s": 4.0011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    }
+   ],
+   "same_gauge_and_position": true,
+   "both_real_values_present": false,
+   "pressure_drop_kpa": null,
+   "verdict": "缺证",
+   "reason": "缺 tap-2 check（0.60 s 后）实表行",
+   "problems": [
+    "缺 tap-2 check（0.60 s 后）实表行"
+   ]
+  }
+ ],
+ "plate-61": [
+  {
+   "archive": "hold-61.zip",
+   "tap_id": "tap-2",
+   "required_probe_column_row": [
+    54,
+    28
+   ],
+   "tap2_rows": [
+    {
+     "state": "latch",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 67.97947229654133,
+     "time_s": 4.0011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    },
+    {
+     "state": "check",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 67.64371191696732,
+     "time_s": 4.6011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    }
+   ],
+   "same_gauge_and_position": true,
+   "latch_abs_kpa": 67.97947229654133,
+   "check_abs_kpa": 67.64371191696732,
+   "gauge_clock_interval_s": 0.5999999999999996,
+   "clock_within_tolerance_0.01": true,
+   "pressure_drop_kpa": 0.33576037957401184,
+   "drop_within_2kpa": true,
+   "both_real_values_present": true,
+   "verdict": "界内",
+   "reason": "压降 0.336 kPa ≤ 2.0 kPa，时钟 0.600 s 合规，表位一致",
+   "problems": []
+  },
+  {
+   "archive": "hold-62.zip",
+   "tap_id": "tap-2",
+   "required_probe_column_row": [
+    54,
+    28
+   ],
+   "tap2_rows": [
+    {
+     "state": "latch",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 67.97947229654133,
+     "time_s": 4.0011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    },
+    {
+     "state": "check",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 62.89371191696732,
+     "time_s": 4.6011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    }
+   ],
+   "same_gauge_and_position": true,
+   "latch_abs_kpa": 67.97947229654133,
+   "check_abs_kpa": 62.89371191696732,
+   "gauge_clock_interval_s": 0.5999999999999996,
+   "clock_within_tolerance_0.01": true,
+   "pressure_drop_kpa": 5.085760379574012,
+   "drop_within_2kpa": false,
+   "both_real_values_present": true,
+   "verdict": "退回",
+   "reason": "两实表值齐但压降 5.086 kPa > 2.0 kPa",
+   "problems": []
+  },
+  {
+   "archive": "hold-63.zip",
+   "tap_id": "tap-2",
+   "required_probe_column_row": [
+    54,
+    28
+   ],
+   "tap2_rows": [
+    {
+     "state": "latch",
+     "pixel_json_[col,row]": [
+      54,
+      28
+     ],
+     "absolute_kpa": 67.97947229654133,
+     "time_s": 4.0011,
+     "sd_kpa": 0.065,
+     "role": "monitor"
+    }
+   ],
+   "same_gauge_and_position": true,
+   "both_real_values_present": false,
+   "pressure_drop_kpa": null,
+   "verdict": "缺证",
+   "reason": "缺 tap-2 check（0.60 s 后）实表行",
+   "problems": [
+    "缺 tap-2 check（0.60 s 后）实表行"
+   ]
+  }
+ ]
+}

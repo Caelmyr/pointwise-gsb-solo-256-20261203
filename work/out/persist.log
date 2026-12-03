@@ -1,0 +1,47 @@
+Library at /workspace/work/quenchmap-data: 0 captures, 0 saved before
+capture run-11   id=cap-49673045c30416555d11ea7ca4b8 added=True sha=49673045c3041655
+capture run-12   id=cap-3bb3881fc39dfb4045b25dc6c83e added=True sha=3bb3881fc39dfb40
+capture plate-21 id=cap-4b862c5836278a6b25d23e124f29 added=True sha=4b862c5836278a6b
+capture plate-61 id=cap-ee0cf994b32af80c1d8fd160e4d1 added=True sha=ee0cf994b32af80c
+capture hold-21  id=cap-2cf7c8b8356db3fb864cbc62d0b9 added=True sha=2cf7c8b8356db3fb
+capture hold-22  id=cap-e32b260140ddad43f6d88e319a1c added=True sha=e32b260140ddad43
+capture hold-23  id=cap-039dc342294cdf03967e40c784f8 added=True sha=039dc342294cdf03
+capture hold-61  id=cap-cd051bea0c8799e85e743d8f398b added=True sha=cd051bea0c8799e8
+capture hold-62  id=cap-707b4b85e259b006417903d63749 added=True sha=707b4b85e259b006
+capture hold-63  id=cap-ee6d3c3b5022f1b876bc5207f715 added=True sha=ee6d3c3b5022f1b8
+  saved calibration/run-11 -> run-d35a51746ff33dfba3faa2e1b53b
+  saved calibration/run-12 -> run-49d3797d5f8ad7cc36d6bacfb36b
+  saved calibration/plate-21 -> run-8fb7de974ce95a8bb537a7d21f88
+  saved calibration/plate-61 -> run-642af8cf3bdccf70070f0fbf068c
+  saved pressure/run-11 -> run-290f4a234632fb6b2b42e551bbe8
+  saved pressure/run-12 -> run-ad62d6e92654ba1459d00d1c1a19
+  saved pressure/plate-21 -> run-f03404e840abe60ad865f3f8456d
+  saved pressure/plate-61 -> run-7ebb6e9b9ce10718e1d6bb119275
+  saved transient/run-11 -> run-eb2200b9bfe1f8c08da468d028cd
+  saved transient/run-11 -> run-dfaf450b717bd0687e43c0539bf6
+  saved transient/run-12 -> run-ca3da5553d9768eeeb33915b9cfd
+  saved transient/run-12 -> run-182bd4400068a34e3710fddaecd4
+  saved transient/plate-21 -> run-50d1c5f13a181305be9735e9f4b3
+  saved transient/plate-21 -> run-9bdb7921c92a1be92831aecdcccd
+  saved transient/plate-61 -> run-485ba5b8301ad5eea114380d237c
+  saved transient/plate-61 -> run-7216d8c96947a681d664e9d38f52
+Traceback (most recent call last):
+  File "/workspace/work/scripts/persist_and_report.py", line 434, in <module>
+    main()
+  File "/workspace/work/scripts/persist_and_report.py", line 201, in main
+    receipts = {plate: [audit_receipt(h) for h in hs] for plate, hs in HOLDS.items()}
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/scripts/persist_and_report.py", line 201, in <dictcomp>
+    receipts = {plate: [audit_receipt(h) for h in hs] for plate, hs in HOLDS.items()}
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/scripts/persist_and_report.py", line 201, in <listcomp>
+    receipts = {plate: [audit_receipt(h) for h in hs] for plate, hs in HOLDS.items()}
+                        ^^^^^^^^^^^^^^^^
+  File "/workspace/work/scripts/persist_and_report.py", line 86, in audit_receipt
+    audit["same_gauge_and_position"] = bool(rows) and pos_ok and len({t["pixel"] for t in rows}) == 1
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/scripts/persist_and_report.py", line 86, in <setcomp>
+    audit["same_gauge_and_position"] = bool(rows) and pos_ok and len({t["pixel"] for t in rows}) == 1
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unhashable type: 'list'
+EXIT=1
