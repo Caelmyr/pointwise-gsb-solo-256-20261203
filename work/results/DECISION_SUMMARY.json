@@ -1,0 +1,339 @@
+{
+  "decision_date": "2026-12-03",
+  "work_card": "data/pooled-oxygen-inputs/work-card.json",
+  "rule_9kpa": 9.0,
+  "rule_min_amount_mmol": 0.04,
+  "meter_fraction_bound": 0.0012,
+  "physical_fraction_scope": [
+    0.11,
+    0.26
+  ],
+  "po2_median_abs_uncertainty_kpa": 0.19,
+  "opening_joint_certificate": {
+    "archives": [
+      "gas-11.zip",
+      "gas-12.zip"
+    ],
+    "paired_po2_intersection": {
+      "left": [
+        12.150437539091516,
+        12.40145102412866
+      ],
+      "right": [
+        10.415683708896298,
+        10.792580726761331
+      ]
+    },
+    "feasible_fractions": {
+      "x_left": [
+        0.1508,
+        0.1612
+      ],
+      "x_right": [
+        0.2012,
+        0.20679999999999998
+      ]
+    },
+    "absolute_intervals": {
+      "left": {
+        "p_lo_kpa": 75.37492269907888,
+        "p_hi_kpa": 82.23773888679483,
+        "width_kpa": 6.86281618771595,
+        "within_9_kpa": true
+      },
+      "right": {
+        "p_lo_kpa": 50.36597538151015,
+        "p_hi_kpa": 53.641057290066264,
+        "width_kpa": 3.2750819085561176,
+        "within_9_kpa": true
+      }
+    },
+    "note": "Joint binding valid ONLY for this fixed-composition opening state; cannot narrow a new record."
+  },
+  "scale_qualification": {
+    "worst_case_both_chamber_scales": [],
+    "real_record_scales": [
+      {
+        "w": 0.05,
+        "archive": "mix-61.zip",
+        "program": "commissioning",
+        "left_width_kpa": 66.84236511333961,
+        "right_width_kpa": 4.575380591796076,
+        "left_le9": false,
+        "right_le9": true
+      },
+      {
+        "w": 0.2,
+        "archive": "gas-12.zip",
+        "program": "opening",
+        "left_width_kpa": 66.84236511333961,
+        "right_width_kpa": 13.165163766062243,
+        "left_le9": false,
+        "right_le9": false
+      },
+      {
+        "w": 0.5,
+        "archive": "gas-11.zip",
+        "program": "opening",
+        "left_width_kpa": 65.44267633270698,
+        "right_width_kpa": 56.86804595226996,
+        "left_le9": false,
+        "right_le9": false
+      },
+      {
+        "w": 0.95,
+        "archive": "mix-21.zip",
+        "program": "commissioning",
+        "left_width_kpa": 7.618771875196003,
+        "right_width_kpa": 58.0741200235777,
+        "left_le9": true,
+        "right_le9": false
+      }
+    ],
+    "all_settable_scales_worst_case": [
+      {
+        "w": 0.05,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 11.647481639900292
+      },
+      {
+        "w": 0.1,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 17.60683384803353
+      },
+      {
+        "w": 0.15,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 23.36485658967578
+      },
+      {
+        "w": 0.2,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 28.93158289471863
+      },
+      {
+        "w": 0.25,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 34.316390039465965
+      },
+      {
+        "w": 0.3,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 39.528052259944886
+      },
+      {
+        "w": 0.35,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 44.5747884607884
+      },
+      {
+        "w": 0.4,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 49.46430546534396
+      },
+      {
+        "w": 0.45,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 54.2038372857107
+      },
+      {
+        "w": 0.5,
+        "left_worst_width": 66.84236511333964,
+        "right_worst_width": 58.0741200235777
+      },
+      {
+        "w": 0.55,
+        "left_worst_width": 62.35077421113672,
+        "right_worst_width": 58.0741200235777
+      },
+      {
+        "w": 0.6,
+        "left_worst_width": 56.850391048744655,
+        "right_worst_width": 58.0741200235777
+      },
+      {
+        "w": 0.65,
+        "left_worst_width": 51.17594512804904,
+        "right_worst_width": 58.0741200235777
+      },
+      {
+        "w": 0.7,
+        "left_worst_width": 45.31904113916386,
+        "right_worst_width": 58.0741200235777
+      },
+      {
+        "w": 0.75,
+        "left_worst_width": 39.27073505913863,
+        "right_worst_width": 58.0741200235777
+      },
+      {
+        "w": 0.8,
+        "left_worst_width": 33.02148857778366,
+        "right_worst_width": 58.0741200235777
+      },
+      {
+        "w": 0.85,
+        "left_worst_width": 26.56111890449104,
+        "right_worst_width": 58.0741200235777
+      },
+      {
+        "w": 0.9,
+        "left_worst_width": 19.87874340050105,
+        "right_worst_width": 58.0741200235777
+      },
+      {
+        "w": 0.95,
+        "left_worst_width": 12.962718403364576,
+        "right_worst_width": 58.0741200235777
+      }
+    ]
+  },
+  "no_common_commissioning_scale": true,
+  "installed_recompute": {
+    "mix-21.zip": {
+      "w": 0.95,
+      "left": {
+        "po2_median_kpa": 12.347550487579642,
+        "n_qualified": 64,
+        "fraction_interval": [
+          0.15178947368421053,
+          0.1622105263157895
+        ],
+        "absolute_interval_kpa": [
+          74.94920806749292,
+          82.59828684605174
+        ],
+        "width_kpa": 7.649078778558817,
+        "within_9_kpa": true
+      },
+      "right": {
+        "po2_median_kpa": 10.624883549092878,
+        "n_qualified": 64,
+        "fraction_interval": [
+          0.11,
+          0.26
+        ],
+        "absolute_interval_kpa": [
+          40.13416749651107,
+          98.31712317357162
+        ],
+        "width_kpa": 58.18295567706055,
+        "within_9_kpa": false
+      }
+    },
+    "mix-61.zip": {
+      "w": 0.05,
+      "left": {
+        "po2_median_kpa": 12.249918954510294,
+        "n_qualified": 64,
+        "fraction_interval": [
+          0.11,
+          0.26
+        ],
+        "absolute_interval_kpa": [
+          46.384303671193436,
+          113.09017231372994
+        ],
+        "width_kpa": 66.7058686425365,
+        "within_9_kpa": false
+      },
+      "right": {
+        "po2_median_kpa": 10.607818721010473,
+        "n_qualified": 64,
+        "fraction_interval": [
+          0.19726315789473683,
+          0.2076842105263158
+        ],
+        "absolute_interval_kpa": [
+          50.161823542625186,
+          54.738141862112855
+        ],
+        "width_kpa": 4.576318319487669,
+        "within_9_kpa": true
+      }
+    }
+  },
+  "stock_dispositions": {
+    "mix-21.zip": {
+      "stock-21.zip": {
+        "verdict": "MEASURED_PASS",
+        "depth_cm": 0.75,
+        "volume_cm3": 15.0,
+        "amount_cons_mmol": 0.0728900817305205,
+        "clock_gap_s": 0.0024999999999999467
+      },
+      "stock-22.zip": {
+        "verdict": "REJECT_BELOW_MEASURED_LIMIT",
+        "depth_cm": 0.2,
+        "volume_cm3": 4.0,
+        "amount_cons_mmol": 0.0194373551281388,
+        "clock_gap_s": 0.0024999999999999467
+      },
+      "stock-23.zip": {
+        "verdict": "HOLD_EVIDENCE_MISSING",
+        "depth_cm": null,
+        "volume_cm3": null,
+        "amount_cons_mmol": null,
+        "clock_gap_s": 0.0024999999999999467
+      }
+    },
+    "mix-61.zip": {
+      "stock-61.zip": {
+        "verdict": "MEASURED_PASS",
+        "depth_cm": 0.75,
+        "volume_cm3": 15.0,
+        "amount_cons_mmol": 0.06332461251158861,
+        "clock_gap_s": 0.0024999999999999467
+      },
+      "stock-62.zip": {
+        "verdict": "REJECT_BELOW_MEASURED_LIMIT",
+        "depth_cm": 0.2,
+        "volume_cm3": 4.0,
+        "amount_cons_mmol": 0.01688656333642363,
+        "clock_gap_s": 0.0024999999999999467
+      },
+      "stock-63.zip": {
+        "verdict": "HOLD_EVIDENCE_MISSING",
+        "depth_cm": null,
+        "volume_cm3": null,
+        "amount_cons_mmol": null,
+        "clock_gap_s": 0.0024999999999999467
+      }
+    }
+  },
+  "primary_signed": {
+    "chamber": "left",
+    "installed": "mix-21.zip",
+    "receipt": "stock-21.zip",
+    "absolute_interval_kpa": [
+      74.94920806749292,
+      82.59828684605174
+    ],
+    "width_kpa": 7.649078778558817,
+    "amount_conservative_mmol": 0.0728900817305205
+  },
+  "alternate_signed": {
+    "chamber": "right",
+    "installed": "mix-61.zip",
+    "receipt": "stock-61.zip",
+    "absolute_interval_kpa": [
+      50.161823542625186,
+      54.738141862112855
+    ],
+    "width_kpa": 4.576318319487669,
+    "amount_conservative_mmol": 0.06332461251158861
+  },
+  "other_chamber_evidence_width_at_primary": {
+    "chamber": "right",
+    "record": "mix-21.zip",
+    "width_kpa": 58.18295567706055,
+    "reason": "right fraction spans full physical scope at w=0.95; not certifiable on this record"
+  },
+  "saved_findings_library": "/workspace/work/quenchmap-data",
+  "saved_run_ids": [
+    "run-56ed79bda9b66a3250752e5bdcd5",
+    "run-8794ef2e86b119cd5e6651c05518",
+    "run-214cdd8affcaf5a4bbda4aefdfbb",
+    "run-27abab85886efacd82fcfa597e50"
+  ]
+}

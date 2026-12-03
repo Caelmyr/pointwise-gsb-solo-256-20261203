@@ -1,0 +1,181 @@
+{
+  "library": "/workspace/work/quenchmap-data",
+  "saved_findings": [
+    {
+      "run_id": "run-56ed79bda9b66a3250752e5bdcd5",
+      "label": "chain-A_left commissioning mix-21 left",
+      "capture_id": "cap-58a333e2dcff51035863176fb720",
+      "frozen_note": {
+        "chain": "chain-A_left",
+        "cell": "left",
+        "role": "commissioning",
+        "archive": "mix-21.zip",
+        "sha16": "58a333e2dcff5103",
+        "w": 0.95,
+        "m": 0.1584,
+        "b": 0.0012,
+        "po2": 12.3476,
+        "P_kpa": [
+          74.95,
+          82.6
+        ],
+        "width": 7.65,
+        "le9": true
+      },
+      "full_certificate": {
+        "chain": "chain-A_left",
+        "chamber": "left",
+        "role": "commissioning",
+        "archive": "mix-21.zip",
+        "sha256": "58a333e2dcff51035863176fb720f20769574c7c27b7827bfb7aa8c319af4151",
+        "actual_left_share_w": 0.95,
+        "meter_readback": 0.1584,
+        "po2_median_kpa": 12.347550487579642,
+        "absolute_interval_kpa": [
+          74.94920806749292,
+          82.59828684605174
+        ],
+        "width_kpa": 7.649078778558817,
+        "within_9_kpa": true
+      }
+    },
+    {
+      "run_id": "run-8794ef2e86b119cd5e6651c05518",
+      "label": "chain-A_left receipt stock-21 left",
+      "capture_id": "cap-3cdd335993d2b9d98ec503823058",
+      "frozen_note": {
+        "chain": "chain-A_left",
+        "cell": "left",
+        "role": "receipt",
+        "archive": "stock-21.zip",
+        "sha16": "3cdd335993d2b9d9",
+        "w": 0.95,
+        "m": 0.1584,
+        "b": 0.0012,
+        "po2": 12.2134,
+        "P_kpa": [
+          74.95,
+          82.6
+        ],
+        "width": 7.65,
+        "le9": true,
+        "depth_cm": 0.75,
+        "vol_cm3": 15.0,
+        "temp_c": 24.439,
+        "n_o2_mmol_cons": 0.0729,
+        "ge_0p040": true,
+        "verdict": "MEASURED_PASS"
+      },
+      "full_certificate": {
+        "chain": "chain-A_left",
+        "chamber": "left",
+        "role": "receipt",
+        "archive": "stock-21.zip",
+        "sha256": "3cdd335993d2b9d98ec50382305850ef1241eba6f753453f1abd760925e333b9",
+        "actual_left_share_w": 0.95,
+        "meter_readback": 0.1584,
+        "po2_median_kpa": 12.21344545109989,
+        "absolute_interval_kpa": [
+          74.94920806749292,
+          82.59828684605174
+        ],
+        "width_kpa": 7.649078778558817,
+        "within_9_kpa": true,
+        "depth_cm": 0.75,
+        "volume_cm3": 15.0,
+        "temperature_c": 24.43947976717984,
+        "amount_mmol_conservative": 0.0728900817305205,
+        "amount_meets_0p040": true,
+        "disposition": "MEASURED_PASS"
+      }
+    },
+    {
+      "run_id": "run-214cdd8affcaf5a4bbda4aefdfbb",
+      "label": "chain-B_right commissioning mix-61 right",
+      "capture_id": "cap-9dbaf4951dfea90a1270fad8e840",
+      "frozen_note": {
+        "chain": "chain-B_right",
+        "cell": "right",
+        "role": "commissioning",
+        "archive": "mix-61.zip",
+        "sha16": "9dbaf4951dfea90a",
+        "w": 0.05,
+        "m": 0.2016,
+        "b": 0.0012,
+        "po2": 10.6078,
+        "P_kpa": [
+          50.16,
+          54.74
+        ],
+        "width": 4.58,
+        "le9": true
+      },
+      "full_certificate": {
+        "chain": "chain-B_right",
+        "chamber": "right",
+        "role": "commissioning",
+        "archive": "mix-61.zip",
+        "sha256": "9dbaf4951dfea90a1270fad8e8407f15cdd50c41bab6a6dd08e4d12a3d749204",
+        "actual_left_share_w": 0.05,
+        "meter_readback": 0.2016,
+        "po2_median_kpa": 10.607818721010473,
+        "absolute_interval_kpa": [
+          50.161823542625186,
+          54.738141862112855
+        ],
+        "width_kpa": 4.576318319487669,
+        "within_9_kpa": true
+      }
+    },
+    {
+      "run_id": "run-27abab85886efacd82fcfa597e50",
+      "label": "chain-B_right receipt stock-61 right",
+      "capture_id": "cap-e4ddfc9172bdb19ad63dfb9e3acd",
+      "frozen_note": {
+        "chain": "chain-B_right",
+        "cell": "right",
+        "role": "receipt",
+        "archive": "stock-61.zip",
+        "sha16": "e4ddfc9172bdb19a",
+        "w": 0.05,
+        "m": 0.2016,
+        "b": 0.0012,
+        "po2": 10.6157,
+        "P_kpa": [
+          50.16,
+          54.74
+        ],
+        "width": 4.58,
+        "le9": true,
+        "depth_cm": 0.75,
+        "vol_cm3": 15.0,
+        "temp_c": 23.872,
+        "n_o2_mmol_cons": 0.0633,
+        "ge_0p040": true,
+        "verdict": "MEASURED_PASS"
+      },
+      "full_certificate": {
+        "chain": "chain-B_right",
+        "chamber": "right",
+        "role": "receipt",
+        "archive": "stock-61.zip",
+        "sha256": "e4ddfc9172bdb19ad63dfb9e3acda7ae07617ef71e6f54e0d2f79efdc4e682bb",
+        "actual_left_share_w": 0.05,
+        "meter_readback": 0.2016,
+        "po2_median_kpa": 10.61568739588488,
+        "absolute_interval_kpa": [
+          50.161823542625186,
+          54.738141862112855
+        ],
+        "width_kpa": 4.576318319487669,
+        "within_9_kpa": true,
+        "depth_cm": 0.75,
+        "volume_cm3": 15.0,
+        "temperature_c": 23.872419798300097,
+        "amount_mmol_conservative": 0.06332461251158861,
+        "amount_meets_0p040": true,
+        "disposition": "MEASURED_PASS"
+      }
+    }
+  ]
+}

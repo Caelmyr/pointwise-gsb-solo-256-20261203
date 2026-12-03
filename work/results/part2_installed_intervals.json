@@ -1,0 +1,108 @@
+{
+  "mix-21.zip": {
+    "sha256": "58a333e2dcff51035863176fb720f20769574c7c27b7827bfb7aa8c319af4151",
+    "meter": {
+      "fraction_bound": 0.0012,
+      "left_sample_volume_code": 950,
+      "mixed_oxygen_fraction_readback": 0.1584,
+      "right_sample_volume_code": 50,
+      "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+      "state": "measurement",
+      "time_s": 1.002
+    },
+    "actual_left_share_w": 0.95,
+    "feasible_fraction_ranges": {
+      "x_left": [
+        0.15178947368421053,
+        0.1622105263157895
+      ],
+      "x_right": [
+        0.11,
+        0.26
+      ]
+    },
+    "cells": {
+      "left": {
+        "po2_median_kpa": 12.347550487579642,
+        "n_qualified": 64,
+        "fraction_interval": [
+          0.15178947368421053,
+          0.1622105263157895
+        ],
+        "absolute_interval_kpa": [
+          74.94920806749292,
+          82.59828684605174
+        ],
+        "width_kpa": 7.649078778558817,
+        "within_9_kpa": true
+      },
+      "right": {
+        "po2_median_kpa": 10.624883549092878,
+        "n_qualified": 64,
+        "fraction_interval": [
+          0.11,
+          0.26
+        ],
+        "absolute_interval_kpa": [
+          40.13416749651107,
+          98.31712317357162
+        ],
+        "width_kpa": 58.18295567706055,
+        "within_9_kpa": false
+      }
+    }
+  },
+  "mix-61.zip": {
+    "sha256": "9dbaf4951dfea90a1270fad8e8407f15cdd50c41bab6a6dd08e4d12a3d749204",
+    "meter": {
+      "fraction_bound": 0.0012,
+      "left_sample_volume_code": 50,
+      "mixed_oxygen_fraction_readback": 0.2016,
+      "right_sample_volume_code": 950,
+      "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+      "state": "measurement",
+      "time_s": 1.002
+    },
+    "actual_left_share_w": 0.05,
+    "feasible_fraction_ranges": {
+      "x_left": [
+        0.11,
+        0.26
+      ],
+      "x_right": [
+        0.19726315789473683,
+        0.2076842105263158
+      ]
+    },
+    "cells": {
+      "left": {
+        "po2_median_kpa": 12.249918954510294,
+        "n_qualified": 64,
+        "fraction_interval": [
+          0.11,
+          0.26
+        ],
+        "absolute_interval_kpa": [
+          46.384303671193436,
+          113.09017231372994
+        ],
+        "width_kpa": 66.7058686425365,
+        "within_9_kpa": false
+      },
+      "right": {
+        "po2_median_kpa": 10.607818721010473,
+        "n_qualified": 64,
+        "fraction_interval": [
+          0.19726315789473683,
+          0.2076842105263158
+        ],
+        "absolute_interval_kpa": [
+          50.161823542625186,
+          54.738141862112855
+        ],
+        "width_kpa": 4.576318319487669,
+        "within_9_kpa": true
+      }
+    }
+  }
+}

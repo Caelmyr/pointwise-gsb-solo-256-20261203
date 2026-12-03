@@ -1,0 +1,154 @@
+{
+  "mix-21.zip": {
+    "chamber": "left",
+    "receipts": {
+      "stock-21.zip": {
+        "sha256": "3cdd335993d2b9d98ec50382305850ef1241eba6f753453f1abd760925e333b9",
+        "cell": "left",
+        "clock_gap_s": 0.0024999999999999467,
+        "clock_ok": true,
+        "gauge_entry": {
+          "cell": "left",
+          "lower_code": 110,
+          "support": [
+            true,
+            true
+          ],
+          "upper_code": 185
+        },
+        "temperature_c": 24.43947976717984,
+        "po2_median_kpa": 12.21344545109989,
+        "n_qualified": 64,
+        "depth_cm": 0.75,
+        "volume_cm3": 15.0,
+        "temperature_k": 297.5894797671798,
+        "amount_mmol_median_po2": 0.07404192423565965,
+        "amount_mmol_po2_minus_0p19": 0.0728900817305205,
+        "amount_meets_limit": true,
+        "disposition": "MEASURED_PASS"
+      },
+      "stock-22.zip": {
+        "sha256": "87fe36dfe9f4f9d5f9261637e40d6edb8e95fd8a21c121383acc4c1ea0d6c408",
+        "cell": "left",
+        "clock_gap_s": 0.0024999999999999467,
+        "clock_ok": true,
+        "gauge_entry": {
+          "cell": "left",
+          "lower_code": 110,
+          "support": [
+            true,
+            true
+          ],
+          "upper_code": 130
+        },
+        "temperature_c": 24.43947976717984,
+        "po2_median_kpa": 12.21344545109989,
+        "n_qualified": 64,
+        "depth_cm": 0.2,
+        "volume_cm3": 4.0,
+        "temperature_k": 297.5894797671798,
+        "amount_mmol_median_po2": 0.019744513129509242,
+        "amount_mmol_po2_minus_0p19": 0.0194373551281388,
+        "amount_meets_limit": false,
+        "disposition": "REJECT_BELOW_MEASURED_LIMIT",
+        "reason": "conservative oxygen amount 0.0194 < 0.04 mmol"
+      },
+      "stock-23.zip": {
+        "sha256": "c31f472942dba67d76951a83fa56e563ff39879132eea521c43a046695ffd2dd",
+        "cell": "left",
+        "clock_gap_s": 0.0024999999999999467,
+        "clock_ok": true,
+        "gauge_entry": {
+          "cell": "left",
+          "lower_code": 110,
+          "support": [
+            true,
+            false
+          ],
+          "upper_code": null
+        },
+        "temperature_c": 24.43947976717984,
+        "po2_median_kpa": 12.21344545109989,
+        "n_qualified": 64,
+        "disposition": "HOLD_EVIDENCE_MISSING",
+        "reason": "side gauge upper edge unsupported/missing"
+      }
+    }
+  },
+  "mix-61.zip": {
+    "chamber": "right",
+    "receipts": {
+      "stock-61.zip": {
+        "sha256": "e4ddfc9172bdb19ad63dfb9e3acda7ae07617ef71e6f54e0d2f79efdc4e682bb",
+        "cell": "right",
+        "clock_gap_s": 0.0024999999999999467,
+        "clock_ok": true,
+        "gauge_entry": {
+          "cell": "right",
+          "lower_code": 110,
+          "support": [
+            true,
+            true
+          ],
+          "upper_code": 185
+        },
+        "temperature_c": 23.872419798300097,
+        "po2_median_kpa": 10.61568739588488,
+        "n_qualified": 64,
+        "depth_cm": 0.75,
+        "volume_cm3": 15.0,
+        "temperature_k": 297.02241979830006,
+        "amount_mmol_median_po2": 0.06447865405535778,
+        "amount_mmol_po2_minus_0p19": 0.06332461251158861,
+        "amount_meets_limit": true,
+        "disposition": "MEASURED_PASS"
+      },
+      "stock-62.zip": {
+        "sha256": "8f2ba71bc6d618a43457abc020441021b6eb58ee2d19a0d4d8df9ea608ab7a22",
+        "cell": "right",
+        "clock_gap_s": 0.0024999999999999467,
+        "clock_ok": true,
+        "gauge_entry": {
+          "cell": "right",
+          "lower_code": 110,
+          "support": [
+            true,
+            true
+          ],
+          "upper_code": 130
+        },
+        "temperature_c": 23.872419798300097,
+        "po2_median_kpa": 10.61568739588488,
+        "n_qualified": 64,
+        "depth_cm": 0.2,
+        "volume_cm3": 4.0,
+        "temperature_k": 297.02241979830006,
+        "amount_mmol_median_po2": 0.01719430774809541,
+        "amount_mmol_po2_minus_0p19": 0.01688656333642363,
+        "amount_meets_limit": false,
+        "disposition": "REJECT_BELOW_MEASURED_LIMIT",
+        "reason": "conservative oxygen amount 0.0169 < 0.04 mmol"
+      },
+      "stock-63.zip": {
+        "sha256": "613df954cac877c15552f6534ffd2667168c34aa3a64b45fd12b5af98024f957",
+        "cell": "right",
+        "clock_gap_s": 0.0024999999999999467,
+        "clock_ok": true,
+        "gauge_entry": {
+          "cell": "right",
+          "lower_code": 110,
+          "support": [
+            true,
+            false
+          ],
+          "upper_code": null
+        },
+        "temperature_c": 23.872419798300097,
+        "po2_median_kpa": 10.61568739588488,
+        "n_qualified": 64,
+        "disposition": "HOLD_EVIDENCE_MISSING",
+        "reason": "side gauge upper edge unsupported/missing"
+      }
+    }
+  }
+}

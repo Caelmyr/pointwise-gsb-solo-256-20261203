@@ -1,0 +1,1181 @@
+{
+  "work_card": {
+    "fixture": "two-sealed-gas-cells",
+    "coordinate_system": "native zero-based row and column, upper endpoint excluded",
+    "cells": [
+      {
+        "name": "left",
+        "original_rows": [
+          15,
+          23
+        ],
+        "original_columns": [
+          10,
+          18
+        ],
+        "side_window_cross_section_cm2": 20.0
+      },
+      {
+        "name": "right",
+        "original_rows": [
+          15,
+          23
+        ],
+        "original_columns": [
+          36,
+          44
+        ],
+        "side_window_cross_section_cm2": 20.0
+      }
+    ],
+    "opening": {
+      "archives": [
+        "gas-11.zip",
+        "gas-12.zip"
+      ],
+      "state": "measurement",
+      "oxygen_partial": "from the ordinary native pressure calibration, use the median of each cell's qualified oxygen-partial readings. This teaching calibration bounds the median absolute uncertainty by 0.19 kPa for each cell",
+      "mix_meter": "observation.json manifold_meter, whose two volume codes are calibrated at the same sampling reference conditions",
+      "model": "m = w*x_left + (1-w)*x_right with w = left volume / both volumes; the observed m has the independent error bound 0.0012. Absolute pressure equals oxygen partial pressure divided by actual local oxygen mole fraction",
+      "physical_fraction_scope": [
+        0.11,
+        0.26
+      ],
+      "paired_calibration": "left and right fractions can differ but remain fixed across these two independently acquired opening records"
+    },
+    "installed_sampler": {
+      "left_fraction_first": 0.05,
+      "left_fraction_last": 0.95,
+      "step": 0.05,
+      "maximum_certified_absolute_interval_width_kpa": 9.0,
+      "independent_new_composition": "on future records each cell's mole fraction is independently permitted anywhere in the physical scope. Opening estimates forecast possible settings but cannot narrow a new actual record's physical composition bounds",
+      "actual_commissioning_captures": [
+        "mix-21.zip",
+        "mix-61.zip"
+      ]
+    },
+    "stock_receipt": {
+      "depth_evidence": "observation.json receiver_depth_gauge; convert upper/lower native codes using its independent reference marks and original support. The side gauge must be the same chamber and within 0.01 s of the measurement state",
+      "volume_rule": "volume in cubic centimetres equals the calibrated lateral cross-section in square centimetres times the actual depth in centimetres",
+      "quantity_rule": "for this ideal teaching specimen, amount in mmol = oxygen partial pressure in kPa times effective volume in cubic centimetres divided by 8.314462618 times same-state temperature in kelvins",
+      "minimum_oxygen_amount_mmol": 0.04,
+      "mix-21.zip": [
+        "stock-21.zip",
+        "stock-22.zip",
+        "stock-23.zip"
+      ],
+      "mix-61.zip": [
+        "stock-61.zip",
+        "stock-62.zip",
+        "stock-63.zip"
+      ]
+    }
+  },
+  "captures": {
+    "gas-11.zip": {
+      "sha256": "aa95a6c61a9bde5d070f4a266e37b146d3bbe4ce0e6357b5277bf614d9a2f8d0",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 500,
+        "mixed_oxygen_fraction_readback": 0.18,
+        "right_sample_volume_code": 500,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.21145102412866,
+          "pixel_sd_median_kpa": 0.2874405795795686,
+          "pixel_sd_max_kpa": 0.4597367023926243,
+          "spread_minmax_kpa": [
+            11.72867115645914,
+            12.833773107900653
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.605683708896297,
+          "pixel_sd_median_kpa": 0.27441891782100103,
+          "pixel_sd_max_kpa": 0.45900842189724256,
+          "spread_minmax_kpa": [
+            10.103911459298905,
+            11.190473543032967
+          ]
+        }
+      }
+    },
+    "gas-12.zip": {
+      "sha256": "8b64ff7dcd9bcee2357eaed362e2b7f2ed3f1fffdd2b805e4d4da37b9b535861",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 200,
+        "mixed_oxygen_fraction_readback": 0.1944,
+        "right_sample_volume_code": 800,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.340437539091516,
+          "pixel_sd_median_kpa": 0.2831293489275751,
+          "pixel_sd_max_kpa": 0.5034425914650922,
+          "spread_minmax_kpa": [
+            11.789354598068291,
+            12.99100547797724
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.602580726761332,
+          "pixel_sd_median_kpa": 0.27261679534863636,
+          "pixel_sd_max_kpa": 0.5064893462940109,
+          "spread_minmax_kpa": [
+            9.868168364114675,
+            11.158974487303063
+          ]
+        }
+      }
+    },
+    "mix-21.zip": {
+      "sha256": "58a333e2dcff51035863176fb720f20769574c7c27b7827bfb7aa8c319af4151",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 950,
+        "mixed_oxygen_fraction_readback": 0.1584,
+        "right_sample_volume_code": 50,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.347550487579642,
+          "pixel_sd_median_kpa": 0.2861869508077306,
+          "pixel_sd_max_kpa": 0.46376489804462817,
+          "spread_minmax_kpa": [
+            11.752695637900652,
+            13.082500032937654
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.624883549092878,
+          "pixel_sd_median_kpa": 0.27194555677208176,
+          "pixel_sd_max_kpa": 0.4580573709062036,
+          "spread_minmax_kpa": [
+            10.063309150166427,
+            11.273267573523913
+          ]
+        }
+      }
+    },
+    "mix-61.zip": {
+      "sha256": "9dbaf4951dfea90a1270fad8e8407f15cdd50c41bab6a6dd08e4d12a3d749204",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 50,
+        "mixed_oxygen_fraction_readback": 0.2016,
+        "right_sample_volume_code": 950,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.249918954510294,
+          "pixel_sd_median_kpa": 0.2863097831448534,
+          "pixel_sd_max_kpa": 0.47776780991800727,
+          "spread_minmax_kpa": [
+            11.671257422598073,
+            12.810169397786476
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.607818721010473,
+          "pixel_sd_median_kpa": 0.27480041727638027,
+          "pixel_sd_max_kpa": 0.4466383931518009,
+          "spread_minmax_kpa": [
+            9.873853659389711,
+            11.226092196861815
+          ]
+        }
+      }
+    },
+    "stock-21.zip": {
+      "sha256": "3cdd335993d2b9d98ec50382305850ef1241eba6f753453f1abd760925e333b9",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 950,
+        "mixed_oxygen_fraction_readback": 0.1584,
+        "right_sample_volume_code": 50,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.21344545109989,
+          "pixel_sd_median_kpa": 0.2833386353099641,
+          "pixel_sd_max_kpa": 0.4651591703083226,
+          "spread_minmax_kpa": [
+            11.674934873812695,
+            12.841778899016907
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.484438564933914,
+          "pixel_sd_median_kpa": 0.2723619069449235,
+          "pixel_sd_max_kpa": 0.4218906805519706,
+          "spread_minmax_kpa": [
+            9.978938173079566,
+            11.110520680871625
+          ]
+        }
+      }
+    },
+    "stock-22.zip": {
+      "sha256": "87fe36dfe9f4f9d5f9261637e40d6edb8e95fd8a21c121383acc4c1ea0d6c408",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 950,
+        "mixed_oxygen_fraction_readback": 0.1584,
+        "right_sample_volume_code": 50,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.21344545109989,
+          "pixel_sd_median_kpa": 0.2833386353099641,
+          "pixel_sd_max_kpa": 0.4651591703083226,
+          "spread_minmax_kpa": [
+            11.674934873812695,
+            12.841778899016907
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.484438564933914,
+          "pixel_sd_median_kpa": 0.2723619069449235,
+          "pixel_sd_max_kpa": 0.4218906805519706,
+          "spread_minmax_kpa": [
+            9.978938173079566,
+            11.110520680871625
+          ]
+        }
+      }
+    },
+    "stock-23.zip": {
+      "sha256": "c31f472942dba67d76951a83fa56e563ff39879132eea521c43a046695ffd2dd",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 950,
+        "mixed_oxygen_fraction_readback": 0.1584,
+        "right_sample_volume_code": 50,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.21344545109989,
+          "pixel_sd_median_kpa": 0.2833386353099641,
+          "pixel_sd_max_kpa": 0.4651591703083226,
+          "spread_minmax_kpa": [
+            11.674934873812695,
+            12.841778899016907
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.484438564933914,
+          "pixel_sd_median_kpa": 0.2723619069449235,
+          "pixel_sd_max_kpa": 0.4218906805519706,
+          "spread_minmax_kpa": [
+            9.978938173079566,
+            11.110520680871625
+          ]
+        }
+      }
+    },
+    "stock-61.zip": {
+      "sha256": "e4ddfc9172bdb19ad63dfb9e3acda7ae07617ef71e6f54e0d2f79efdc4e682bb",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 50,
+        "mixed_oxygen_fraction_readback": 0.2016,
+        "right_sample_volume_code": 950,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.348612177118984,
+          "pixel_sd_median_kpa": 0.2844172653206126,
+          "pixel_sd_max_kpa": 0.5329738393892217,
+          "spread_minmax_kpa": [
+            11.550423022993085,
+            12.942513601651102
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.61568739588488,
+          "pixel_sd_median_kpa": 0.2735621440503137,
+          "pixel_sd_max_kpa": 0.5332298790557572,
+          "spread_minmax_kpa": [
+            10.171771769897182,
+            11.182244246691877
+          ]
+        }
+      }
+    },
+    "stock-62.zip": {
+      "sha256": "8f2ba71bc6d618a43457abc020441021b6eb58ee2d19a0d4d8df9ea608ab7a22",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 50,
+        "mixed_oxygen_fraction_readback": 0.2016,
+        "right_sample_volume_code": 950,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.348612177118984,
+          "pixel_sd_median_kpa": 0.2844172653206126,
+          "pixel_sd_max_kpa": 0.5329738393892217,
+          "spread_minmax_kpa": [
+            11.550423022993085,
+            12.942513601651102
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.61568739588488,
+          "pixel_sd_median_kpa": 0.2735621440503137,
+          "pixel_sd_max_kpa": 0.5332298790557572,
+          "spread_minmax_kpa": [
+            10.171771769897182,
+            11.182244246691877
+          ]
+        }
+      }
+    },
+    "stock-63.zip": {
+      "sha256": "613df954cac877c15552f6534ffd2667168c34aa3a64b45fd12b5af98024f957",
+      "meter": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 50,
+        "mixed_oxygen_fraction_readback": 0.2016,
+        "right_sample_volume_code": 950,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "cells": {
+        "left": {
+          "n_qualified": 64,
+          "median_po2_kpa": 12.348612177118984,
+          "pixel_sd_median_kpa": 0.2844172653206126,
+          "pixel_sd_max_kpa": 0.5329738393892217,
+          "spread_minmax_kpa": [
+            11.550423022993085,
+            12.942513601651102
+          ]
+        },
+        "right": {
+          "n_qualified": 64,
+          "median_po2_kpa": 10.61568739588488,
+          "pixel_sd_median_kpa": 0.2735621440503137,
+          "pixel_sd_max_kpa": 0.5332298790557572,
+          "spread_minmax_kpa": [
+            10.171771769897182,
+            11.182244246691877
+          ]
+        }
+      }
+    }
+  },
+  "opening": {
+    "paired_po2": {
+      "left": {
+        "medians_kpa": [
+          12.21145102412866,
+          12.340437539091516
+        ],
+        "difference_kpa": 0.12898651496285574,
+        "median_intervals_kpa": [
+          [
+            12.02145102412866,
+            12.40145102412866
+          ],
+          [
+            12.150437539091516,
+            12.530437539091515
+          ]
+        ],
+        "intersection_kpa": [
+          12.150437539091516,
+          12.40145102412866
+        ]
+      },
+      "right": {
+        "medians_kpa": [
+          10.605683708896297,
+          10.602580726761332
+        ],
+        "difference_kpa": 0.003102982134965515,
+        "median_intervals_kpa": [
+          [
+            10.415683708896298,
+            10.795683708896297
+          ],
+          [
+            10.412580726761332,
+            10.792580726761331
+          ]
+        ],
+        "intersection_kpa": [
+          10.415683708896298,
+          10.792580726761331
+        ]
+      }
+    },
+    "shared_po2_median_kpa": {
+      "left": 12.275944281610087,
+      "right": 10.604132217828814
+    },
+    "shared_po2_intersection_kpa": {
+      "left": [
+        12.150437539091516,
+        12.40145102412866
+      ],
+      "right": [
+        10.415683708896298,
+        10.792580726761331
+      ]
+    },
+    "feasible_fraction_ranges": {
+      "x_left": [
+        0.1508,
+        0.1612
+      ],
+      "x_right": [
+        0.2012,
+        0.20679999999999998
+      ]
+    },
+    "grid_feasible_example": [
+      0.1509,
+      0.20670000000000002
+    ],
+    "absolute_intervals": {
+      "left": {
+        "p_lo_kpa": 75.37492269907888,
+        "p_hi_kpa": 82.23773888679483,
+        "width_kpa": 6.86281618771595,
+        "within_9_kpa": true
+      },
+      "right": {
+        "p_lo_kpa": 50.36597538151015,
+        "p_hi_kpa": 53.641057290066264,
+        "width_kpa": 3.2750819085561176,
+        "within_9_kpa": true
+      }
+    }
+  },
+  "scales": [
+    {
+      "scale_left_fraction": 0.05,
+      "commissioning_source": "mix-61.zip",
+      "record_program": "commissioning",
+      "real_readback_anchor": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 50,
+        "mixed_oxygen_fraction_readback": 0.2016,
+        "right_sample_volume_code": 950,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.010421052631578949
+      },
+      "real_record_intervals": {
+        "left": {
+          "p_lo_kpa": 46.48440108311572,
+          "p_hi_kpa": 113.32676619645534,
+          "width_kpa": 66.84236511333961,
+          "within_9_kpa": false
+        },
+        "right": {
+          "p_lo_kpa": 50.14407302046312,
+          "p_hi_kpa": 54.719453612259194,
+          "width_kpa": 4.575380591796076,
+          "within_9_kpa": true
+        }
+      },
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 11.647481639900292
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": false,
+      "right_qualified_real_record": true
+    },
+    {
+      "scale_left_fraction": 0.1,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.019333333333333334
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 17.60683384803353
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.15,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.029294117647058828
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 23.36485658967578
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.2,
+      "commissioning_source": "gas-12.zip",
+      "record_program": "opening",
+      "real_readback_anchor": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 200,
+        "mixed_oxygen_fraction_readback": 0.1944,
+        "right_sample_volume_code": 800,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.0405
+      },
+      "real_record_intervals": {
+        "left": {
+          "p_lo_kpa": 46.48440108311572,
+          "p_hi_kpa": 113.32676619645534,
+          "width_kpa": 66.84236511333961,
+          "within_9_kpa": false
+        },
+        "right": {
+          "p_lo_kpa": 47.99139270888855,
+          "p_hi_kpa": 61.15655647495079,
+          "width_kpa": 13.165163766062243,
+          "within_9_kpa": false
+        }
+      },
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 28.93158289471863
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": false,
+      "right_qualified_real_record": false
+    },
+    {
+      "scale_left_fraction": 0.25,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.053200000000000004
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 34.316390039465965
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.3,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.06771428571428573
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 39.528052259944886
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.35,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.08446153846153846
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 44.5747884607884
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.4,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.10400000000000002
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 49.46430546534396
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.45,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.12709090909090912
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 54.2038372857107
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.5,
+      "commissioning_source": "gas-11.zip",
+      "record_program": "opening",
+      "real_readback_anchor": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 500,
+        "mixed_oxygen_fraction_readback": 0.18,
+        "right_sample_volume_code": 500,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "worst_case_fraction_width": {
+        "x_left": 0.15000000000000002,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": {
+        "left": {
+          "p_lo_kpa": 47.884089863748365,
+          "p_hi_kpa": 113.32676619645534,
+          "width_kpa": 65.44267633270698,
+          "within_9_kpa": false
+        },
+        "right": {
+          "p_lo_kpa": 41.26042875526472,
+          "p_hi_kpa": 98.12847470753468,
+          "width_kpa": 56.86804595226996,
+          "within_9_kpa": false
+        }
+      },
+      "worst_case_pressure_width_kpa": {
+        "left": 66.84236511333964,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": false,
+      "right_qualified_real_record": false
+    },
+    {
+      "scale_left_fraction": 0.55,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.1270909090909091,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 62.35077421113672,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.6,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.10400000000000002,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 56.850391048744655,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.65,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.08446153846153846,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 51.17594512804904,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.7,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.06771428571428574,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 45.31904113916386,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.75,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.053200000000000004,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 39.27073505913863,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.8,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.040499999999999994,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 33.02148857778366,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.85,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.02929411764705883,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 26.56111890449104,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.9,
+      "commissioning_source": null,
+      "record_program": null,
+      "real_readback_anchor": null,
+      "worst_case_fraction_width": {
+        "x_left": 0.01933333333333333,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": null,
+      "worst_case_pressure_width_kpa": {
+        "left": 19.87874340050105,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": null,
+      "right_qualified_real_record": null
+    },
+    {
+      "scale_left_fraction": 0.95,
+      "commissioning_source": "mix-21.zip",
+      "record_program": "commissioning",
+      "real_readback_anchor": {
+        "fraction_bound": 0.0012,
+        "left_sample_volume_code": 950,
+        "mixed_oxygen_fraction_readback": 0.1584,
+        "right_sample_volume_code": 50,
+        "scope": "independently dosed equal reference conditions across both inlet sampling paths",
+        "state": "measurement",
+        "time_s": 1.002
+      },
+      "worst_case_fraction_width": {
+        "x_left": 0.010421052631578956,
+        "x_right": 0.15000000000000002
+      },
+      "real_record_intervals": {
+        "left": {
+          "p_lo_kpa": 74.50776812154173,
+          "p_hi_kpa": 82.12653999673773,
+          "width_kpa": 7.618771875196003,
+          "within_9_kpa": true
+        },
+        "right": {
+          "p_lo_kpa": 40.05435468395698,
+          "p_hi_kpa": 98.12847470753468,
+          "width_kpa": 58.0741200235777,
+          "within_9_kpa": false
+        }
+      },
+      "worst_case_pressure_width_kpa": {
+        "left": 12.962718403364576,
+        "right": 58.0741200235777
+      },
+      "left_qualified_worst_case": false,
+      "right_qualified_worst_case": false,
+      "left_qualified_real_record": true,
+      "right_qualified_real_record": false
+    }
+  ],
+  "worst_case_lp_audit": [
+    {
+      "scale": 0.05,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 11.647481639900292
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 11.638333794748718
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.1,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 17.60683384803353
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 17.591872512457797
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.15,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 23.36485658967578
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 23.343968662599806
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.2,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 28.93158289471863
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 28.904584062474683
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.25,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 34.316390039465965
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 34.28301064240141
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.3,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 39.528052259944886
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 39.48791758233932
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.35,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 44.5747884607884
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 44.52739093801586
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.4,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 49.46430546534396
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 49.40896483231008
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.45,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 54.2038372857107
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 54.13964215395272
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.5,
+      "closed_form": {
+        "left": 66.84236511333964,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 66.84236511333961,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.55,
+      "closed_form": {
+        "left": 62.35077421113672,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 62.27673158389982,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.6,
+      "closed_form": {
+        "left": 56.850391048744655,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 56.786586226622916,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.65,
+      "closed_form": {
+        "left": 51.17594512804904,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 51.12132627715631,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.7,
+      "closed_form": {
+        "left": 45.31904113916386,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 45.272823396475744,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.75,
+      "closed_form": {
+        "left": 39.27073505913863,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 39.23233306536885,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.8,
+      "closed_form": {
+        "left": 33.02148857778366,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 32.990470458413284,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.85,
+      "closed_form": {
+        "left": 26.56111890449104,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 26.537174177710753,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.9,
+      "closed_form": {
+        "left": 19.87874340050105,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 19.86166022035563,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    },
+    {
+      "scale": 0.95,
+      "closed_form": {
+        "left": 12.962718403364576,
+        "right": 58.0741200235777
+      },
+      "lp_sweep_121": {
+        "left": 12.952367243963906,
+        "right": 58.0741200235777
+      },
+      "lp_le_closed_form": true
+    }
+  ]
+}
